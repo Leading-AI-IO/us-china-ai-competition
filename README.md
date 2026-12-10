@@ -94,6 +94,7 @@
 | [**v1.1**](https://github.com/Leading-AI-IO/us-china-ai-competition/releases/tag/v1.1) | 2026-09-16 | 第6章・終章に、同月の動きを追記 |
 | [**v2.0**](https://github.com/Leading-AI-IO/us-china-ai-competition/releases/tag/v2.0) | 2026-11-01 | 第2・3・4・6・7章と終章に、8月以降の動きを追記。第6章・終章の陣営の層の記述（中国側に名簿がない／Pax Silica 24署名）を訂正 |
 | [**v2.1**](https://github.com/Leading-AI-IO/us-china-ai-competition/releases/tag/v2.1) | 2026-11-23 | 第2・3・4・7章と終章に、11月の動きを追記（中国のレアアース規制と米国の関連会社規則の停止延長、NVIDIA・Megaspeedをめぐる捜査と発表、データセンター向けの新規則 §744.24、ECCN 4E091の削除とAI Diffusion Ruleの正式廃止） |
+| [**v2.2**](https://github.com/Leading-AI-IO/us-china-ai-competition/releases/tag/v2.2) | 2026-12-10 | 第3・4・7章と終章に、11月下旬から12月9日までの動きを追記（Megaspeedなど7主体のエンティティリスト掲載とマレーシアの対応、H200の許可数と中国向け出荷の停止、データセンター向け規則への中国商務部の反対表明、NVIDIAのCEOの復帰・議会証言・順守体制の拡大、11月19日の米中首脳会談の記録、アモデイ氏が示した停止の条件）。第7章の「条文で書けるのは入口の条件まで」という記述と、終章の最後の一文「最も動いている層には、まだ誰も、何も書けていない」を、中国の国務院令第837号にもとづいて訂正 |
 
 各版の詳細は [Releases](https://github.com/Leading-AI-IO/us-china-ai-competition/releases) を参照。
 

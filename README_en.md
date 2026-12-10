@@ -4,7 +4,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Language](https://img.shields.io/badge/Language-Japanese%20%7C%20English-blue)](docs/)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--23-brightgreen)](https://github.com/Leading-AI-IO/us-china-ai-competition/releases)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--10-brightgreen)](https://github.com/Leading-AI-IO/us-china-ai-competition/releases)
 
 <p align="left">
   <img src="./assets/ogp_design.png" width="90%">

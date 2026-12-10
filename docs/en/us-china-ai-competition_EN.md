@@ -657,6 +657,71 @@ What can be confirmed is the content of the provisions.<br/>
 The January rule drew a ceiling on the capability that may be transferred to China.<br/>
 The November rule drew a line on who may be allowed to use capability placed outside China.
 
+(Added on December 10, 2026)
+
+## Naming Moved on November 23
+
+In this chapter's addendum of November 23, this book wrote: "Naming has not moved either."<br/>
+On November 13, 2026, the Treasury Secretary had said that the authority to decide whether to place Megaspeed on the Entity List rests with the Department of Commerce.
+
+Ten days later, on November 23, BIS issued a final rule adding seven parties to the Entity List.<br/>
+The rule took effect the same day and was published in the Federal Register on November 25 (91 FR 76148-76150; Docket 261123-0006; RIN 0694-AK59).<br/>
+The seven parties added are as follows.
+
+| Destination under which the rule lists them | Party |
+| --- | --- |
+| Malaysia | MSFusion Sdn. Bhd. / PT Megaspeed International / Speedmatrix Sdn Bhd. |
+| Singapore | Apex Enterprise Solutions (Singapore) Private Limited / Megaspeed International Pte. Ltd. / Swiftdata Pte. Ltd. |
+| Thailand | Megaspeed (Thailand) Co., Ltd. |
+
+In transactions involving these seven parties, a license is required for all items subject to the Export Administration Regulations. Review is under a presumption of denial.<br/>
+As its reason, the rule writes only one sentence: that these parties present a significant risk of being or becoming involved in diverting advanced computing items to unauthorized end uses or end users.<br/>
+Neither China nor NVIDIA appears in the text of the rule. Apart from aliases and addresses, ownership is not described either.<br/>
+Press reports describe Apex as a company linked to China's Alibaba Group. This book cannot confirm that ownership from the text of the rule.
+
+This chapter wrote that the line around covered parties is drawn in two ways: by the location of headquarters and parent companies, and by naming.<br/>
+Naming has now reached companies headquartered outside the D:5 group countries.<br/>
+**Companies that stood outside the line of location were brought inside the line by name.**
+
+The next day, November 24, Malaysia's Ministry of Investment, Trade and Industry announced that it would tell every data-center operator in the country not to host these seven parties and not to provide them with space or services.<br/>
+In the same announcement, the ministry stated that, of the three parties the rule lists under Malaysia, PT Megaspeed International is, according to the records of the Malaysian Investment Development Authority, not an entity in Malaysia, nor a data-center operator or tenant in the country.<br/>
+Malaysia has been reported to require, since July 2025, its own permit for exporting or transshipping U.S.-made high-performance AI chips.
+
+This chapter read that Singapore wrote it does not enforce export controls imposed unilaterally by other countries.<br/>
+Malaysia, in response to the U.S. naming, issued guidance to its own data-center operators.<br/>
+**Faced with the same U.S. terms, two third countries wrote different ways of receiving them.**
+
+## The Number Licensed and the Number Shipped
+
+In the addendum of November 1, this chapter read from NVIDIA's own disclosure that H200 shipments were only a small fraction of the licensed amount and less than 1% of Data Center revenue in the most recent quarter.
+
+On November 19, 2026, Chairman Mast of the U.S. House Foreign Affairs Committee used his authority under the Export Control Reform Act to release license application information on NVIDIA's and AMD's AI chips for China.<br/>
+According to the committee, from December 2025 through May 2026, applications covered 3.4 million chips for China, and BIS approved more than 879,000.<br/>
+It has been reported that it is not clear how many of the approvals resulted in actual shipments to China.
+
+In December 2026, NVIDIA filed its quarterly report (Form 10-Q) for the quarter ended October 25, 2026. The company's own statements are as follows.
+
+* Data Center Hopper products revenue to China during the quarter was $2.4 billion. The H200 is a Hopper-generation product.
+* In November 2026, it announced that it is no longer shipping H200s into the China market.
+* At present, it is not pursuing licenses to ship a successor to the H200 into the China market.
+
+The report does not give a reason for stopping shipments.
+
+This chapter wrote that, on top of the amount the United States wrote "may be shipped," China layered a condition of "not letting them buy."<br/>
+In the following quarter, $2.4 billion in revenue was recorded. Then, in November, it was the selling side that announced it would stop shipping.<br/>
+The side that granted the licenses, the side that restricted sales, the side that sells. **The party that announced the halt was not the side that wrote the instruments.**<br/>
+This book does not judge why the selling side made that decision. The report does not say.
+
+## China Stated Its Opposition on November 17
+
+Regarding the data-center rule (see this chapter's addendum of November 23), a spokesperson for China's Ministry of Commerce answered as follows on November 17.
+
+> 美方做法背离两国元首达成的重要共识，破坏市场规则和国际经贸秩序，冲击全球半导体产业链供应链稳定。中方对此强烈不满，坚决反对。<br/>
+> (The U.S. approach deviates from the important consensus reached by the two heads of state, undermines market rules and the international economic and trade order, and disrupts the stability of global semiconductor industrial and supply chains. China is strongly dissatisfied with this and firmly opposes it.)
+
+The same answer states that if the United States insists on going its own way, China will take countermeasures.<br/>
+As of December 9, 2026, this book has not confirmed any announcement setting out Chinese countermeasures against this rule.
+
 ## What Is Happening on the Countable Side
 
 What the instrument delimits is compute performance and memory bandwidth.<br/>
@@ -706,6 +771,23 @@ The object of the controls was not the chip alone.
    <https://news.jp/i/1497339610790068616>
 11. Reuters, "Bessent says Treasury favored limits on Megaspeed" (November 13, 2026; remarks on CNBC; press report)<br/>
    <https://www.yahoo.com/news/politics/articles/bessent-says-treasury-favored-limits-141721285.html>
+
+(Added on December 10, 2026)
+
+12. Bureau of Industry and Security, U.S. Department of Commerce, "Additions to the Entity List," Federal Register Vol.91 No.226, pp.76148-76150 (FR Doc 2026-23999 / Docket 261123-0006 / RIN 0694-AK59; effective November 23, 2026, published November 25; seven parties in Malaysia, Singapore, and Thailand; presumption of denial; reason for the additions)<br/>
+   <https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm>
+13. The Star, "Two Malaysian entities added to US BIS entity list - Miti" (November 24, 2026; announcement by Malaysia's Ministry of Investment, Trade and Industry; guidance to data-center operators; the ministry's statement on PT Megaspeed International; press report)<br/>
+   <https://www.thestar.com.my/business/2026/11/24/two-malaysian-entities-added-to-us-bis-entity-list---miti>
+14. iThome, "美國將Megaspeed等7家東南亞公司列入實體清單" (November 24, 2026; Malaysia requiring a permit since July 2025 for exporting, re-exporting, or transshipping U.S.-made high-performance AI chips; press report)<br/>
+   <https://www.ithome.com.tw/news/180794>
+15. House Foreign Affairs Committee, "Chairman Brian Mast Exercises Legislative Authority to Publicly Release AI Chip License Information for China" (November 19, 2026; 3.4 million chips requested for China, more than 879,000 approved)<br/>
+   <https://foreignaffairs.house.gov/news/press-releases/chairman-brian-mast-exercises-legislative-authority-to-publicly-release-ai-chip-license-information-for-china>
+16. Reuters (published by the Taipei Times), "House describes Nvidia sales approved to China" (November 21, 2026; unclear how many approvals resulted in actual shipments; press report)<br/>
+   <https://www.taipeitimes.com/News/biz/archives/2026/11/21/2003868105>
+17. NVIDIA Corporation, "Form 10-Q, for the quarterly period ended October 25, 2026" (filed December 2026; Data Center Hopper products revenue to China of $2.4 billion; announcement in November 2026 that H200 shipments to China had stopped; not pursuing licenses for a successor)<br/>
+   <https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm>
+18. Ministry of Commerce of the People's Republic of China, "商务部新闻发言人就美商务部发布限制远程获取先进半导体相关措施答记者问" (November 17, 2026)<br/>
+   <https://www.mofcom.gov.cn/syxwfb/art/2026/art_3a69f2058b724dd39cd8ecddcaa4ab87.html>
 
 <br/>
 
@@ -868,6 +950,19 @@ This chapter wrote that the object of control moved from the thing to what the t
 Beyond that point, the November rule places its center of gravity less on counting weights as a product and more on asking who uses the compute.<br/>
 The clause prohibiting the transfer of products remains as a condition of case-by-case review.<br/>
 This book does not judge which will become the main instrument going forward. It records the two provisions side by side.
+
+(Added on December 10, 2026)
+
+## China's Draft Revision Is Still a Draft
+
+In the addendum of November 1, this chapter read that China's Ministry of Commerce and Ministry of Science and Technology published a draft revision adding 23 AI technology items to the catalog of technologies prohibited or restricted from export.<br/>
+The comment period closed on November 15, 2026.<br/>
+As of December 9, 2026, this book has not confirmed any announcement formally revising the catalog.<br/>
+Pre-export registration under the announcement remains required until the formal revision takes effect.
+
+On the U.S. side, the provision binding weights as an item disappeared in November (see the previous section).<br/>
+On the Chinese side, the revision adding AI technologies to the catalog remains a draft.<br/>
+**On both sides, the terms written on what models produce have not yet fully settled.**
 
 ## To Which Layer Have the Terms Been Written?
 
@@ -1455,6 +1550,72 @@ This book's account of the layer of people does not change.<br/>
 What instruments can write extends to the conditions at the entrance and the conditions of transactions.<br/>
 Whose target an executive becomes — no instrument can decide that.
 
+(Corrected and added on December 10, 2026)
+
+## Terms Were Written at the Exit, Too
+
+In the addendum of November 1, this chapter wrote: "What instruments can write goes only as far as the conditions at the entrance."<br/>
+**That statement already conflicted with the facts at the time.** China had written terms on the exit side.
+
+The Provisions of the State Council on Outbound Investment (《国务院关于对外投资的规定》, State Council Decree No. 837) were signed on May 5, 2026, promulgated on June 1, and took effect on July 1. They are the State Council's provisions governing outbound investment.<br/>
+Article 13 prohibits those making outbound investments from doing the following with goods, technologies, services, and related data whose export the state prohibits or restricts.
+
+> 不得以跨境派遣技术人员、组织人员赴其他国家（地区）工作、跨境提供技术指导、安排人员跨境培训等方式向其他国家（地区）转移国家禁止出口的货物、技术、服务及相关数据<br/>
+> (They shall not transfer goods, technologies, services, and related data whose export the state prohibits to other countries or regions by means such as dispatching technical personnel across borders, organizing personnel to work in other countries or regions, providing technical guidance across borders, or arranging cross-border training for personnel.)
+
+For items whose export is restricted, it prohibits transferring them by the same means without a license.
+
+In a "China Business Advisory" dated November 30, 2026, the U.S. Department of State, Department of Homeland Security, and Office of the U.S. Trade Representative listed six Chinese State Council decrees, including this one, and warned of the risks they pose to U.S. companies.<br/>
+The advisory describes Decree No. 837 as restricting Chinese entities from transferring technology, data, capital, and talent overseas without prior approval.
+
+What Article 13 binds is not the movement of people as such.<br/>
+**It writes people into the instrument as a route by which technology travels.**<br/>
+The United States wrote a condition, a fee, on people coming in (see this chapter's addendum of November 1).<br/>
+China wrote conditions of prohibition and license on people going out carrying technology.
+
+This chapter's conclusion does not change.<br/>
+The U.S. and Chinese instruments this book has confirmed do not determine the choice itself of which country an AI researcher goes to.<br/>
+What changes is the statement of how far instruments can write. **Terms are written at both the entrance and the exit.**
+
+(Added on December 10, 2026)
+
+## The Executive Who Resigned Returned Twelve Days Later
+
+This chapter's addendum of November 23 went as far as NVIDIA's board accepting Jensen Huang's resignation on November 11.
+
+On November 23, the board unanimously reinstated Jensen Huang as President, CEO, and director.<br/>
+The announcement states that, following a series of discussions and meetings with him, the board was satisfied with respect to his candor and ability to lead.<br/>
+It goes on to state that, in reaching its decision, the board received input from senior levels of the U.S. government and, based on that input, is confident that his reinstatement poses no national security risk.
+
+In the addendum of November 23, this book wrote that the Form 8-K does not state the reason for the resignation.<br/>
+The quarterly report filed in December does state a reason. The board accepted the resignation after considering Mr. Huang's lack of candor with respect to a series of relationships, including one with a former executive of Megaspeed.
+
+According to the same report, the SEC, the Department of Justice, the Department of Commerce, and multiple state authorities are investigating matters including Megaspeed, former and current NVIDIA customers, export control compliance, and the company's disclosures.<br/>
+On December 1 and 2, Jensen Huang and the company's general counsel sat for closed-door transcribed interviews before the House Foreign Affairs Committee and the House Select Committee on China.<br/>
+On December 3, Jensen Huang testified at a public hearing of the Senate Banking Committee.
+
+The written statement Jensen Huang submitted to the committee says the following.
+
+* He did not believe Megaspeed was diverting chips to China.
+* NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China.
+* But he has come to recognize that no company alone can stop smuggling.
+
+Three days earlier, on November 30, NVIDIA announced an expansion of its export control and national security compliance programs.
+
+* It will require non-U.S. neocloud providers (cloud operators that rent out GPUs) to use Fleet Intelligence, a tool that verifies the identity and location of products and can be used for BIS audits.
+* It will apply the Department of Commerce's remote access rules (see the addendum to Chapter 3) worldwide.
+* It will continue post-shipment verifications at customer sites.
+* It will appoint a chief compliance officer overseeing company-wide compliance, including export controls.
+
+The same announcement states that NVIDIA supports congressional legislation giving the remote access rules a statutory basis.
+
+The addendum of November 23 wrote that the November rule placed the duty to verify on sellers and data centers.<br/>
+The selling side built that duty into its product. **For non-U.S. neocloud providers, a function that verifies location has become a condition of doing business.**<br/>
+And the selling side itself says that one company cannot stop it alone.
+
+This book does not judge who was a spy.<br/>
+As of December 9, 2026, none of the investigations listed here has announced a conclusion.
+
 ## What the Last Layer Shows
 
 In the competition to write the terms, two things could not be written.
@@ -1501,6 +1662,24 @@ But **what can be controlled and what decides the outcome are not necessarily th
 12. Bureau of Industry and Security, U.S. Department of Commerce, "Addressing Remote Access to Advanced Semiconductors," Federal Register Vol.91 No.222, pp.74970-74999 (FR Doc 2026-23529; published and effective November 19, 2026; the note on verifying ownership or control, and the preamble's statement on corporate restructurings and spinoffs)<br/>
    <https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm>
 
+(Corrected and added on December 10, 2026)
+
+13. State Council of the People's Republic of China, "国务院关于对外投资的规定" (Decree No. 837; signed May 5, 2026, promulgated June 1, effective July 1; Article 13)<br/>
+   <https://www.gov.cn/zhengce/content/202606/content_7070755.htm>
+14. U.S. Department of State, "China Business Advisory: Recent China State Council Decrees Represent Heightened Risks for American Businesses Operating in or Doing Business with the People's Republic of China" (November 30, 2026; advisory by the Department of State, Department of Homeland Security, and USTR; description of Decree No. 837)<br/>
+   <https://www.state.gov/releases/office-of-the-spokesman/2026/11/china-business-advisory-recent-china-state-council-decrees-represent-heightened-risks-for-american-businesses-operating-in-or-doing-business-with-the-peoples-republic-of-china/>
+
+(Added on December 10, 2026)
+
+15. NVIDIA Corporation, "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director" (November 23, 2026)<br/>
+   <https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director>
+16. NVIDIA Corporation, "Form 10-Q, for the quarterly period ended October 25, 2026" (filed December 2026; reason for accepting the resignation; government investigations; interviews of December 1 and 2 and the hearing of December 3)<br/>
+   <https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm>
+17. Jensen Huang, "Statement of Jensen Huang, US Senate Banking Committee" (December 3, 2026; written testimony)<br/>
+   <https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf>
+18. NVIDIA Corporation, "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs" (November 30, 2026)<br/>
+   <https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/>
+
 <br/>
 
 ---
@@ -1531,6 +1710,12 @@ In the "Alliances" row of the table above, the Chinese-side entry "an action pla
 The "Compute" row of the table above now also includes the rule that took effect on November 19, 2026 (FR Doc 2026-23529): a license requirement for data centers wherever located (more than 12,000,000 in aggregate TPP), and the naming of five countries (see the addendum to Chapter 3).<br/>
 The two clauses in the "Products" row remain. ECCN 4E091, which had been placed as a separate provision, was removed by the same rule (see the addendum to Chapter 4).<br/>
 The suspension period in the "Upstream" row was extended to January 10, 2027 (see the addendum to Chapter 2).
+
+(Added on December 10, 2026)
+
+Naming has been added to the "Compute" row of the table above. On November 23, 2026, seven parties including Megaspeed were placed on the Entity List (see the addendum to Chapter 3).<br/>
+On the "People" row: China had written an instrument prohibiting the transfer of export-controlled technology by dispatching people in the course of outbound investment (see the correction and addendum to Chapter 7). Because it is not an instrument determining the movement of people as such, the judgment in this row ("None") does not change.<br/>
+The phrase "Cannot be written into instruments" in this row should be read as meaning that no instrument determines the choice itself of which country an AI researcher goes to (see the correction to the last sentence of the Final Chapter).
 
 Six layers have a party writing the terms.<br/>
 The last one does not.
@@ -1611,6 +1796,43 @@ This book does not judge which account accurately represents the content of the 
 4. Executive Order 14434, "Inaugurating the Era of Super Intelligence," Federal Register Vol.91 No.190, pp.63129-63130 (signed September 29, 2026; published October 2)<br/>
    <https://www.govinfo.gov/content/pkg/FR-2026-10-02/html/2026-20321.htm>
 
+(Added on December 10, 2026)
+
+## Two Names Side by Side in One Meeting Record
+
+On November 19, 2026, President Xi Jinping and President Trump met in Shenzhen.<br/>
+The record of the meeting published by China's Ministry of Foreign Affairs writes the two leaders' remarks as follows.
+
+* President Xi: 中美应当加强沟通和协调，防范人工智能安全风险，确保人工智能始终处于人类控制之下。<br/>
+(China and the United States should strengthen communication and coordination, guard against the safety risks of artificial intelligence, and ensure that artificial intelligence always remains under human control.)
+* President Trump: 双方应保持美中关系稳定发展势头，在农产品、能源、超级智能等领域加强合作<br/>
+(The two sides should maintain the momentum of stable development in U.S.-China relations and strengthen cooperation in areas such as agricultural products, energy, and super intelligence.)
+
+In September, the two names were split between the two countries' announcements.<br/>
+In November, within a single Chinese record, they were written separately for each speaker.<br/>
+**In the same record of the same meeting, "人工智能" (artificial intelligence) and "超级智能" (super intelligence) stand side by side.**
+
+The word "对话" (dialogue) does not appear in the same record.<br/>
+In September, both countries' announcements said the next dialogue would be held in November (by November, on the U.S. side).<br/>
+As of December 9, 2026, this book has not reached any announcement by either government showing that the dialogue was held in November.
+
+## The Conditions for Stopping, Too, Named the Other Side
+
+On December 6, 2026 (U.S. time), Anthropic CEO Dario Amodei said in a post on X that neither Anthropic nor the U.S. AI industry should stop development unilaterally.<br/>
+According to Reuters and others, in the same post he wrote that he would support a pause if it were a "truly global, verifiable pause that included China."<br/>
+He also said the chance of such a pause being realized is very low.
+
+The September essay wrote, as a precondition for slowing the pace, what not to give China (see this chapter's addendum of September 16).<br/>
+The December post wrote, as a precondition for stopping, that China join and that this can be verified.<br/>
+**Both slowing down and stopping are written as conditions on what the other side does.**
+
+### References (added on December 10, 2026)
+
+1. Ministry of Foreign Affairs of the People's Republic of China, "习近平会见美国总统特朗普" (November 19, 2026)<br/>
+   <https://www.mfa.gov.cn/web/ziliao_674904/zt_674979/dnzt_674981/xjpcxytjhzz/zxxx_159275/202611/t20261119_12062924.shtml>
+2. Reuters (published by Euronext), "Anthropic CEO says US should only pause AI development if China does too" (December 7, 2026; content of Amodei's post on X; press report)<br/>
+   <https://live.euronext.com/en/financial-news/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too>
+
 ## Three Anticipated Objections
 
 ### Objection 1: This is not competition but interdependence
@@ -1662,6 +1884,16 @@ The second and third examples do not fit. **There are places outside the instrum
 This book's proposition rests on identifying the party writing the terms.<br/>
 How far the written terms actually take effect, this book has not measured.<br/>
 The limit this objection pointed to has become more concrete than it was at the first edition.
+
+(Added on December 10, 2026)
+
+In the addendum of November 23, this book gave as its second example that another country does not enforce written rules as its own law.<br/>
+Since then, it has become clear that third countries do not receive them in only one way. Malaysia's Ministry of Investment, Trade and Industry announced that it would tell domestic data-center operators not to host the seven parties the United States named (see the addendum to Chapter 3).<br/>
+Naming moved as well. The Entity List placement that the Treasury Secretary said on November 13 was the Department of Commerce's to decide was made ten days later.<br/>
+The investigations around Megaspeed, the third example, have not yet announced a conclusion. NVIDIA's quarterly report states that the SEC, the Department of Justice, the Department of Commerce, and multiple state authorities are investigating.
+
+Places that the writing side's discretion does not reach remain.<br/>
+But what happens in those places differs from one third country to another.
 
 ### Objection 3: The frame of "a competition to write the terms" is itself unverified
 
@@ -1722,6 +1954,13 @@ For the judgment withheld in Chapter 2, an announcement has been issued.<br/>
 The events surrounding NVIDIA and Megaspeed are ongoing. This book has written in the main text only what could be confirmed in documents of public agencies, and has stated explicitly where an account rests on press reports.<br/>
 When the investigations produce results, the next edition will record whether the statements in this edition were right or wrong.
 
+(Added on December 10, 2026)
+
+On December 10, 2026, additions reflecting developments from late November through December 9, 2026 were made to Chapters 3, 4, and 7 and to the Final Chapter.<br/>
+At the same time, a statement in Chapter 7 and the last sentence of the Final Chapter were corrected. The addendum of November 1 wrote that what instruments can write goes only as far as the conditions at the entrance. But China had, by then, already written terms on the exit side.<br/>
+**Part of what this book said had not been written, had been written.** This book records that miss as an edition.<br/>
+As of December 9, 2026, none of the investigations surrounding NVIDIA and Megaspeed has announced a conclusion.
+
 But something will not be updated.<br/>
 **The disposition to confirm, in documents, who is writing the terms.**
 
@@ -1736,6 +1975,13 @@ I receive no funding from either side. **That is why I can write this.**
 **Follow the numbers, and you can speak of victory and defeat.** <br/>
 But without following the documents, you cannot know what changes next.<br/>
 And for the layer that is moving most, no one has yet written anything at all.
+
+(Corrected on December 10, 2026)
+
+"No one has yet written anything at all" in the sentence above was too strong.<br/>
+Terms are written in the layer of people, too. The United States imposed a fee on people coming in, and China prohibited dispatching people who carry technology (see the correction and addendum to Chapter 7).<br/>
+What has not been written is the choice itself of which country an AI researcher goes to.<br/>
+**In the layer that is moving most, no one has yet written where people go.**
 
 <br/>
 ---

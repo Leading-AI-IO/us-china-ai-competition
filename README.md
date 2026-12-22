@@ -5,7 +5,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Language](https://img.shields.io/badge/Language-Japanese%20%7C%20English-blue)](docs/)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--10-brightgreen)](https://github.com/Leading-AI-IO/us-china-ai-competition/releases)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--23-brightgreen)](https://github.com/Leading-AI-IO/us-china-ai-competition/releases)
 
 <p align="left">
   <img src="./assets/ogp_design.png" width="90%">
@@ -67,6 +67,10 @@
 
 そして最後の層だけが、条文で動かせない。米国へ移動するAI研究者・開発者は2017年比89%減、直近1年で80%減であり、純流入は2022年の324.6から2025年の26.0へ落ちている。規制も資源も国家が動かせるが、人の移動は動かせない。
 
+（2026年12月23日訂正）
+
+人の層の上の記述は、正確ではなかった。中国は、2026年9月15日に施行した国務院令第841号で、輸出管理や技術の輸出入管理の規定に違反し、国の技術の安全などを害するおそれのある中国公民の出国を、止められるようにしている。米国は、入ってくる人に手数料を課している。国は、出ていく人を止めることはできる。だが、来てもらうことは、条文では書けない。**条文で書けないのは、人の移動のすべてではなく、その人がどの国を選ぶかである。**
+
 中心命題は一つである。**決まっているのは、どちらが強いかではない。相手が使える条件を、どちらが書くかである。**
 
 なお本書は、一次資料に到達できなかった層を扱わない。半導体製造装置の国別シェア、半導体材料の供給構成、レアアースの精製能力の国別内訳、AI分野に限定した標準必須特許の保有状況——いずれも主題に関わるが、有料レポートを原典とする再引用しか存在しないか、統一された定義の公開集計が存在しない。**到達できなかったものを、到達したかのように書かない。**
@@ -95,6 +99,7 @@
 | [**v2.0**](https://github.com/Leading-AI-IO/us-china-ai-competition/releases/tag/v2.0) | 2026-11-01 | 第2・3・4・6・7章と終章に、8月以降の動きを追記。第6章・終章の陣営の層の記述（中国側に名簿がない／Pax Silica 24署名）を訂正 |
 | [**v2.1**](https://github.com/Leading-AI-IO/us-china-ai-competition/releases/tag/v2.1) | 2026-11-23 | 第2・3・4・7章と終章に、11月の動きを追記（中国のレアアース規制と米国の関連会社規則の停止延長、NVIDIA・Megaspeedをめぐる捜査と発表、データセンター向けの新規則 §744.24、ECCN 4E091の削除とAI Diffusion Ruleの正式廃止） |
 | [**v2.2**](https://github.com/Leading-AI-IO/us-china-ai-competition/releases/tag/v2.2) | 2026-12-10 | 第3・4・7章と終章に、11月下旬から12月9日までの動きを追記（Megaspeedなど7主体のエンティティリスト掲載とマレーシアの対応、H200の許可数と中国向け出荷の停止、データセンター向け規則への中国商務部の反対表明、NVIDIAのCEOの復帰・議会証言・順守体制の拡大、11月19日の米中首脳会談の記録、アモデイ氏が示した停止の条件）。第7章の「条文で書けるのは入口の条件まで」という記述と、終章の最後の一文「最も動いている層には、まだ誰も、何も書けていない」を、中国の国務院令第837号にもとづいて訂正 |
+| [**v2.3**](https://github.com/Leading-AI-IO/us-china-ai-competition/releases/tag/v2.3) | 2026-12-23 | 第2・3・4・6・7章と終章に、12月22日までの動きを追記（米議会が可決した2026年輸出管理現代化法案S. 6088、47主体のエンティティリスト追加とPT Megaspeed Internationalの項目の修正、シンガポールの検査官任命、AIモデルの抽出を対象とする条文、世界人工知能協力機構の始動、12月15日の米中首脳会談の記録、1月10日に期限を迎える二つの停止）。第7章・終章の人の層の記述（人の移動そのものを定めた条文はない）を、中国の国務院令第841号にもとづいて訂正。12月8日の起訴に触れていなかった第7章の記述を補正 |
 
 各版の詳細は [Releases](https://github.com/Leading-AI-IO/us-china-ai-competition/releases) を参照。
 

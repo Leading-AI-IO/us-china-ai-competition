@@ -4,7 +4,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Language](https://img.shields.io/badge/Language-Japanese%20%7C%20English-blue)](docs/)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--10-brightgreen)](https://github.com/Leading-AI-IO/us-china-ai-competition/releases)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--23-brightgreen)](https://github.com/Leading-AI-IO/us-china-ai-competition/releases)
 
 <p align="left">
   <img src="./assets/ogp_design.png" width="90%">
@@ -59,6 +59,10 @@ The statement above on the alliance layer was already inconsistent with the fact
 
 Only the final layer resists being written into terms. Inbound movement of AI researchers and developers to the United States is down 89% from 2017 and down 80% in the past year alone; net inflow has fallen from 324.6 in 2022 to 26.0 in 2025. States can move regulation and resources. They cannot move people.
 
+(Corrected on December 23, 2026)
+
+The statement above on the people layer was not accurate. Under State Council Decree No. 841, in force since September 15, 2026, China can stop Chinese citizens from leaving the country when they have violated provisions on export control or technology import and export in a way that may endanger, among other things, the state's technological security. The United States charges a fee on people coming in. A state can stop people from leaving, but it cannot write an instrument that makes people come. **What cannot be written is not all movement of people, but which country a person chooses.**
+
 The central claim is one sentence. **What is being decided is not which side is stronger, but which side writes the terms the other must work under.**
 
 This book also declines the layers it could not reach in primary sources: national shares of semiconductor manufacturing equipment, the composition of materials supply, national breakdowns of rare-earth refining capacity, and holdings of standard-essential patents specific to AI. Each bears on the subject, but only re-citations of paid market reports exist, or no public tabulation under a unified definition exists. **What could not be reached is not written as though it had been.**
@@ -87,6 +91,7 @@ Rules will be amended, controls suspended, signatories added, and statistics rew
 | [**v2.0**](https://github.com/Leading-AI-IO/us-china-ai-competition/releases/tag/v2.0) | 2026-11-01 | Additions to Chapters 2, 3, 4, 6, 7 and the Final Chapter reflecting developments since August; corrections to the alliance layer in Chapter 6 and the Final Chapter (the Chinese side having no roster / 24 Pax Silica signatures) |
 | [**v2.1**](https://github.com/Leading-AI-IO/us-china-ai-competition/releases/tag/v2.1) | 2026-11-23 | Additions to Chapters 2, 3, 4, 7 and the Final Chapter reflecting November's developments (extensions of China's rare-earth suspension and the U.S. Affiliates Rule suspension; the investigations and announcements surrounding NVIDIA and Megaspeed; the new data-center rule, §744.24; removal of ECCN 4E091 and formal rescission of the AI Diffusion Rule) |
 | [**v2.2**](https://github.com/Leading-AI-IO/us-china-ai-competition/releases/tag/v2.2) | 2026-12-10 | Additions to Chapters 3, 4, 7 and the Final Chapter reflecting developments from late November through December 9 (Entity List placement of seven parties including Megaspeed and Malaysia's response; H200 license numbers and the halt of shipments to China; China's Ministry of Commerce opposing the data-center rule; NVIDIA's CEO reinstatement, congressional testimony, and expanded compliance programs; the record of the November 19 U.S.-China leaders' meeting; the conditions Amodei set for a pause). Correction to Chapter 7's statement that instruments can write only conditions at the entrance, and to the last sentence of the Final Chapter ("no one has yet written anything at all" in the layer that is moving most), based on China's State Council Decree No. 837 |
+| [**v2.3**](https://github.com/Leading-AI-IO/us-china-ai-competition/releases/tag/v2.3) | 2026-12-23 | Additions to Chapters 2, 3, 4, 6, 7 and the Final Chapter reflecting developments through December 22 (the Export Controls Modernization Act of 2026, S. 6088, passed by the U.S. Congress; 47 parties added to the Entity List and the entry for PT Megaspeed International revised; Singapore's appointment of an inspector; provisions targeting the extraction of AI models; the World Artificial Intelligence Cooperation Organization beginning operations; the record of the December 15 U.S.-China leaders' meeting; two suspensions expiring on January 10). Correction to the people layer in Chapter 7 and the Final Chapter (that no instrument governs the movement of people itself), based on China's State Council Decree No. 841. Chapter 7's omission of the December 8 indictment remedied |
 
 See [Releases](https://github.com/Leading-AI-IO/us-china-ai-competition/releases) for details on each version.
 

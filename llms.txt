@@ -171,6 +171,37 @@
   investigative subpoena), the book separates what is unconfirmed and
   states that it does not judge who was a spy
 
+- (Added on December 23, 2026) Further additions through December 22, 2026:
+  the Export Controls Modernization Act of 2026 (S. 6088) passed the U.S.
+  Senate on December 20 and the House on December 21 (331-0) and had been
+  neither signed nor vetoed as of December 22. It carries the January
+  rule's figures into statute: licenses denied at a TPP of 21,000 or more
+  or DRAM bandwidth of 6,500 GB/s or more for parties located in a country
+  of concern, shipments to China and Macau capped at 50% of those for U.S.
+  end use, 15 days' notice to Congress before approval, and no change to
+  the parameters for 18 months. The book states that the line has barely
+  moved and that what changes is who draws it. Section 3 extends U.S.
+  controls to allied chipmaking equipment if allies do not adopt their own
+  within 150 days; Section 6 targets industrial-scale extraction of
+  closed-source AI models. A BIS rule effective December 18, 2026 (91 FR
+  84485) added 47 parties to the Entity List; of 46 entries related to
+  advanced semiconductors and servers, 3 are under China and 3 under
+  Japan. The World Artificial Intelligence Cooperation Organization began
+  operating on December 19, 2026. Both China's suspension of its October
+  2025 controls and the U.S. suspension of the Affiliates Rule expire on
+  January 10, 2027
+
+- (Corrected on December 23, 2026) The book's earlier statement that no
+  instrument governs the movement of people itself was wrong. Article 4 of
+  China's State Council Decree No. 841, in force since September 15, 2026,
+  allows the commerce department and other authorities to bar a Chinese
+  citizen from leaving the country for violating export control or
+  technology import-export provisions in a way that may endanger the
+  state's industrial or technological security. The revised conclusion: a
+  state can stop people from leaving and can charge a fee on people coming
+  in, but cannot write an instrument that makes people come. What remains
+  unwritten is which country a person chooses
+
 - The book's final layer is the one no instrument reaches: AI researchers
   and developers moving to the United States are down 89% from 2017 and
   80% in the past year, with net inflow falling from a 2022 peak of 324.6

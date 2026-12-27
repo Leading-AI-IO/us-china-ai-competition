@@ -170,6 +170,12 @@ Grant counts are a number produced by systems of application and examination; fo
 **They measure different things.** The former measures activity, the latter influence.<br/>
 Nothing in the data licenses calling either one the "true" measure of strength.
 
+(Added on December 28, 2026)
+
+The figure of 15,920 for the United States is taken from a chart in the source (15.92 thousand).<br/>
+The body text of the same source gives the U.S. count as 15,290. **Within a single report, the chart and the text disagree.**<br/>
+This book uses the figure in the chart. Whichever is taken, China leads, and by more than six times.
+
 ## Change the Denominator and a Non-Participant Takes the Lead
 
 That South Korea leads on a per-100,000-population basis is not a mere footnote.
@@ -390,6 +396,58 @@ This time, too, the matter may stay open until the last moment.<br/>
 And January 10 is also the deadline for the Affiliates Rule that the United States is holding in suspension (see the November 23 addendum to Chapter 3).<br/>
 The controls China has suspended and the controls the United States has suspended reach their deadline on the same day.
 
+(Added on December 28, 2026)
+
+## The Agreement Now Runs to July. The Date in the Announcements Has Not Yet Moved
+
+On December 23, 2026, U.S. Treasury Secretary Bessent and Trade Representative Greer announced that the two countries had agreed to extend their trade truce by six months, to July 10, 2027.<br/>
+The next day, December 24, China's Ministry of Commerce announced the same agreement. Its announcement contains this sentence.
+
+> 双方将根据各自国内程序，适时公布落实延期的相关公告。<br/>
+> (Both sides will, in accordance with their respective domestic procedures, publish at an appropriate time the announcements implementing the extension.)
+
+The extension has been decided. The announcements that carry it out are still to come.
+
+```mermaid
+graph TD
+    A["Agreement<br/>──────<br/>Announced<br/>December 23 and 24<br/>New deadline:<br/>July 10, 2027"] --> B["China's announcement<br/>──────<br/>Suspension of controls on<br/>rare earths and other items<br/>Deadline still January 10"]
+    A --> C["U.S. Federal Register<br/>──────<br/>Suspension of the<br/>Affiliates Rule<br/>Deadline still January 10"]
+    B --> D["Documents that<br/>rewrite the deadline<br/>──────<br/>Not confirmed<br/>as of December 27"]
+    C --> D
+
+    style A fill:#1F1F23,stroke:#4A4A52,color:#E8E6E1
+    style B fill:#2A1416,stroke:#8F2D33,color:#F0E6E4
+    style C fill:#161A2A,stroke:#3C3B6E,color:#E4E6F0
+    style D fill:#FFFFFF,stroke:#8A8A90,stroke-width:2px,color:#0A0B0D
+```
+
+Last time, things happened in the same order. The extension was announced in September, and the formal announcement came out dated November 9, the day before the deadline.
+
+The intention to extend had been stated before December 23. At a press conference on December 17, a spokesperson for China's Ministry of Commerce said that the two sides would carry out a further extension of the joint arrangement. The addendum of December 23 did not mention this remark. It is supplied here.
+
+Accounts of what the extension covers do not agree.<br/>
+A senior U.S. administration official reportedly said that the agreement is narrow and does not cover export controls.<br/>
+But the fact sheet the White House published on November 1, 2025 lists the suspension of the Affiliates Rule as a U.S. commitment (see the November 23 addendum to Chapter 3). China's Ministry of Commerce, too, named the same commitment as part of the agreement on October 30, 2025. The Affiliates Rule is an export control rule.<br/>
+This book does not judge which account applies to the present extension.<br/>
+**The place to check is not a remark. It is the announcements and the Federal Register notice due by January 10.**
+
+## China Imposed Fines for Unlicensed Exports
+
+On December 23, 2026, China's Ministry of Commerce announced administrative penalties against two Japanese-invested companies in China.<br/>
+The reason given is that they evaded export controls and exported large quantities of gallium metal without a license.
+
+| Company | Fine |
+| --- | --- |
+| Shin-Etsu (Changting) Technology (信越（长汀）科技) | About 445 million yuan |
+| Ganzhou Santoku Rare Earth Industries (赣州三德稀土产业) | 73.5518 million yuan |
+
+Their illegal gains will also be confiscated. The fines are reported to be the largest on record.<br/>
+Gallium is not a rare earth. But it is a semiconductor material, and one China requires a license to export.<br/>
+The finding of a violation is that of China's Ministry of Commerce. This book does not judge whether it is correct.
+
+This chapter read that China decides the quantity, scope, timing, and recipients of what may be released.<br/>
+**Companies found to have broken the terms it set have been punished.** The terms are not merely written.
+
 ## What Is Decided Upstream Becomes Invisible Downstream
 
 Rare earths may not look like a story about AI.<br/>
@@ -433,6 +491,21 @@ The next chapter reads instruments that placed a ceiling not on quantity but **o
    <https://us.china-embassy.gov.cn/zgyw/202612/t20261216_12080788.htm>
 9. 新加坡新闻 (xinjiapo.news), "特朗普与习近平会后举行私人晚宴，美中贸易休战期限临近" (December 2026; rare earths and an extension of the trade truce discussed; press report citing a person familiar with the matter)<br/>
    <https://www.xinjiapo.news/news/456306>
+
+(Added on December 28, 2026)
+
+10. Ministry of Commerce of the People's Republic of China, "中美就吉隆坡经贸磋商联合安排延期达成共识" (December 24, 2026; extension to July 10, 2027, with implementing announcements to be published at an appropriate time)<br/>
+   <https://www.mofcom.gov.cn/syxwfb/art/2026/art_53ed777ad568450b8ea17c31a795f9f1.html>
+11. Reuters (published by U.S. News), "US, China Agree to Extend Trade Truce for Six Months Despite Chip Tensions" (December 23, 2026; announcement by Treasury Secretary Bessent and Trade Representative Greer; remark by a senior U.S. administration official that export controls are not covered; press report)<br/>
+   <https://www.usnews.com/news/top-news/articles/2026-12-23/us-and-china-agree-on-6-month-extension-of-busan-trade-pact>
+12. Xinhua, "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期" (December 17, 2026; remarks by the Ministry of Commerce spokesperson at a press conference)<br/>
+   <https://www.news.cn/20261217/f13f471895214ada9c6470901d11696d/c.html>
+13. People's Daily, "商务部新闻发言人就中美吉隆坡经贸磋商联合安排答记者问" (October 30, 2025; one-year U.S. suspension of the Affiliates Rule and one-year Chinese suspension of the October 9 measures)<br/>
+   <https://www.peopleapp.com/column/30050638508-500007174396>
+14. Ministry of Commerce of the People's Republic of China, "商务部新闻发言人就两起行政处罚案答记者问" (December 23, 2026; penalties against two Japanese-invested companies, unlicensed export of gallium metal, amounts of the fines)<br/>
+   <https://www.mofcom.gov.cn/syxwfb/art/2026/art_ab3ef3ab357b4dfeb4eafbeacdf9ee71.html>
+15. The Japan Times, "China imposes record fines on Japan firms over mineral exports" (December 23, 2026; English names of the two companies; the fines being a record; press report)<br/>
+   <https://www.japantimes.co.jp/business/2026/12/23/companies/china-fines-japan-firms-mineral-exports/>
 
 <br/>
 
@@ -880,6 +953,107 @@ As of December 22, 2026, this book has not confirmed any announcement setting ou
 
 **When we say "the United States is writing the terms," that United States is not one actor.** The President, the Department of Commerce, and Congress are each giving a different answer.
 
+(Corrected on December 28, 2026)
+
+Three points in this chapter's addendum of December 23 are revised.
+
+* The statement that Congress "passed a bill prohibiting exports of the most advanced semiconductors to China" was too broad. What the bill bars from licensing are semiconductors at or above a set level of performance (see the table in "The Rule's Numbers Are About to Become Statute"). Those below the line remain eligible for a license, subject to conditions such as notice to Congress.
+* The statement that an entry "was rewritten 25 days after it was made" counts from November 23, the day PT Megaspeed International was placed on the list.
+* On the December 8 indictment, this book had not reached the Department of Justice release. According to the release, two of the three defendants had already been charged in March 2026. The one newly added in December was a single defendant.
+
+(Added on December 28, 2026)
+
+## The President Wrote That He Would Let the Bill Through Unsigned
+
+S. 6088 was reportedly sent to the President on December 21, 2026.<br/>
+In the week that followed, his answer changed twice.
+
+| Date (U.S. time) | President Trump's answer |
+| --- | --- |
+| December 22 | Asked whether he would sign, he said, in effect, wait and see |
+| December 24 | Told NBC News that he would sign |
+| December 27 | Wrote on social media that he would not sign, but would allow the bill to move forward |
+
+The post of December 27 also gives reasons. The bill is not necessary, it says, and does serious damage to the relationship with China.<br/>
+It also says that a very large purchase of farm products China had been preparing is now lost. This is the President's claim. This book has not confirmed any document in which the Chinese side announced the same.
+
+A bill can become law without a signature.<br/>
+If the President neither signs nor vetoes it within ten days of receiving it, not counting Sundays, the bill becomes law as it stands, so long as Congress is in session. The deadline is reported to be January 1, 2027.<br/>
+**As of December 27, 2026, it is not yet law.**
+
+This book compared the final text sent to the President with the Senate-passed version read in the addendum of December 23. The provisions were the same.<br/>
+The figures and deadlines in the table of that addendum therefore apply to the final version as they stand.
+
+If the bill becomes law, the Department of Commerce must submit a list of semiconductor manufacturing equipment with no substitute to congressional committees within 90 days of enactment.<br/>
+**Terms the President called "not necessary" would be carried out by that same President's Department of Commerce.**<br/>
+This chapter wrote that when we say "the United States is writing the terms," that United States is not one actor. In the post of December 27, the President himself put that in writing.
+
+## The Allies Objected. None Said It Would Write the Controls Itself
+
+Section 3 of the bill presses allies that make the equipment to write their own controls or have the United States write them.<br/>
+Three answers came right after Congress passed it.
+
+| Country or region | Date | Position made public |
+| --- | --- | --- |
+| EU (European Commission) | December 21 | Regrets the adoption. Export controls that reach beyond a country's borders are not an appropriate approach between close partners. Will continue to oppose any implementation that harms the EU and its member states |
+| Netherlands | December 21 | Unnecessary and unwise. There is no justification for forcing allies to revise their export controls. Will keep opposing implementation together with its European partners |
+| Japan | December 22 | Concerned that it may undermine the premise that countries cooperate on export controls under their own sovereignty. Declines to comment on the effect on Japanese companies, as the bill is not yet law |
+
+All three rest on the premise that a country decides its own export controls.<br/>
+And none of them said it would write the same controls as the United States.<br/>
+**If the bill becomes law, the 150-day clock starts with the objections still standing.**
+
+Japan has one more question awaiting an answer: the three companies on the Entity List.<br/>
+At a press conference on December 22, Minister of Economy, Trade and Industry Akazawa said that Japan is asking the U.S. government for the reasons behind the listings, and asking the listed companies whether they did anything that may have been the reason. One of the three had been approved for a subsidy from his ministry.
+
+## Orders From a Company That Could Not Pass Screening Were Placed Under Other Names
+
+The Department of Justice release of December 8 describes in concrete terms, based on the indictment, how servers are alleged to have moved.<br/>
+The three defendants are accused of conspiring to divert servers containing NVIDIA GPUs to China.
+
+```mermaid
+graph TD
+    A["Megaspeed<br/>──────<br/>Cannot pass the screening<br/>of a U.S. server maker"] --> B["Orders under other names<br/>──────<br/>A Japanese company and<br/>a Southeast Asian company<br/>are used"]
+    B --> C["Getting past inspections<br/>──────<br/>Non-working replica servers<br/>are put on display"]
+    C --> D["The real servers<br/>go to China"]
+
+    style A fill:#161A2A,stroke:#3C3B6E,color:#E4E6F0
+    style B fill:#1F1F23,stroke:#4A4A52,color:#E8E6E1
+    style C fill:#1F1F23,stroke:#4A4A52,color:#E8E6E1
+    style D fill:#FFFFFF,stroke:#8A8A90,stroke-width:2px,color:#0A0B0D
+```
+
+The diagram combines the methods the indictment alleges into one flow. The replicas are alleged in the part of the case concerning the two defendants charged earlier.<br/>
+According to the release, one defendant asked a broker to use a Japanese company to order more than 1,000 servers. The release does not name that company. Whether it is one of the three Japanese parties on the Entity List cannot be read from the release.
+
+The department does not name the manufacturer either. Press reports identify it as Super Micro Computer.<br/>
+On December 24, The New York Times reported that the company's board had been warned as early as 2024 that sales might violate export controls. The company says it found no evidence that any current member of senior management knew of the diversion.<br/>
+Neither that company nor Megaspeed has been charged in this case. An indictment is not a finding of guilt. The three defendants are presumed innocent until proven guilty.
+
+This chapter wrote that writing one name stops dealings with that company in principle.<br/>
+What the indictment describes is the other side of that. **Stop one name, and another name is used.**
+
+## Singapore Turns to Its Law on the Proceeds of Crime
+
+On December 24, 2026, it was reported from court records that prosecutors in Singapore plan to charge Megaspeed on December 28. It will be the first time the company faces criminal charges there.<br/>
+The law to be used provides for, among other things, confiscating the benefits of crime. There are two charges: moving the benefits of one's own crime, and moving the benefits of another's crime while knowing, or having reason to know, what they are.<br/>
+Which crime the benefits came from, and how much is involved, has not been reported. Megaspeed has denied wrongdoing.
+
+The addendum of December 23 read the appointment of an inspector under the Companies Act. This time it is a criminal law.<br/>
+Neither is an export control law.<br/>
+**Without enforcing the U.S. terms, Singapore is closing in on the same company under its own law.** That stance has not changed.
+
+## China's Answer Is Still Only Advance Notice
+
+China has answered the bill with one strong statement after another.
+
+* On December 23, Reuters reported that China was considering broad restrictions on rare earth exports in retaliation. An outright ban, and an extension of controls to foreign-made chipmaking equipment containing Chinese rare earths, are reportedly among the options. Reuters said it could not determine whether any decision had been made.
+* On December 25, China's Ministry of Commerce said that China will resolutely take countermeasures. If the bill is implemented and supply chains are thrown into disorder, it said, the United States will bear full responsibility.
+* On December 27, the ministry said it had completed two trade barrier investigations into the United States and reached its conclusions. They examined whether the United States is disrupting global supply chains and whether it is impeding trade in green products. The conclusions will be published at an appropriate time.
+
+The trade barrier investigations were opened in March in response to U.S. investigations of China. China has not said that they are countermeasures against this bill.<br/>
+**As of December 27, 2026, this book has not confirmed any announcement setting out countermeasures against the bill.** What will be stopped, from when, and how far? That has not yet become a document.
+
 ## What Is Happening on the Countable Side
 
 What the instrument delimits is compute performance and memory bandwidth.<br/>
@@ -969,6 +1143,37 @@ The object of the controls was not the chip alone.
    <https://us.china-embassy.gov.cn/zgyw/202612/t20261216_12080788.htm>
 28. Xinhua (published by People's Daily Online), "商务部回应美2026年出口管制现代化法案" (December 22, 2026)<br/>
    <https://finance.people.com.cn/n1/2026/1222/c1004-40855875.html>
+
+(Added on December 28, 2026)
+
+29. U.S. Congress, "S. 6088, Export Controls Modernization Act of 2026," Enrolled Bill (final version sent to the President; comparison with the Senate-passed version by this book; no differences in the provisions)<br/>
+   <https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm>
+30. Trump's Truth (archive of President Trump's social media posts), "Donald J. Trump, December 27, 2026, 4:26 PM" (that he will not sign and why; that he will allow the bill to move forward)<br/>
+   <https://www.trumpstruth.org/statuses/44092>
+31. CNBC, "Trump says he will let export-control bill become law without his signature" (December 27, 2026; what happens if the President neither signs nor vetoes; press report)<br/>
+   <https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html>
+32. Reuters (published by the Taipei Times), "China vows to counter US chip curbs" (December 26, 2026; the December 24 statement that he would sign; press report)<br/>
+   <https://www.taipeitimes.com/News/biz/archives/2026/12/26/2003870095>
+33. CASRAI, "US-China truce extended; 50% export rule pending" (December 23, 2026; the bill reaching the President on December 21, the January 1 deadline, and the President's December 22 remark; article relaying Reuters)<br/>
+   <https://casrai.org/news/us-china-truce-july-2027-bis-affiliates-rule>
+34. European Commission, "Statement by the Commission on the adoption by the US Congress of the MATCH Act" (December 21, 2026; the MATCH Act is the name of the bill on which Section 3 of S. 6088 is based)<br/>
+   <https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902>
+35. Government of the Netherlands, "Verklaring van Nederland over de aanname van de MATCH Act" (December 21, 2026; republication of the government statement)<br/>
+   <https://www.opennieuwsbank.nl/rijksoverheid/2026/12/21/verklaring-van-nederland-over-de-aanname-van-de-match-act>
+36. Ministry of Economy, Trade and Industry, Japan, "赤澤経済産業大臣の閣議後記者会見の概要" (Summary of Minister Akazawa's press conference; December 22, 2026; concern over the bill; the three Japanese companies on the Entity List)<br/>
+   <https://www.meti.go.jp/speeches/kaiken/2026/20261222001.html>
+37. U.S. Department of Justice, "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China" (December 8, 2026)<br/>
+   <https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china>
+38. The Next Web, "Super Micro's board was warned over chip exports in 2024, NYT reports" (December 24, 2026; article relaying The New York Times and the company's explanation; press report)<br/>
+   <https://thenextweb.com/news/super-micro-board-export-warnings-2024-nyt>
+39. The Next Web, "Megaspeed faces its first criminal charges as Singapore sets a court date" (December 24, 2026; article relaying reports by Singapore broadcaster CNA and others based on court records; press report)<br/>
+   <https://thenextweb.com/news/singapore-megaspeed-criminal-charges-proceeds-nvidia>
+40. Reuters (published by The Edge Malaysia), "China weighs broader rare earth export curbs in showdown over US chip bill" (December 23, 2026; press report)<br/>
+   <https://theedgemalaysia.com/node/830829>
+41. Ministry of Commerce of the People's Republic of China, "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问" (December 25, 2026)<br/>
+   <https://www.mofcom.gov.cn/syxwfb/art/2026/art_9c02d085f8f9496fbd75a9a66b6f3790.html>
+42. Ministry of Commerce of the People's Republic of China, "商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问" (December 27, 2026)<br/>
+   <https://www.mofcom.gov.cn/syxwfb/art/2026/art_fbaaf51cf0b84caa83dee6e48b2c063b.html>
 
 <br/>
 
@@ -1174,6 +1379,30 @@ As in the November rule, the emphasis falls less on counting weights than on ask
 
 On the Chinese side, as of December 22, 2026, this book still has not confirmed a formal announcement of the revision adding 23 AI technology items to the export catalog.
 
+(Added on December 28, 2026)
+
+## China Drew a Numerical Line on What Walking Robots Can Do
+
+The editions of December 10 and December 23 missed an announcement from China.<br/>
+It is Announcement No. 63 of 2026 of the Ministry of Commerce and the General Administration of Customs, dated November 30, 2026. It requires a license to export robots that move on legs, along with their components, software, and technology. It takes effect on December 29, 2026.
+
+| Item | When a license is required |
+| --- | --- |
+| Legged robots | Any one of seven criteria, including a weight of 80 kg or more with battery, a top speed of 20 km/h or more, or a range of 15 km or more |
+| Wheel-legged robots | The same weight line; any one of seven criteria, including a top speed of 25 km/h or more or a range of 25 km or more |
+| Joint modules | Peak torque above 200 N·m, and above 100 N·m per kilogram |
+| Software | Operating systems, simulation, and **data collection and model training** systems for these robots, among others. No performance line |
+| Technology | Ten types, including perception, **deciding what to do**, and coordinating multiple robots. No performance line |
+
+This chapter read that U.S. regulation moved from the chip to what the chip produced.<br/>
+This announcement puts both the body that AI moves and the mind that moves it on a single control list.
+
+The United States drew a numerical line on the computing power of semiconductors. China drew a numerical line on the weight and speed of robots.<br/>
+**Both write, in numbers, the line beyond which a license is required.**<br/>
+This is, however, a licensing system and not a ban. The Ministry of Commerce cited the items' military uses as its reason, and reportedly said that applications meeting the rules will be approved. Motion control technology used for basic research is excluded.
+
+As of December 27, 2026, this book still has not confirmed a formal announcement of the revision adding 23 AI technology items to the export catalog.
+
 ## To Which Layer Have the Terms Been Written?
 
 A ceiling was drawn on physical performance, supply volume was bound as a ratio, the measuring party was designated, the transfer of products was prohibited, and even the provision of connection was prohibited.
@@ -1207,6 +1436,13 @@ What appears there is not opposition but **a difference in what each institution
 
 6. U.S. Congress, "S. 6088, Export Controls Modernization Act of 2026," Engrossed in Senate (passed the Senate December 20, 2026, and the House December 21; certifications in Section 2; Section 6, "Blocking Large-Scale Adversarial Distillation Efforts")<br/>
    <https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm>
+
+(Added on December 28, 2026)
+
+7. Ministry of Commerce and General Administration of Customs of the People's Republic of China, "商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定" (published November 30, 2026; effective December 29)<br/>
+   <https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html>
+8. IThome, "商务部、海关总署对部分腿式机器人相关物项实施出口管制，12 月 29 日起实施" (November 30, 2026; explanation by the Ministry of Commerce spokesperson; press report)<br/>
+   <https://www.ithome.com/1/034/714.htm>
 
 <br/>
 
@@ -1565,6 +1801,26 @@ On the U.S. side, Pax Silica still had 26 signatories in December (as tallied by
 The centre states that Kazakhstan is the only country reported to have joined both. That is the same single country this book confirmed in primary sources in November.<br/>
 Under Secretary of State Helberg, who launched Pax Silica, is reported to be stepping down.
 
+(Corrected and added on December 28, 2026)
+
+## Inside the Roster, a Second Roster Had Formed
+
+The addendum of December 23 wrote only that Pax Silica still had 26 signatories.<br/>
+That was not enough. **On November 15, 2026, ten Pax Silica participants had signed a separate declaration.** This book had missed it.
+
+It is the San Francisco Declaration on the Secure Foundations of Enduring Prosperity. The State Department has published the ten signatories.
+
+> United States / Australia / India / Israel / Japan / Republic of Korea / Qatar / Singapore / United Arab Emirates / United Kingdom
+
+The declaration defines two things to be protected in AI supply chains: "sensitive technologies," which would confer a military or economic advantage if they reached hostile actors, and "critical infrastructure" such as ports, communications, and energy. It calls protecting them a shared endeavor and resolves to set up working groups.
+
+Out of a roster of 26 came a roster of ten.<br/>
+Neither the EU nor any EU member state is on it. Nor is Kazakhstan, which has also signed the Chinese-side organization's agreement.<br/>
+This chapter read that things to be received were placed inside the Chinese-side roster.<br/>
+**Inside the U.S.-side roster, a finer line had been drawn around the countries that promised to protect things together.**
+
+Pax Silica itself still has 26 signatories on the State Department's list as checked on December 28, 2026.
+
 ## That It Cannot Be Counted Is Itself a Structure
 
 Chapter 1 showed that the ranking changes with the method of counting.<br/>
@@ -1635,6 +1891,13 @@ Finally, look at the layer where they cannot be written.
    <https://www.ussc.edu.au/one-year-of-pax-silica-progress-challenges-and-implications-for-australia>
 18. IANS, "US Pax Silica architect Jacob Helberg to step down" (December 18, 2026; press report)<br/>
    <https://ianslive.in/us-pax-silica-architect-helberg-to-step-down--20261218093603>
+
+(Corrected and added on December 28, 2026)
+
+19. U.S. Department of State, "The San Francisco Declaration on the Secure Foundations of Enduring Prosperity" (November 15, 2026; full text, ten signatories, five proposed working groups)<br/>
+   <https://www.state.gov/releases/office-of-the-spokesman/2026/11/the-san-francisco-declaration-on-the-secure-foundations-of-enduring-prosperity>
+20. U.S. Department of State, "Pax Silica" (accessed December 28, 2026; list of 26 signatories)<br/>
+   <https://www.state.gov/pax-silica>
 
 <br/>
 
@@ -2055,6 +2318,13 @@ To the "Compute" row, the naming of 47 parties has been added. In addition, S. 6
 In the "Products" row, the same bill tries to draw a line on copying capability by collecting AI answers in bulk (see the addendum to Chapter 4).<br/>
 In the "Alliances" row, the Chinese-side organization that has a roster began operating on December 19 (see the addendum to Chapter 6).
 
+(Added on December 28, 2026)
+
+In the "Upstream" row, an agreement to extend the suspension to July 10, 2027 has been announced. The deadline in the published announcements is still January 10 (see the addendum to Chapter 2).<br/>
+In the "Compute" row, the President stated that he would allow S. 6088 to become law without his signature (see the addendum to Chapter 3).<br/>
+To the "Products" row, a Chinese announcement is added. From December 29, a license is required to export robots that move on legs, along with their software and technology (see the addendum to Chapter 4).<br/>
+To the "Alliances" row, the San Francisco Declaration, signed by ten of the 26 signatories, is added (see the correction and addendum to Chapter 6).
+
 Six layers have a party writing the terms.<br/>
 The last one does not.
 
@@ -2199,6 +2469,27 @@ And six days later, the U.S. Congress passed terms for not handing it over.
 3. Xinhua, "第一观察·瞬间｜一次具有承前启后重要意义的会晤" (December 16, 2026; President Xi's remarks on artificial intelligence)<br/>
    <https://www.news.cn/politics/leaders/20261216/e2766f8833214a2ea59590e2dea3955b/c.html>
 
+(Added on December 28, 2026)
+
+## Two Names Lived Together in One Declaration
+
+The San Francisco Declaration of November 15, 2026 (see the correction and addendum to Chapter 6) uses the term "super intelligence (SI)" in its text.<br/>
+A short note is attached to the term. For some participants, it says, "super intelligence" refers to "artificial intelligence."
+
+In September, the United States and China gave the same dialogue different names.<br/>
+In November, the United States had not fully aligned the name even with countries on its own side.<br/>
+**The difference in names does not lie only between the United States and China.** Not every ally uses the name the United States chose.
+
+As for the U.S.-China dialogue that was to be held in November, NBC News reported on December 23 that it did not appear to have taken place.<br/>
+As of December 27, 2026, this book still has not reached any announcement by either government showing that it was held.
+
+### References (added on December 28, 2026)
+
+1. U.S. Department of State, "The San Francisco Declaration on the Secure Foundations of Enduring Prosperity" (November 15, 2026; note 1, attached to "super intelligence")<br/>
+   <https://www.state.gov/releases/office-of-the-spokesman/2026/11/the-san-francisco-declaration-on-the-secure-foundations-of-enduring-prosperity>
+2. NBC News, "U.S. and China extend trade truce by 6 months in surprise announcement" (December 23, 2026; the November dialogue not appearing to have taken place; press report)<br/>
+   <https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200>
+
 ## Three Anticipated Objections
 
 ### Objection 1: This is not competition but interdependence
@@ -2273,6 +2564,14 @@ Within the same United States, the authority to write and the authority to nulli
 The bill, however, is not yet law. As of December 22, 2026, the President had neither signed nor vetoed it.<br/>
 The AI Diffusion Rule was written and then disappeared without being enforced. What becomes of this bill will be recorded in the next edition.
 
+(Added on December 28, 2026)
+
+The President has since stated that he will not sign the bill but will allow it to move forward (see the addendum to Chapter 3).<br/>
+If it becomes law, the executive will carry it out under a President who opposed it. How far written terms take effect is decided, as this objection points out, by what is done after they are written.
+
+An example of enforcement has been added on the Chinese side as well. China's Ministry of Commerce fined two Japanese-invested companies for exporting gallium without a license (see the addendum to Chapter 2).<br/>
+**Some instruments are never enforced. Under others, penalties have actually been imposed.**
+
 ### Objection 3: The frame of "a competition to write the terms" is itself unverified
 
 This book is written on the premise that the design of terms shapes the outcome of competition.<br/>
@@ -2346,6 +2645,22 @@ The statements on the "People" layer in Chapter 7 and the Final Chapter were als
 This book wrote that no instrument governed the movement of people itself. But since September, China had had in force an instrument that stops violators from leaving. This is the second time that something this book called "unwritten" in the people layer has turned out to be wrong.<br/>
 **Those who write the terms had come closer to people than this book had thought.** This book records that miss as an edition.<br/>
 Three things will be checked in the next edition: whether S. 6088 becomes law; whether the two suspensions that expire on January 10 are extended; and whether China takes countermeasures.
+
+(Added on December 28, 2026)
+
+On December 28, 2026, additions reflecting developments through December 27 were made to Chapters 1, 2, 3, 4, and 6 and to the Final Chapter. Unless otherwise noted, dates are local to the country concerned.<br/>
+Statements in Chapters 3 and 6 were also corrected, and a Chinese announcement this book had missed was added (Chapter 4).
+
+The previous edition named three things to check next. The answers as of December 27 are as follows.
+
+| What to check | Statements and agreements | Documents |
+| --- | --- | --- |
+| Will S. 6088 become law? | The President stated that he would let it through unsigned | Not yet law. The deadline is reported to be January 1 |
+| Will the two suspensions be extended? | An extension to July 10 was agreed | No announcement or Federal Register notice rewriting the deadline has been confirmed |
+| Will China take countermeasures? | It says it will resolutely do so | No announcement setting out countermeasures has been confirmed |
+
+**On all three, the words have moved. The documents have not yet.**<br/>
+The next edition will check the same three again, once January 1 and January 10 have passed.
 
 But something will not be updated.<br/>
 **The disposition to confirm, in documents, who is writing the terms.**

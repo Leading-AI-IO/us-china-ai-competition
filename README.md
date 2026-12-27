@@ -5,7 +5,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Language](https://img.shields.io/badge/Language-Japanese%20%7C%20English-blue)](docs/)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--23-brightgreen)](https://github.com/Leading-AI-IO/us-china-ai-competition/releases)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--28-brightgreen)](https://github.com/Leading-AI-IO/us-china-ai-competition/releases)
 
 <p align="left">
   <img src="./assets/ogp_design.png" width="90%">
@@ -100,6 +100,7 @@
 | [**v2.1**](https://github.com/Leading-AI-IO/us-china-ai-competition/releases/tag/v2.1) | 2026-11-23 | 第2・3・4・7章と終章に、11月の動きを追記（中国のレアアース規制と米国の関連会社規則の停止延長、NVIDIA・Megaspeedをめぐる捜査と発表、データセンター向けの新規則 §744.24、ECCN 4E091の削除とAI Diffusion Ruleの正式廃止） |
 | [**v2.2**](https://github.com/Leading-AI-IO/us-china-ai-competition/releases/tag/v2.2) | 2026-12-10 | 第3・4・7章と終章に、11月下旬から12月9日までの動きを追記（Megaspeedなど7主体のエンティティリスト掲載とマレーシアの対応、H200の許可数と中国向け出荷の停止、データセンター向け規則への中国商務部の反対表明、NVIDIAのCEOの復帰・議会証言・順守体制の拡大、11月19日の米中首脳会談の記録、アモデイ氏が示した停止の条件）。第7章の「条文で書けるのは入口の条件まで」という記述と、終章の最後の一文「最も動いている層には、まだ誰も、何も書けていない」を、中国の国務院令第837号にもとづいて訂正 |
 | [**v2.3**](https://github.com/Leading-AI-IO/us-china-ai-competition/releases/tag/v2.3) | 2026-12-23 | 第2・3・4・6・7章と終章に、12月22日までの動きを追記（米議会が可決した2026年輸出管理現代化法案S. 6088、47主体のエンティティリスト追加とPT Megaspeed Internationalの項目の修正、シンガポールの検査官任命、AIモデルの抽出を対象とする条文、世界人工知能協力機構の始動、12月15日の米中首脳会談の記録、1月10日に期限を迎える二つの停止）。第7章・終章の人の層の記述（人の移動そのものを定めた条文はない）を、中国の国務院令第841号にもとづいて訂正。12月8日の起訴に触れていなかった第7章の記述を補正 |
+| [**v2.4**](https://github.com/Leading-AI-IO/us-china-ai-competition/releases/tag/v2.4) | 2026-12-28 | 第1・2・3・4・6章と終章に、12月27日までの動きを追記（貿易休戦を2027年7月10日まで延ばす合意、日系企業2社への中国の罰金、法案S. 6088に署名しないという大統領の表明、EU・オランダ・日本の反応、米司法省の12月8日の発表、シンガポールでのMegaspeedの起訴予定、中国の対抗措置の予告、足で移動するロボットの輸出管理）。第3章の12月23日の追記3か所と、第6章のPax Silicaの記述（10か国が署名したサンフランシスコ宣言の見落とし）を訂正 |
 
 各版の詳細は [Releases](https://github.com/Leading-AI-IO/us-china-ai-competition/releases) を参照。
 

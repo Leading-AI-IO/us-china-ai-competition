@@ -202,6 +202,34 @@
   in, but cannot write an instrument that makes people come. What remains
   unwritten is which country a person chooses
 
+- (Added on December 28, 2026) Further additions through December 27, 2026:
+  the United States (December 23) and China (December 24) announced an
+  agreement to extend their trade truce to July 10, 2027, but no
+  announcement or Federal Register notice moving the January 10 deadline of
+  the two suspensions has been confirmed. President Trump wrote on December
+  27 that he will not sign S. 6088 but will allow it to move forward; it is
+  not yet law, and the deadline is reported to be January 1, 2027. The
+  provisions of the enrolled bill are identical to the Senate-passed
+  version. The EU, the Netherlands, and Japan each objected to or voiced
+  concern about the bill, and none said it would write matching controls
+  itself. China said it will take countermeasures; no announcement setting
+  them out has been confirmed. China's Ministry of Commerce fined two
+  Japanese-invested companies (about 445 million and 73.55 million yuan)
+  for exporting gallium metal without a license. MOFCOM-GAC Announcement
+  No. 63 of 2026, dated November 30 and effective December 29, 2026,
+  requires licenses for legged robots that meet numerical criteria and for
+  related software and technology, including model training systems.
+  Singapore was reported to be charging Megaspeed on December 28 under its
+  law on the proceeds of crime, not an export control law
+
+- (Corrected on December 28, 2026) The book had missed the San Francisco
+  Declaration of November 15, 2026, signed by ten Pax Silica participants
+  (United States, Australia, India, Israel, Japan, South Korea, Qatar,
+  Singapore, United Arab Emirates, United Kingdom). Neither any EU
+  member state nor Kazakhstan is among them. Pax Silica itself still has 26 signatories.
+  Its text uses "super intelligence (SI)" with a note that for some
+  participants the term refers to "artificial intelligence"
+
 - The book's final layer is the one no instrument reaches: AI researchers
   and developers moving to the United States are down 89% from 2017 and
   80% in the past year, with net inflow falling from a 2022 peak of 324.6

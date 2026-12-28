@@ -14,53 +14,40 @@
 
 # Prologue: Three Reversals Inside One Report
 
-Three numbers, placed side by side without commentary.
+Start with three numbers.
 
 **74.24%.**<br/>
-China's share of the 131,121 AI patents granted worldwide in 2024. The United States held 12.06%.<br>
-In absolute terms, 97,990 for China against 15,920 for the United States — a gap of roughly six times.
+In 2024, 131,121 AI patents were granted worldwide. This is the share that went to China. The United States took 12.06%. In absolute terms, that is 97,990 against 15,920, a gap of roughly six times.
 
 **51.91%.**<br/>
-The share of forward citations — how often those AI patents were cited by other patents.<br/>
-The United States holds 51.91%, China 29.81%. This time the United States leads by a factor of 1.7.
+How often were those AI patents cited by later ones? This is the U.S. share of what are called forward citations. China's is 29.81%. This time, the United States leads by a factor of 1.7.
 
 **14.31.**<br/>
-The figure for the country that ranks first in AI patents granted per 100,000 population.<br/>
-That country is neither the United States nor China. It is **South Korea**.<br/>
-Luxembourg follows at 12.25. China stands at 6.95 and the United States at 4.68 — neither near the top.
+This is the number of AI patents granted per 100,000 people in the country that ranks first. That country is neither the United States nor China. It is **South Korea**. Luxembourg comes next at 12.25. China stands at 6.95 and the United States at 4.68, neither of them near the top.
 
-These three were not gathered from separate studies.<br/>
-All of them appear in **the same Chapter 1** of the AI Index Report published by Stanford HAI in 2026.<br/>
-The same institution, in the same year, drawing on the same database (EPO PATSTAT Global).
+These numbers were not cherry-picked from different studies. All three appear in **the same Chapter 1** of the AI Index Report that Stanford HAI published in 2026. The same institution counted them, in the same year, from the same database (EPO PATSTAT Global).
 
 **Within a single indicator called "patents," changing how you count reverses the ranking three times.**
 
-"Who is winning the US-China AI race?" — the question is asked everywhere.<br/>
-But once those three numbers are lined up, it becomes clear that the question itself has broken.<br/>
-Count by volume and it is China; count by influence and it is the United States; count per capita and it is South Korea.<br/>
-None of these is manipulated data. All of them appear in the same report.
+Who is winning the US-China AI race? The question is asked everywhere. But line up just three numbers and it is the question that breaks. Count by volume, and it is China. Count by influence, and it is the United States. Count per capita, and it is South Korea. None of the data has been manipulated. All of it sits in the same report.
 
-This book does not answer that question.<br/>
-**Instead of judging which side is stronger, it describes who decides what, in each layer.**
+So this book does not answer that question.<br/>
+**Instead of judging which side is stronger, it follows who decides what.**
 
-Why take that approach?<br/>
-When indicators diverge, arguing about victory conceals a prior choice: which indicator to adopt.<br/>
-Whoever chooses grant counts arrives at Chinese superiority; whoever chooses citations arrives at American superiority.<br/>
-**The conclusion is already contained in the selection of the metric.**
+Why? Because when the indicators disagree, talk of winning hides the choice behind it: which indicator was picked. Pick the number of grants, and China is ahead. Pick citations, and the United States is.<br/>
+**The conclusion is settled the moment the indicator is chosen.**
 
-Yet something does not diverge even when indicators do.<br/>
-Instruments.<br/>
-The rule issued by the Bureau of Industry and Security of the U.S. Department of Commerce, effective January 15, 2026, states in figures the performance ceiling for semiconductors exportable to China and Macau.<br/>
-The document published by China's State Council in December 2022 sets out an institutional design that splits data rights into three.<br/>
-The statistics of the U.S. Geological Survey list China's rare-earth production at 270,000 tons.<br/>
-And a footnote states that **this is not output but a production quota**.
+Yet some things do not move, however you count.<br/>
+Legal texts. This book calls them instruments: the rules, laws, and official documents in which governments write down their terms.
 
-These leave little room for interpretation. The conclusion does not change with who did the counting.<br/>
+A rule from the U.S. Department of Commerce's Bureau of Industry and Security, effective January 15, 2026, states in figures the performance ceiling for semiconductors that may be exported to China and Macau. A document China's State Council published in December 2022 lays out a design that splits data rights into three. The statistics of the U.S. Geological Survey put China's rare-earth production at 270,000 tons. And a footnote there adds that **this is not output but a production quota**.
+
+Whoever does the counting, what is written there stays the same. There is little room for interpretation.<br/>
 **This book reads instruments, not indicators.**
 
 ## The Layers This Book Covers, and the Ones It Does Not
 
-This book divides the AI competition not into a single contest but into multiple layers.
+Try looking at the AI competition not as a single contest, but as a stack of layers.
 
 ```mermaid
 graph TD
@@ -80,32 +67,22 @@ graph TD
     style G fill:#FFFFFF,stroke:#8A8A90,stroke-width:2px,color:#0A0B0D
 ```
 
-The descent runs from indicators through upstream, compute, models, data, and alliances, down to people.<br/>
-Only the last layer is filled in white. **That is where the boundary lies between what can be written into instruments and what cannot.**
+From the indicators at the top, through upstream, compute, models, data, and alliances, down to people: this book descends one step at a time.<br/>
+There is a reason only the last layer is white. **That is where the line falls between what can be written into instruments and what cannot.**
 
-The layers this book does not cover should also be stated.<br/>
-National shares of semiconductor manufacturing equipment.<br/>
-The composition of semiconductor materials supply.<br/>
-National breakdowns of rare-earth refining capacity.<br/>
-Holdings of standard-essential patents specific to the AI field.<br/>
-Each bears on this book's subject. But **primary sources could not be reached**.<br/>
-Either only re-citations of paid market-research reports exist, or no public tabulation under a unified definition exists.
+Some layers are left out, and they should be named first. National shares of semiconductor manufacturing equipment. The makeup of semiconductor materials supply. National breakdowns of rare-earth refining capacity. Holdings of standard-essential patents specific to AI.<br/>
+All of them bear on this book's subject. They were left out because **the primary sources could not be reached**. Trace the figures back and you arrive at someone quoting a paid market-research report, or you find that no public tally with a consistent definition exists at all.
 
-What could not be reached is not written as though it had been.<br/>
-What this book does not do is stated at the outset.
+What could not be reached will not be written as though it had been. That is why this book begins by saying what it does not do.
 
 ## On the Handling of Sources
 
-This book cites U.S. government documents and Chinese government documents at the same depth.<br/>
-**Neither, however, is treated as neutral description.**
+This book reads U.S. government documents and Chinese government documents at the same depth.<br/>
+**But it treats neither as a neutral account.**
 
-A U.S. Department of Commerce rule is a statement of how the U.S. side has defined its own security.<br/>
-A Chinese State Council document is a statement of how the Chinese side has designed its own data institutions.<br/>
-Each is an assessment by a party to the matter — a description of facts and, at the same time, a declaration of position.<br/>
-This book places the two side by side, with that character made explicit.
+A Commerce Department rule shows how the United States has defined its own security. A State Council document shows how China has designed its own data institutions. Each is a statement of fact and, at the same time, a declaration by an interested party. With that understood, this book reads the two side by side.
 
-Where a statement rests on reporting, it is marked as reporting.<br/>
-Figures whose primary sources could not be reached are not stated at all.
+Anything that rests on press reports is marked as such. Figures whose primary sources could not be reached are left out.
 
 The author has no commercial relationship with any government agency, semiconductor company, or AI lab on either the U.S. or the Chinese side, and receives no funding from either.<br/>
 **This book has no position to defend.**
@@ -116,45 +93,37 @@ The author has no commercial relationship with any government agency, semiconduc
 
 # Chapter 1: Who Is Winning Depends on What You Count
 
-The three numbers set out in the prologue are not a special case.<br/>
-The phenomenon — change the indicator and the ranking changes — occurs everywhere anyone tries to measure the AI competition.<br/>
-This chapter shows the full picture.
+The three numbers in the prologue are no oddity. Change the indicator, and the ranking changes. Wherever people try to measure the AI competition, the same thing happens.
+
+What is going on? Begin with the people doing the measuring.
 
 ## What Is Being Counted Was Never Settled
 
-What does the phrase "AI competitiveness" actually refer to?<br/>
-Consider the principal indicators.
+What does "AI competitiveness" actually mean? Pick up three of the most common yardsticks.
 
 **Number of models.**<br/>
-By Epoch AI's tally, the "notable models" announced in 2025 number 59 for the United States, 35 for China, and 8 for South Korea. Here the United States leads.
+By Epoch AI's tally, the "notable models" announced in 2025 number 59 for the United States, 35 for China, and 8 for South Korea. Here, the United States wins.
 
-This figure comes with a condition, however.<br/>
-As the source itself states, this is a **manually curated list**, not an exhaustive survey covering every model released worldwide.<br/>
-The judgment of what counts as "notable" is what determines the number.
+But the figure comes with a condition. No one counted every model in the world. As the source itself says, this is a **manually curated list**. Someone decides what counts as "notable," and that decision becomes the number.
 
 **Number of papers.**<br/>
-Shares of AI-related papers in 2024: China 17.76%, Europe 11.05%, India 7.55%, the United States 7.29%. China holds more than twice the U.S. share.
+In 2024, China accounted for 17.76% of AI-related papers, Europe 11.05%, India 7.55%, and the United States 7.29%. Now China has more than twice the U.S. share.
 
-By citation share, it reads China 20.6%, Europe 19.5%, the United States 12.6%. The ranking holds, but the gap narrows.<br/>
-Narrow further to the 100 most-cited papers and a different movement appears.<br/>
-The United States fell from 64 in 2021 to 46 in 2024, while China rose from 33 to 41.<br/>
-**In total volume the gap is wide; among the top 100, the two are close to even.**
+Switch to share of citations, and it reads China 20.6%, Europe 19.5%, the United States 12.6%. The order holds, but the gap shrinks.<br/>
+Narrow it to the 100 most-cited papers, and the view changes again. The United States slipped from 64 in 2021 to 46 in 2024, while China climbed from 33 to 41.<br/>
+**In total volume the gap is wide. Among the top 100, the two are neck and neck.**
 
 **Open-source activity.**<br/>
-Shares of AI projects on GitHub with 10 or more stars:<br/>
-United States 31.71%, other 27.63%, Europe 24.47%, China 11.01%, India 5.18%.<br/>
-By cumulative stars, the United States holds 30.02M against China's 9.00M — a gap of more than three times.
+Of the AI projects on GitHub with 10 or more stars, the United States has 31.71%, other countries 27.63%, Europe 24.47%, China 11.01%, and India 5.18%. In cumulative stars, it is 30.02M for the United States and 9.00M for China, a gap of more than three times.
 
-Here too the source attaches a caveat.<br/>
-**Chinese developers use domestic platforms such as Gitee and GitCode.**<br/>
-**Measured against GitHub, therefore, China's share appears smaller than it is.**<br/>
-The very place of measurement determines the result.
+Here, too, the source adds a caveat. Developers in China use domestic platforms such as Gitee and GitCode. **Measure on GitHub, then, and China's share looks smaller than it is.**<br/>
+Where you measure decides what you find.
 
 ## The Side With More Volume and the Side With More Influence Do Not Coincide
 
-Granting the limits of these indicators, a structure still comes into view.
+Every yardstick has its quirks. Even allowing for them, something comes into view.
 
-Set out once more the triple reversal in patents from the prologue.
+Set the patent story from the prologue side by side once more.
 
 | Method of counting | Leader | Figures |
 | --- | --- | --- |
@@ -162,55 +131,42 @@ Set out once more the triple reversal in patents from the prologue.
 | Forward-citation share | United States | 51.91% / China 29.81% |
 | Grants per 100,000 population | South Korea | 14.31 / Luxembourg 12.25 / China 6.95 / United States 4.68 |
 
-The same thing occurs with papers. In total volume China holds more than twice the U.S. share; among the 100 most-cited, the two are close to even.<br/>
+The same thing happened with papers. In total volume, China has more than twice the U.S. share. Among the 100 most-cited, it is a close race.<br/>
 **The side with more volume and the side with more influence do not coincide.**
 
-This is not a value judgment.<br/>
-Grant counts are a number produced by systems of application and examination; forward citations are a number expressing how far other research has referred to a given patent.<br/>
-**They measure different things.** The former measures activity, the latter influence.<br/>
-Nothing in the data licenses calling either one the "true" measure of strength.
+This is not about which matters more. The number of grants comes out of a system of applications and examinations. Forward citations show how far other people's research has drawn on a patent. One measures the amount of activity; the other measures the reach of its influence.<br/>
+**They are measuring different things.** Nothing in the data entitles anyone to call either one "true strength."
 
 (Added on December 28, 2026)
 
-The figure of 15,920 for the United States is taken from a chart in the source (15.92 thousand).<br/>
-The body text of the same source gives the U.S. count as 15,290. **Within a single report, the chart and the text disagree.**<br/>
-This book uses the figure in the chart. Whichever is taken, China leads, and by more than six times.
+The U.S. figure of 15,920 comes from a chart in the source (15.92 thousand). The body text of the same source, however, says 15,290. **Within a single report, the chart and the text disagree.**<br/>
+This book uses the figure in the chart. Whichever you take, China leads, and by more than six times.
 
 ## Change the Denominator and a Non-Participant Takes the Lead
 
-That South Korea leads on a per-100,000-population basis is not a mere footnote.
+Count per 100,000 people, and South Korea comes first. It would be a waste to file that away as trivia.
 
-It shows that **framing this question as a bilateral matter is itself a choice.**<br/>
-Count in absolute terms and the country of 1.4 billion and the country of 300 million rise to the top.<br/>
-Count per capita and South Korea, Luxembourg, and Switzerland come up.<br/>
-Neither method is wrong.<br/>
-But which one is adopted changes the very frame of whose competition this is.
+**Framing the question as one between the United States and China is itself a choice.** That is what South Korea's lead tells us.<br/>
+Count in absolute terms, and a country of 1.4 billion and a country of 300 million rise to the top. Count per capita, and up come South Korea, Luxembourg, and Switzerland. Neither method is wrong. But which one you choose changes the whole frame of whose race this is.
 
-The same structure recurs in the talent layer.<br/>
-As of 2025, AI authors and inventors number 220,520 in the United States, 50,460 in India, and 48,520 in Germany — an overwhelming U.S. lead.<br/>
-Yet per 100,000 population, Switzerland at 110.45 and Singapore at 109.51 take the lead, with the United States at 64.84.
+The same thing happens with talent.<br/>
+As of 2025, AI authors and inventors number 220,520 in the United States, 50,460 in India, and 48,520 in Germany. The United States wins easily. Yet per 100,000 people, Switzerland at 110.45 and Singapore at 109.51 take the lead, and the United States is left at 64.84.
 
-Chapter 7 returns to this point.<br/>
-Here it is enough to confirm that **the structure by which the choice of denominator determines the ranking appears in patents and in talent alike.**
+Chapter 7 takes a longer look at talent. For now, remember just one thing. **In patents and in talent alike, the choice of denominator decides the ranking.**
 
 ## Which Is Why Stacking Indicators Yields No Answer
 
-One conclusion follows from all of the above.
+Add enough indicators, and eventually you will get close to the right answer. It is a tempting thought. In this field, it does not work.
 
-The intuition that adding more indicators improves accuracy does not hold in this domain.<br/>
-Model counts, paper counts, patent grants, citations, GitHub stars, per-capita figures — each returns a different ranking.<br/>
-One could synthesize them all into a single composite ranking, but the weights assigned in doing so are **a judgment by the compiler, not a measurement.**
+Models, papers, patents, citations, GitHub stars, per-capita figures: each hands back a different ranking. You could blend them all into one overall score. But how much weight to give each is **a judgment made by whoever builds the score, not a measurement.**
 
-What, then, should one look at?
+So what should we look at?<br/>
+This book's answer is **institutions**: the systems countries build, and the instruments that define them.
 
-This book's answer is not indicators but **instruments**.<br/>
-Which side is stronger changes with the method of counting.<br/>
-But **how China altered the elements subject to export controls in April and again in October**,<br/>
-and **the figures at which the United States drew the line for semiconductors bound for China**,<br/>
-do not change with the method of counting. They are written in documents.
+Which side is stronger depends on how you count. But how did China change the elements under export control in April, and again in October? At what figures did the United States draw the line for semiconductors bound for China?<br/>
+**These do not change with how you count.** They are written in documents.
 
-From the next chapter, this book reads those instruments.<br/>
-The first descent is into the layer that looks farthest from AI and is in fact the most upstream.
+From the next chapter, we read those instruments. The first stop is the place that looks farthest from AI and is in fact the furthest upstream.
 
 ### References
 
@@ -225,19 +181,18 @@ The first descent is into the layer that looks farthest from AI and is in fact t
 5. State Council of the People's Republic of China, "Opinions of the CPC Central Committee and the State Council on Building Basic Data Systems to Better Leverage the Role of Data Elements" (published December 19, 2022)<br/>
    <https://www.gov.cn/zhengce/202212/content_6720768.htm>
 
+
 <br/>
 
 ---
 
 # Chapter 2: How Much May Be Produced Is Decided by the State
 
-Begin at the place that looks farthest from AI.<br/>
-Underground.
+The place that looks farthest from AI is underground.
 
 ## The Figure of 69% of the World
 
-Take rare-earth mine production from the "Mineral Commodity Summaries" published by the U.S. Geological Survey (USGS) in 2026.<br/>
-Units are metric tons of rare-earth oxide equivalent.
+Every year, the U.S. Geological Survey (USGS) publishes mineral statistics in its "Mineral Commodity Summaries." Here is rare-earth mine production from the 2026 edition, in metric tons of rare-earth oxide equivalent.
 
 | Country | 2024 | 2025 |
 | --- | --- | --- |
@@ -249,52 +204,41 @@ Units are metric tons of rare-earth oxide equivalent.
 | Vietnam | 300 | 150 |
 | **World total** | 380,000 | **390,000** |
 
-Of the 2025 world total of 390,000 tons, China accounts for 270,000.<br/>
-That is 69.2%. The gap to the second-place United States at 51,000 tons is more than fivefold, and every other country is an order of magnitude smaller.
+The world total for 2025 is 390,000 tons. China accounts for 270,000 of it, or 69.2%. The United States, in second place at 51,000 tons, trails by more than fivefold. Everyone else is an order of magnitude smaller.
 
-This figure is cited without fail whenever Chinese dominance in rare earths is discussed.<br/>
-But something most articles quoting this table never mention sits on the same page.
+Whenever China's hold on rare earths comes up, this figure is almost sure to be quoted. But most articles that quote the table leave out something written on the same page.
 
 ## Reading Footnote 14
 
-The USGS attaches a footnote to China's figure.<br/>
-It states that these 270,000 tons are **a production quota rather than output**, and that they **do not include unreported production**.
+China's figure carries a small footnote. It says that these 270,000 tons are **a production quota rather than output**, and that they **do not include unreported production**.
 
 The difference is decisive.<br/>
-The 51,000 tons for the United States is a "reported" value — the amount actually produced and reported.<br/>
-Australia's 29,000 tons is likewise an estimate of production.<br/>
-But China's 270,000 tons is **not what was extracted. It is the amount the state decided may be produced.**
+The 51,000 tons for the United States is a "reported" value: ore that was actually dug up and reported. Australia's 29,000 tons is likewise an estimate of production. China's 270,000 tons is something else.<br/>
+**It is not what was extracted. It is the amount the state decided may be produced.**
 
-This is not a fine point.<br/>
-A figure accounting for 69% of world rare-earth production is **an administrative decision wearing the face of a measurement.**<br/>
-Whether actual extraction exceeds the quota or falls short of it, what appears in the statistics is the quota.<br/>
-The USGS publishes it knowing this, and says so in the footnote.
+Does this sound like a detail? A figure that makes up 69% of world rare-earth production is **an administrative decision wearing the face of a measurement**. Whether miners dug more than the quota or less, the quota is what shows up in the statistics. The USGS knows this, and says so in the footnote.
 
-The proposition "China holds seventy percent of the world" is correct.<br/>
-But that seventy percent exists not as a result of geology but as **an administrative allocation.**
+"China holds seventy percent of the world." The statement is correct. But that seventy percent was not produced by geology. It exists as **an administrative allocation**.
 
 ## Who Receives It, and When, Are Also Decided
 
-If only the quantity were decided, this would be one more form of resource policy.<br/>
-But in 2025 China used the same framework to move **who receives it and when** as well.
+If quantity were all that was decided, this would be one more resource policy. But in 2025, China used the same approach to move **what is released, and when**.
 
-Follow the chronology as the USGS has organized it on the U.S. record.
+Follow the sequence as the USGS has recorded it from the U.S. side.
 
 **April 2025.**<br/>
-Samarium, gadolinium, terbium, dysprosium, lutetium, scandium, yttrium —<br/>
-export controls were tightened on seven elements, covering alloys, compounds, metals, and oxides.
+Export controls were tightened on seven elements: samarium, gadolinium, terbium, dysprosium, lutetium, scandium, and yttrium. They covered alloys, compounds, metals, and oxides.
 
 **October 2025.**<br/>
-Five more elements were added: europium, holmium, erbium, thulium, ytterbium.<br/>
-The controlled list expanded to twelve elements.
+Five more were added: europium, holmium, erbium, thulium, and ytterbium. The list grew to twelve elements.
 
 **November 2025.**<br/>
-The measures covering the five elements added in October were **suspended for one year.**
+The measures on the five elements added in October were **suspended for one year**.
 
-**The April measures were not suspended.**<br/>
-Controls on the seven elements remained in force, and in their place the **issuance of general export licenses** began for selected exporters.
+**The April measures, however, did not stop.**<br/>
+Controls on the seven elements stayed in place. What began instead was the **issuance of general export licenses** to selected exporters.
 
-These four stages, set out in one figure.
+Here are the four moves on a single page.
 
 ```mermaid
 graph TD
@@ -311,74 +255,58 @@ graph TD
     style E fill:#FFFFFF,stroke:#8A8A90,stroke-width:2px,color:#0A0B0D
 ```
 
-What was suspended was only the October addition.<br/>
-The controls as a whole were neither relaxed nor withdrawn.<br/>
-**Which elements, until when, and against whom** are each being operated individually.
+Only the October addition was suspended. The controls as a whole were neither loosened nor withdrawn.<br/>
+**Which elements, until when, and against whom.** Each of these dials is being turned separately.
 
 ## Not Relaxation, but Resolution
 
-Read this movement as "relaxation brought about by progress in US-China dialogue" and the structure is misread.
+"US-China talks made progress, so the controls were relaxed." It is tempting to read it that way. But that reading misses what matters.
 
-Relaxation would lift the controls across a surface.<br/>
-That is not what happened.<br/>
-Of twelve elements, five were halted for one year. The remaining seven were left in place.<br/>
-And alongside that, a separate channel was opened — **a general license through which only selected firms may pass.**
+Relaxation would have lifted the controls all at once. What happened instead? Of twelve elements, five were put on hold for one year. The other seven stayed as they were. And then a separate door was opened: **a general license that only selected firms can pass through**.
 
-Choose what to halt, delimit for how long, designate who may pass.<br/>
-**The controls are coming to operate at a finer grain.**
+Choose what to stop. Set how long to stop it. Pick who may pass.<br/>
+**The controls did not get weaker. They learned to work at a finer grain.**
 
-And nowhere in these four stages does any physical or economic factor appear — no increase in extractable reserves, no fall in demand.<br/>
-What moves is administrative judgment alone.
+And in none of these four moves do you find reasons such as "there was more to mine" or "demand fell." The only thing moving is administrative judgment.
 
-As confirmed in Chapter 1, the indicators of AI competition change their ranking with the method of counting.<br/>
-But what happens in this layer is not a question of counting.<br/>
-It is a fact recorded in documents: **a figure accounting for 69% of the world is an administrative allocation, and the recipients and timing of that allocation are being operated one by one.**
+In Chapter 1, the rankings of the AI race changed with how you count. This is not a counting problem.<br/>
+**A figure that makes up 69% of the world is an administrative allocation, and what is released, and when, is being operated piece by piece.** That is a fact recorded in documents.
 
 (Added on November 1, 2026)
 
 ## The Suspension Deadline Also Moved Outside the Announcements
 
-The October additions suspended for one year in November 2025 reach the end of their suspension on November 10, 2026.<br/>
-At the regular press conference on April 9, 2026, Ministry of Commerce Spokesperson He Yadong restated that deadline.
+The October additions, suspended for one year in November 2025, reach their deadline on November 10, 2026. At a regular press conference on April 9, 2026, Ministry of Commerce Spokesperson He Yadong had restated it.
 
 > 根据中美吉隆坡经贸磋商共识，中方2025年10月9日公布的相关出口管制等措施，暂停实施至2026年11月10日。<br/>
 > (Based on the consensus of the China-U.S. economic and trade consultations in Kuala Lumpur, the relevant export control and other measures announced by China on October 9, 2025 are suspended until November 10, 2026.)
 
-On September 24, 2026, a U.S.-China summit was held in Washington.<br/>
-The list published by China's Ministry of Foreign Affairs on September 26, "中美达成八点成果共识" (China and the U.S. reach consensus on eight outcomes), includes "延期吉隆坡经贸磋商成果" (extending the outcomes of the Kuala Lumpur economic and trade consultations).<br/>
-On the U.S. side, Treasury Secretary Bessent was reported as saying the extension runs to January 10, 2027.<br/>
-However, **as of November 1, 2026, this book has not confirmed any Ministry of Commerce announcement that rewrites the suspension deadline.**
+On September 24, 2026, the U.S. and Chinese leaders held a summit in Washington. The list China's Ministry of Foreign Affairs published on September 26, "中美达成八点成果共识" (China and the U.S. reach consensus on eight outcomes), includes "延期吉隆坡经贸磋商成果" (extending the outcomes of the Kuala Lumpur economic and trade consultations). On the U.S. side, Treasury Secretary Bessent was reported as saying the extension runs to January 10, 2027.<br/>
+And yet, **as of November 1, 2026, no Ministry of Commerce announcement rewriting the suspension deadline could be confirmed.**
 
-The White House fact sheet published on September 25 writes the following about rare earths.<br/>
-The United States and China continue to work on U.S. concerns regarding supply chain shortages related to rare earths and other critical minerals, with the goal of **ensuring shipment levels return to appropriate levels.**
+The White House fact sheet of September 25 mentions rare earths too. The two countries, it says, continue to work on U.S. concerns about supply shortages of rare earths and other critical minerals, with the goal of **returning shipments to appropriate levels**.
 
-This chapter read China operating quantity, scope, timing, and counterparties one by one.<br/>
-What moved in the autumn of 2026 was **the deadline.**<br/>
-And that deadline moved not in an announcement but in a summit outcome document and a minister's remarks.<br/>
-Which measures legally apply after November 10 — this book does not judge that until an announcement is issued.
+Quantity, scope, timing, counterparties: China has been operating these one by one. What moved in the autumn of 2026 was **the deadline**. And it did not move in an announcement. It moved in a summit outcome document and in a minister's remarks.<br/>
+Once November 10 has passed, which measures will legally apply? Until an announcement comes out, this book will not judge.
 
 (Added on November 23, 2026)
 
 ## The Announcement Came Out Dated the Day Before the Deadline
 
-In the previous section, this book withheld judgment.<br/>
-As of November 1, 2026, it had not confirmed any Ministry of Commerce announcement rewriting the suspension deadline.
+In the previous section, this book held off on a judgment. As of November 1, 2026, no Ministry of Commerce announcement rewriting the suspension deadline could be found.
 
-That announcement has been issued.<br/>
-**Ministry of Commerce and General Administration of Customs Announcement No. 58 of 2026.** The General Administration of Customs is China's customs authority. The announcement is dated November 9, 2026.<br/>
-Its text is a single sentence, providing as follows.<br/>
-The implementation of six announcements published on October 9, 2025 (MOFCOM and GAC Announcements Nos. 55, 56, 57, and 58 of 2025, and MOFCOM Announcements Nos. 61 and 62 of 2025) continues to be suspended from November 11, 2026 to January 10, 2027.<br/>
-The six are the series of export control announcements China issued on October 9, 2025. The addition of five elements in October read in this chapter falls among that day's measures.
+That announcement has now come out.
 
-The extended deadline is January 10, 2027.<br/>
-It matches the date Treasury Secretary Bessent was reported as having given.<br/>
+**Ministry of Commerce and General Administration of Customs Announcement No. 58 of 2026.** The General Administration of Customs is China's customs authority. The date is November 9, 2026, the day before the deadline.<br/>
+The text is a single sentence. It continues to suspend, from November 11, 2026 to January 10, 2027, six announcements published on October 9, 2025 (MOFCOM and GAC Announcements Nos. 55, 56, 57, and 58 of 2025, and MOFCOM Announcements Nos. 61 and 62 of 2025).<br/>
+Those six are the series of export control announcements China issued on October 9, 2025. The five elements added in October are among that day's measures.
+
+The new deadline is January 10, 2027. It matches the date Treasury Secretary Bessent was reported to have given.<br/>
 **Past November 10, the suspension of the October additions continues, according to the announcement.**
 
-Meanwhile, this announcement does not touch the April 2025 measures.<br/>
-Choosing what to stop and delimiting how long to stop it — the form this chapter read has not changed, even in an announcement that extends a deadline.
+The April 2025 measures, meanwhile, are not mentioned at all. Choose what to stop; set how long to stop it. Even in an announcement that extends a deadline, the approach has not changed.
 
-On the same day, November 9, 2026, a suspension was also extended in the United States, to the same deadline of January 10, 2027.<br/>
-What is suspended there is a rule extending export controls to affiliates. It is read in the addendum to Chapter 3.
+On the same day, November 9, 2026, a suspension was extended in the United States as well, to the same deadline of January 10, 2027. What is on hold there is a rule extending export controls to affiliates. The addendum to Chapter 3 takes it up.
 
 (Added on December 23, 2026)
 
@@ -386,22 +314,17 @@ What is suspended there is a rule extending export controls to affiliates. It is
 
 The suspension runs until January 10, 2027. Counting from December 22, 2026, nineteen days remain.
 
-On December 15, 2026, the U.S. and Chinese leaders met in Miami and dined together.<br/>
-Rare earths and an extension of the trade truce were reportedly discussed.<br/>
-But the record of the meeting published by the Chinese side mentions neither rare earths nor the suspension deadline (see the addendum to the Final Chapter).<br/>
-**As of December 22, 2026, this book has not confirmed any announcement extending the suspension beyond January 10.**
+On December 15, 2026, the U.S. and Chinese leaders met in Miami and dined together. Rare earths and an extension of the trade truce were reportedly on the table. But the record of the meeting published by the Chinese side mentions neither rare earths nor the suspension deadline (see the addendum to the Final Chapter).<br/>
+**As of December 22, 2026, no announcement extending the suspension beyond January 10 could be confirmed.**
 
-Last time, the announcement came out dated the day before the deadline.<br/>
-This time, too, the matter may stay open until the last moment.<br/>
-And January 10 is also the deadline for the Affiliates Rule that the United States is holding in suspension (see the November 23 addendum to Chapter 3).<br/>
-The controls China has suspended and the controls the United States has suspended reach their deadline on the same day.
+Last time, the announcement was dated the day before the deadline. This time, too, nothing may be settled until the last moment.<br/>
+And January 10 is also the deadline for the Affiliates Rule that the United States has on hold (see the November 23 addendum to Chapter 3). The controls China has suspended and the controls the United States has suspended run out on the same day.
 
 (Added on December 28, 2026)
 
 ## The Agreement Now Runs to July. The Date in the Announcements Has Not Yet Moved
 
-On December 23, 2026, U.S. Treasury Secretary Bessent and Trade Representative Greer announced that the two countries had agreed to extend their trade truce by six months, to July 10, 2027.<br/>
-The next day, December 24, China's Ministry of Commerce announced the same agreement. Its announcement contains this sentence.
+On December 23, 2026, U.S. Treasury Secretary Bessent and Trade Representative Greer announced an agreement to extend the U.S.-China trade truce by six months, to July 10, 2027. The next day, December 24, China's Ministry of Commerce announced the same agreement. Its statement contains this sentence.
 
 > 双方将根据各自国内程序，适时公布落实延期的相关公告。<br/>
 > (Both sides will, in accordance with their respective domestic procedures, publish at an appropriate time the announcements implementing the extension.)
@@ -425,42 +348,38 @@ Last time, things happened in the same order. The extension was announced in Sep
 
 The intention to extend had been stated before December 23. At a press conference on December 17, a spokesperson for China's Ministry of Commerce said that the two sides would carry out a further extension of the joint arrangement. The addendum of December 23 did not mention this remark. It is supplied here.
 
-Accounts of what the extension covers do not agree.<br/>
-A senior U.S. administration official reportedly said that the agreement is narrow and does not cover export controls.<br/>
-But the fact sheet the White House published on November 1, 2025 lists the suspension of the Affiliates Rule as a U.S. commitment (see the November 23 addendum to Chapter 3). China's Ministry of Commerce, too, named the same commitment as part of the agreement on October 30, 2025. The Affiliates Rule is an export control rule.<br/>
-This book does not judge which account applies to the present extension.<br/>
+So what does the extension cover? The accounts do not agree.<br/>
+A senior U.S. administration official reportedly said that the agreement is narrow and does not cover export controls. But the fact sheet the White House published on November 1, 2025 lists the suspension of the Affiliates Rule as a U.S. commitment (see the November 23 addendum to Chapter 3). China's Ministry of Commerce had named the same commitment as part of the agreement on October 30, 2025. And the Affiliates Rule is an export control rule.
+
+Which account applies to this extension, this book does not judge.<br/>
 **The place to check is not a remark. It is the announcements and the Federal Register notice due by January 10.**
 
 ## China Imposed Fines for Unlicensed Exports
 
-On December 23, 2026, China's Ministry of Commerce announced administrative penalties against two Japanese-invested companies in China.<br/>
-The reason given is that they evaded export controls and exported large quantities of gallium metal without a license.
+On December 23, 2026, China's Ministry of Commerce announced administrative penalties against two Japanese-invested companies in China. The reason given: they evaded export controls and exported large quantities of gallium metal without a license.
 
 | Company | Fine |
 | --- | --- |
 | Shin-Etsu (Changting) Technology (信越（长汀）科技) | About 445 million yuan |
 | Ganzhou Santoku Rare Earth Industries (赣州三德稀土产业) | 73.5518 million yuan |
 
-Their illegal gains will also be confiscated. The fines are reported to be the largest on record.<br/>
-Gallium is not a rare earth. But it is a semiconductor material, and one China requires a license to export.<br/>
-The finding of a violation is that of China's Ministry of Commerce. This book does not judge whether it is correct.
+Their illegal gains will be confiscated as well. The fines are reported to be the largest on record.<br/>
+Gallium is not a rare earth. It is, however, a semiconductor material, and one that China requires a license to export. The finding of a violation is that of China's Ministry of Commerce. Whether it is correct, this book does not judge.
 
-This chapter read that China decides the quantity, scope, timing, and recipients of what may be released.<br/>
-**Companies found to have broken the terms it set have been punished.** The terms are not merely written.
+China decides the quantity, the scope, the timing, and the recipients. And now, **companies found to have broken the terms it set have been punished.** The terms are more than words on paper.
 
 ## What Is Decided Upstream Becomes Invisible Downstream
 
-Rare earths may not look like a story about AI.<br/>
-But what is decided in this layer appears in none of the layers below it.
+Why are rare earths in a book about AI? Some readers may be wondering.
 
-Neither the metrics of semiconductor performance, nor model benchmarks, nor data-center capacity show "to whom, and on what terms, permission to release the material was granted."<br/>
-Conditions are written upstream; downstream, only the results are observed as numbers.
+Look at the metrics of semiconductor performance, at model benchmarks, at data-center capacity. None of them shows who was given permission to release the material, or on what terms. The terms are written upstream; downstream, only the results appear, as numbers.<br/>
+Anyone looking only downstream cannot see what was decided upstream.
 
-**The proliferation of indicators seen in Chapter 1 sits downstream of this structure.**<br/>
-The ranking changes whatever you count because everything being counted sits beneath conditions written upstream.
+**The clutter of indicators in Chapter 1 sat downstream of all this.**<br/>
+Whatever you count, the ranking changes. But everything being counted sits beneath terms written upstream.
 
-How finely, then, are those conditions written?<br/>
-The next chapter reads instruments that placed a ceiling not on quantity but **on capability itself.**
+How finely, then, are those terms written?<br/>
+The next chapter is not about quantity. It reads instruments that put a ceiling **on capability itself**.
 
 ### References
 
@@ -507,62 +426,53 @@ The next chapter reads instruments that placed a ceiling not on quantity but **o
 15. The Japan Times, "China imposes record fines on Japan firms over mineral exports" (December 23, 2026; English names of the two companies; the fines being a record; press report)<br/>
    <https://www.japantimes.co.jp/business/2026/12/23/companies/china-fines-japan-firms-mineral-exports/>
 
+
 <br/>
 
 ---
 
 # Chapter 3: A Ceiling on Transferable Capability, Drawn as a Ratio
 
-What the previous chapter read was a mechanism deciding the "quantity" that may be released.<br/>
-What this chapter reads is a mechanism deciding the "capability" that may be transferred.
+The previous chapter read a mechanism that decides the "quantity" that may be released.<br/>
+This one reads a mechanism that decides the "capability" that may be handed over.
 
 ## On January 15, 2026, the Premise of Review Changed
 
-A final rule published by the Bureau of Industry and Security (BIS) of the U.S. Department of Commerce took effect on January 15, 2026.<br/>
-Federal Register Vol.91 No.10, pp.1684-1689. Document number FR Doc 2026-00789, Docket 260112-0028, RIN 0694-AK43.
+On January 15, 2026, a final rule from the Bureau of Industry and Security (BIS) of the U.S. Department of Commerce took effect. Federal Register Vol.91 No.10, pp.1684-1689; document number FR Doc 2026-00789, Docket 260112-0028, RIN 0694-AK43.
 
-What this rule changed was the premise of review itself.<br/>
-Its scope is certain advanced semiconductors bound for China and Macau.<br/>
-The license review policy shifted from the prior **presumption of denial** to **case-by-case** review.
+What changed was the premise of review itself. The rule covers certain advanced semiconductors bound for China and Macau. Until then, export applications faced a **presumption of denial**: the default answer was no. Now they would be reviewed **case-by-case**: each one looked at on its own.
 
-It is a change that reads as "the controls have been relaxed."<br/>
-But read the instrument and something is written there that the word relaxation cannot hold.
+It reads as "the controls have been relaxed." But open the instrument, and you find things the word "relaxed" cannot hold.
 
 ## What Qualifies as "Transferable"
 
-The products eligible for case-by-case review are delimited by performance.
+Performance decides which products can go to individual review.
 
-**TPP (Total Processing Performance) under 21,000**, and **total DRAM bandwidth under 6,500 GB/s.**<br/>
-The definition of TPP sits in Technical Note 2 to 3A090.a/b of the Export Administration Regulations.<br/>
-The instrument names as its examples the **NVIDIA H200 or AMD MI325X.**
+**TPP (Total Processing Performance) under 21,000**, and **total DRAM bandwidth under 6,500 GB/s**. TPP is defined in Technical Note 2 to 3A090.a/b of the Export Administration Regulations. As its examples, the instrument names the **NVIDIA H200 or AMD MI325X**.
 
-The ceiling on what may be transferred is thus fixed by two figures.<br/>
-Compute performance, and memory bandwidth. Only products falling below both enter the arena of individual review.
+Processing power and memory bandwidth: these two figures fix the ceiling on what may be handed over. Only products that fall below both get as far as a review.
 
-Up to this point, it can be understood as a control drawing a performance ceiling.<br/>
-But the instrument contains one further criterion, separate from performance.
+So far, this looks like an ordinary performance cap. But the instrument contains one more yardstick, and it has nothing to do with performance.
 
 ## The Ceiling Was Drawn as a Ratio, Not a Unit Count
 
-Read the condition at (dd)(1)(iii) of the rule.
+The condition sits at (dd)(1)(iii) of the rule.
 
-The **aggregate TPP** of advanced-node integrated circuits exported to China and Macau must be **no more than 50% of the aggregate TPP shipped to U.S. customers for U.S. domestic end use** for the same product.
+The **aggregate TPP** of advanced-node integrated circuits exported to China and Macau must be **no more than 50% of the aggregate TPP shipped to U.S. customers for use inside the United States**, for the same product.
 
 **This is not a unit count.**<br/>
-It is not a ceiling on how many may be sold. It is a structure in which **the total compute performance that may be supplied to China is determined in lockstep with how much has been supplied domestically in the United States.**
+Nowhere does it say how many may be sold. **How much total computing power may be supplied to China moves in lockstep with how much has been supplied inside the United States.**
 
-Consider what this design produces.<br/>
-If domestic U.S. shipments rise, the amount that may go to China rises. If domestic shipments fall, the amount that may go to China falls.<br/>
-**The ceiling for China is set not by circumstances on the Chinese side but by supply performance on the U.S. side.**
+What follows from that? If shipments inside the United States rise, the amount that may go to China rises. If they fall, it falls.<br/>
+**The ceiling for China is set not by anything happening in China, but by how much has been supplied in America.**
 
-The standard of the control lies outside the party being controlled.
+The yardstick of the control sits outside the party being controlled.
 
 ## Who Measures Is Also Decided by the Instrument
 
-Having set numerical standards in TPP and DRAM bandwidth, the rule raises the question of who measures those numbers.<br/>
-Paragraph (dd)(3) prescribes the measuring party as well.
+Once a line is drawn in numbers, the next question follows. Who measures them?<br/>
+Paragraph (dd)(3) of the rule settles that as well. There are several conditions.
 
-The requirements are several.<br/>
 * The testing laboratory must be **headquartered in the United States.**
 * It must **not be under the control of capital from a D:5 group country or Macau.**
 * **Testing must be conducted within the U.S. customs territory.**
@@ -570,34 +480,28 @@ The requirements are several.<br/>
 * It must be able to draw a representative sample from the shipment batch.
 * And before export, it must submit to BIS a certificate verifying the performance specifications.
 
-Further, the rule states this.<br/>
-BIS may revoke a testing laboratory's qualification at any time, for any reason. <br/>
-Upon revocation, case-by-case treatment ceases for any exporter relying on that laboratory.
+There is more. BIS may revoke a laboratory's qualification at any time, for any reason. Once it does, any exporter relying on that laboratory loses access to individual review on the spot.
 
-This single sentence carries considerable weight.<br/>
-The performance ceiling is published as figures. But the qualification to measure those figures can be revoked by the administration at will.<br/>
-**The standard is public; the authority to apply the standard is reserved.**
+It is written almost in passing, but the sentence carries weight. The performance ceiling is published, in figures. The right to measure those figures can be taken away whenever the administration chooses.<br/>
+**The standard is public. The authority to apply it stays in the administration's hands.**
 
-It has the same shape as the rare-earth structure seen in the previous chapter.<br/>
-There, the ceiling on quantity is public, but to whom and when it is released is operated case by case.<br/>
-Here, the ceiling on performance is public, but who may measure it can be revoked at any time.
+It is the same shape as the rare earths in the previous chapter. There, the ceiling on quantity was public, while who got what, and when, was operated piece by piece. Here, the ceiling on performance is public, while who may measure it can be revoked at any time.
 
 ## Where Presumption of Denial Was Left in Place
 
-The shift to case-by-case was not applied to everything.
+The switch to individual review does not apply to everyone.
 
-For exports to companies **headquartered or parented in Macau or a D:5 group country, the presumption of denial is maintained.**<br/>
-In addition, eight countries are enumerated as subject to remote end-user declaration: Belarus, China, Cuba, Iran, Macau, North Korea, Russia, and Venezuela.
+For exports to companies **headquartered or parented in Macau or a D:5 group country, the presumption of denial was left in place.** Eight countries are also listed for declaring remote end users: Belarus, China, Cuba, Iran, Macau, North Korea, Russia, and Venezuela.
 
-A shift in review policy and the maintenance of presumption of denial coexist within the same rule.<br/>
-**What moved was the performance classification of products, not the classification of covered parties.**
+A change of policy and a presumption of denial live side by side in the same rule.<br/>
+**What moved was the line around products. The line around parties did not.**
 
 (Added on November 1, 2026)
 
 ## The Licenses Were Granted. But the Receiving Side Wrote Terms, Too
 
 Under this rule, how many chips actually went to China?<br/>
-The quarterly report NVIDIA filed with the U.S. Securities and Exchange Commission on August 26, 2026 (Form 10-Q, for the quarter ended July 26, 2026) contains the party's own account.
+The clue is in a document NVIDIA wrote itself: the quarterly report it filed with the U.S. Securities and Exchange Commission on August 26, 2026 (Form 10-Q, for the quarter ended July 26, 2026).
 
 * The U.S. government granted licenses that would allow NVIDIA to ship small amounts of H200 products to specific China-based customers.
 * But those sales were **restricted by the PRC government**, and NVIDIA has been unable to sell all the products for which it holds licenses.
@@ -605,41 +509,34 @@ The quarterly report NVIDIA filed with the U.S. Securities and Exchange Commissi
 * Shipments since then have been **a fraction** of those allowed, accounting for **less than 1%** of Data Center revenue in the most recent quarter.
 * The licenses require the H200s to go through **an inspection process in the United States** before shipment. As a result, H200s shipped under the program are subject to **a 25% tariff upon importation into the United States.**
 
-The 50% ceiling read in this chapter is a ceiling on how much may go to China.<br/>
-But a ceiling does not decide how much actually flows.<br/>
-**Against the amount the United States wrote as "this much may go," China layered the term "it may not be bought."** <br/>
-NVIDIA itself discloses this.
+The 50% ceiling said, "This much may go to China." But drawing a line does not mean that much will flow.<br/>
+**On top of the amount the United States wrote as "this much may go," China layered a term of its own: "it may not be bought."** <br/>
+That is the picture that emerges from NVIDIA's own report.
 
-And one more thing.<br/>
-Before going to China, the chips enter the United States once, for inspection. At that entry, a tariff is levied.<br/>
+Something odd is happening, too. Before going to China, the chips enter the United States once, for inspection. At that entrance, a tariff is charged.<br/>
 **A condition on export is generating a tariff on import.**
 
 (Added on November 23, 2026)
 
 ## Outside the Line, There Was a Third-Country Company
 
-Of the January rule, this chapter wrote: "What moved was the performance classification of products, not the classification of covered parties."<br/>
-In November 2026, that classification of covered parties came to the center of a case.
+In the January rule, the line around products moved and the line around parties did not. So this book wrote earlier. In November 2026, that line around parties landed in the middle of a real case.
 
 It began with reports about NVIDIA.<br/>
-In November 2026, it was reported that Jensen Huang, NVIDIA's founder and CEO, had been a target of foreign intelligence activity.<br/>
-On November 8, NVIDIA's board of directors announced that, in response to these reports, it would open an independent investigation; on November 11, it accepted Jensen Huang's resignation.<br/>
-The Associated Press article relaying the allegations names a Singaporean company, Megaspeed, and its former CEO.<br/>
-What the reports say, and what has not been established, are set out separately in the addendum to Chapter 7. This chapter reads where Megaspeed stands relative to the lines drawn by export controls.
+In November 2026, it was reported that Jensen Huang, NVIDIA's founder and CEO, had been a target of foreign intelligence activity. On November 8, the board of directors announced that it would open an independent investigation in response to the reports. On November 11, it accepted Huang's resignation.
 
-Megaspeed is a company incorporated in Singapore (Singapore Ministry of Home Affairs).<br/>
-Alice Huang, its then-CEO and Chairperson and one of its key controllers, is a Hong Kong resident and was not based in Singapore (ibid.).<br/>
-None of the public-agency documents this book has confirmed describes the company's business. What they describe is suspected diversion of semiconductors and declarations relating to server purchases.
+The Associated Press article on the allegations names a Singaporean company, Megaspeed, and its former CEO.<br/>
+What the reports say, and what has not been established, are kept apart in the addendum to Chapter 7. The question here is where Megaspeed stands in relation to the lines drawn by export controls.
 
-The D:5 group is the group of countries that the U.S. export control regulations designate as subject to a U.S. arms embargo; it includes China and Russia, among others. Macau is treated separately in the regulations.<br/>
-Singapore is not in the D:5 group.<br/>
-So long as the line is drawn by the location of headquarters, a Singaporean company sits outside the scope in which the January rule maintained presumption of denial.<br/>
-This book does not judge who substantively controls the company (see the addendum to Chapter 7).<br/>
-What is read here is what the U.S. and Singaporean authorities each wrote about a company standing outside that line.
+Megaspeed was incorporated in Singapore (Singapore Ministry of Home Affairs). Alice Huang, its CEO and Chairperson at the time and one of its key controllers, is a Hong Kong resident and was not based in Singapore (ibid.). What does the company do? None of the public-agency documents this book has confirmed says. They speak only of suspected diversion of semiconductors, and of declarations about server purchases.
 
-The U.S. Department of Commerce and Department of Justice issued a joint statement on November 16, 2026.<br/>
-The statement says the investigation of the company had attracted significant public attention in the past week, and that it was issued to address inaccurate information circulating in public reporting.<br/>
-Noting that they do not normally comment on ongoing investigations, they made the following sequence public.
+Recall how the line is drawn.<br/>
+The D:5 group is the set of countries that U.S. export control regulations designate as subject to a U.S. arms embargo. China and Russia are among them. Macau is treated separately in the regulations. Singapore is not in the D:5 group.<br/>
+So as long as the line follows the location of headquarters, a Singaporean company stands outside the area where the January rule kept its presumption of denial.
+
+Who substantively controls the company, this book does not judge (see the addendum to Chapter 7). What it reads here is what the U.S. and Singaporean authorities each wrote about a company standing outside that line.
+
+On November 16, 2026, the U.S. Department of Commerce and Department of Justice issued a joint statement. The investigation of the company had drawn significant public attention over the past week, it said, and the statement was meant to address inaccurate information circulating in public reporting. They do not normally comment on ongoing investigations. Having said so, they disclosed the following sequence.
 
 * In 2024, Commerce became aware of activity suggesting the diversion of semiconductors and opened an investigation into Megaspeed for possible export control violations.
 * In May 2025, Commerce investigators requested from NVIDIA records of its direct and indirect sales to Megaspeed.
@@ -647,10 +544,9 @@ Noting that they do not normally comment on ongoing investigations, they made th
 * In the same June, BIS agents, working with Singaporean law enforcement, conducted an on-site end-use check at Megaspeed and interviewed its then-CEO, Alice Huang.
 * Since then, the Department of Justice has led a criminal investigation.
 
-The statement announces no indictment. Nor does it mention the Entity List (the list on which the U.S. Department of Commerce names foreign companies, organizations, and others to whom exports require an individual license).<br/>
-What it writes goes only as far as a policy: if criminal conduct occurred, it will be pursued to the full extent of the law.
+It announces no indictment. Nor does it mention the Entity List (the list on which the U.S. Department of Commerce names foreign companies, organizations, and others to whom exports require an individual license). It goes only as far as a policy: if criminal conduct occurred, it will be pursued to the full extent of the law.
 
-Singapore's Ministry of Home Affairs, in a release on November 12, 2026, wrote about the same company from its own side.
+Four days earlier, on November 12, 2026, Singapore's Ministry of Home Affairs had written about the same company from its own side.
 
 * In February 2025, the Singapore Police Force and Singapore Customs independently opened an investigation into several companies, including Megaspeed, and their key officers. The suspicion is false declarations relating to server purchases.
 * The servers were purchased by the companies under investigation and, without entering the Singapore market, were exported via Singapore to Malaysia. What the police are examining is whether they were then moved from Malaysia to another destination, contrary to the declarations made in Singapore.
@@ -658,111 +554,86 @@ Singapore's Ministry of Home Affairs, in a release on November 12, 2026, wrote a
 * The release states explicitly that she was not investigated on suspicion of espionage.
 * Investigations into Megaspeed and six other individuals continue.
 
-And the release sets out a position on export controls.<br/>
+The release also sets out where Singapore stands on export controls.<br/>
 **Singapore does not enforce unilateral export controls imposed by other countries.**<br/>
-It does, however, expect companies to take such controls into account in their international transactions, and it will not tolerate the use of a nexus to Singapore to circumvent other countries' export controls through fraud or other illicit means.
+It does expect companies to take such controls into account in their international transactions. And it will not tolerate anyone using a connection to Singapore to get around other countries' export controls through fraud or other illicit means.
 
-Set the two documents side by side, and the objects of investigation differ.<br/>
-What the United States is examining is possible violations of U.S. export controls.<br/>
-What Singapore is examining is false declarations made in Singapore.<br/>
+Put the two documents side by side, and it turns out they are investigating different things. The United States is looking at possible violations of U.S. export controls. Singapore is looking at false declarations made in Singapore.<br/>
 **Terms written by the United States are not enforced as law in a third country.** The Singapore government itself says so.
 
-On the route by which the chips moved, and in what quantity, there are multiple press reports.<br/>
-According to Kyodo News, relaying a report by the UK's Financial Times, Chinese companies subject to export controls used U.S. affiliates outside the controls, and those affiliates sold NVIDIA semiconductors to Megaspeed's side.<br/>
-This book has not reached primary sources corroborating that report. **It does not record the details of the route or the amounts.**<br/>
-What can be confirmed goes only as far as this: U.S. and Singaporean authorities are each continuing investigations under separate laws.
+By what route did the chips move, and how many? There are many press reports. According to Kyodo News, relaying a report by the UK's Financial Times, Chinese companies subject to export controls used U.S. affiliates outside the controls, and those affiliates sold NVIDIA semiconductors to Megaspeed's side.<br/>
+But no primary source backing up that report could be reached. **So this book does not give the details of the route or the amounts.** What can be confirmed goes only this far: the U.S. and Singaporean authorities are each continuing investigations under separate laws.
 
 ## The Rule That Would Extend the Line to Affiliates Has Been Suspended
 
-The line around covered parties is drawn in two ways.<br/>
-One is the location of headquarters and parent companies. As read in this chapter, presumption of denial is maintained for companies headquartered or parented in Macau or a D:5 group country.<br/>
-The other is naming. Exports to parties named on the Entity List require an individual license.
+There are two ways to draw the line around parties.
 
-Naming has a place it cannot reach:<br/>
-affiliates whose names are not on the list.
+One is by the location of headquarters and parent companies. Companies headquartered or parented in Macau or a D:5 group country still face a presumption of denial. The other is naming. Exports to anyone named on the Entity List require an individual license.
 
-On September 30, 2025, BIS published in the Federal Register an interim final rule filling that gap (90 FR 47201, meaning Volume 90 of the Federal Register, page 47201; the same format is used below).<br/>
-An interim final rule takes effect without a prior comment period and accepts comments after it takes effect.<br/>
-It applies the same restrictions as the list to **entities 50% or more owned**, directly or indirectly, individually or in the aggregate, by entities on the Entity List.<br/>
-It draws the line not by name but by tracing ownership.
+But there is a place naming cannot reach: affiliates whose names are not on the list.
 
-But this rule was suspended for one year from November 10, 2025 (90 FR 50857).<br/>
-The White House fact sheet on the U.S.-China agreement, published on November 1, 2025, places two things side by side in the same document.<br/>
-The United States will suspend implementation of this rule for one year. China will suspend implementation of the export controls on rare earths and other items it announced on October 9, 2025.<br/>
+On September 30, 2025, BIS published an interim final rule in the Federal Register to close that gap (90 FR 47201, meaning Volume 90 of the Federal Register, page 47201; the same format is used below). An interim final rule takes effect without a prior comment period and accepts comments afterward.<br/>
+It puts the same restrictions as the list on **entities 50% or more owned**, directly or indirectly, individually or in the aggregate, by parties on the list. The line follows ownership, not names.
+
+Then, for one year from November 10, 2025, the rule was suspended (90 FR 50857).<br/>
+Shortly before, on November 1, 2025, the White House had published a fact sheet on the U.S.-China agreement. The United States would suspend this rule for one year. China would suspend the export controls on rare earths and other items it had announced on October 9, 2025. The two promises stand side by side in the same document.<br/>
 **The rule extending the line to affiliates was suspended as a pair with the rare earth controls.**
 
-And on November 9, 2026, the suspension was extended to January 10, 2027 (91 FR 70789).<br/>
-The reason for the extension is not written in the text of the Federal Register notice.<br/>
-On the same date, China's Ministry of Commerce and General Administration of Customs issued an announcement extending the suspension of the October 9 measures to January 10, 2027 (see the addendum to Chapter 2).
+On November 9, 2026, the suspension was extended to January 10, 2027 (91 FR 70789). The Federal Register notice does not say why. On the same date, China's Ministry of Commerce and General Administration of Customs issued an announcement extending the suspension of the October 9 measures to January 10, 2027 (see the addendum to Chapter 2).
 
-Naming has not moved either.<br/>
-Treasury Secretary Bessent was reported as saying on the U.S. channel CNBC on November 13, 2026, that four agencies, including the Treasury, had supported placing Megaspeed on the Entity List for months, but that the authority to decide rests with the Department of Commerce.
+Naming has not moved either. On November 13, 2026, on the U.S. channel CNBC, Treasury Secretary Bessent was reported as saying that four agencies, including the Treasury, had supported placing Megaspeed on the Entity List for months, but that the authority to decide rests with the Department of Commerce.
 
 **The rule that traces ownership has been written. Having been written, it has been suspended.**<br/>
-This chapter wrote that the standard is public but the authority to apply the standard is reserved.<br/>
-The same form appears here. The authority to write a provision extending the line and the authority to suspend it are held by the same side.
+Make the standard public, and keep the authority to apply it in hand. The shape seen in the January rule appears here as well. The authority to write a provision that extends the line, and the authority to suspend it, are held by the same side.
 
 ## A Line Drawn on Data Centers by the Quantity of Compute
 
 On November 19, 2026, a new BIS interim final rule was published in the Federal Register and took effect the same day.<br/>
-"Addressing Remote Access to Advanced Semiconductors." Federal Register Vol.91 No.222, pp.74970-74999; FR Doc 2026-23529, Docket 261116-0005, RIN 0694-AK50.<br/>
-It was submitted to the Federal Register on November 16 — the same day Commerce and Justice issued their joint statement.
+"Addressing Remote Access to Advanced Semiconductors." Federal Register Vol.91 No.222, pp.74970-74999; FR Doc 2026-23529, Docket 261116-0005, RIN 0694-AK50. It had been submitted on November 16, the same day Commerce and Justice issued their joint statement.
 
-The newly created §744.24 provides as follows.
+The new §744.24 says this.
 
-Where one has "knowledge" that advanced semiconductors or other items are destined for a certain data center, they may not be exported, reexported, or transferred (in-country) without a license.<br/>
-The data centers covered are those that provide, or will provide, access to compute of **more than 12,000,000 in aggregate TPP** to companies headquartered in Macau or a D:5 group country, or whose ultimate parent is headquartered there.<br/>
-"Knowledge" here, as defined in the export control regulations, includes not only positive knowledge but also awareness of a high probability.<br/>
-Whether access is provided directly or indirectly does not matter.<br/>
-Nor does the location of the data center. The provision says: to any destination worldwide.<br/>
-Multiple data centers linked by networks and operating as one are counted together.<br/>
-License applications are reviewed case by case.
+If you have "knowledge" that advanced semiconductors or other items are destined for a certain data center, you may not export, reexport, or transfer them (in-country) without a license.<br/>
+The data centers covered are those that provide, or will provide, access to **more than 12,000,000 in aggregate TPP** of compute to companies headquartered in Macau or a D:5 group country, or whose ultimate parent is headquartered there.
 
-The yardstick that separates covered parties has not changed from the January rule: the location of the headquarters and of the ultimate parent.<br/>
-In the preamble (the explanation of purpose and reasons placed before the regulatory text), BIS calls this control a logical extension of existing controls.
+The finer conditions are worth a look.
 
-The control it extends is also described in the preamble.<br/>
-Since October 2023, there had been a control to prevent companies headquartered in China and elsewhere from continuing to train AI models by placing cloud or data-center capacity in other countries (§744.23).<br/>
-According to BIS, that control reaches cases such as where such a company is the primary user of a data center's compute (more than 50% of the total).<br/>
-The new §744.24 does not ask whether a company is the primary user. It draws the line by whether the compute reaching companies in China and elsewhere exceeds 12,000,000 in aggregate TPP.<br/>
-**What changed is not where the line sits but the yardstick by which it is drawn.** The line is drawn not by who mainly uses the compute, but by how much compute passes to them.
+* "Knowledge" includes not only knowing for certain but also being aware of a high probability. That is the definition in the export control regulations.
+* Whether access is provided directly or indirectly does not matter.
+* Nor does the location of the data center. The provision says: to any destination worldwide.
+* Data centers linked by networks and operating as one are counted together.
+* License applications are reviewed case by case.
 
-The rule also draws a line on changes after export.<br/>
-If, after the initial export, a data center begins providing this quantity of compute to companies in China and elsewhere, the data center's operator or others must obtain a license at that point (preamble; §744.24(e)).<br/>
-This prohibition extends even to persons who were not parties to the initial export (Note 1 to §744.24(a)(1)).
+The yardstick that separates the parties is the same as in the January rule: the location of the headquarters and of the ultimate parent. In the preamble (the explanation of purpose and reasons placed before the regulatory text), BIS calls this control a logical extension of existing ones.
 
-The same rule names five countries:<br/>
-Indonesia, Malaysia, Singapore, Thailand, and Brazil. Exports of advanced semiconductors to these countries now require a license.<br/>
-As the reason, the rule cites a higher-than-usual risk of diversion.<br/>
-However, where the recipient is headquartered in the United States, or its ultimate parent is headquartered in the United States, no license is required, provided the exporter submits monthly reports.
+The control being extended dates from October 2023. It was meant to keep companies headquartered in China and elsewhere from continuing to train AI models by placing cloud or data-center capacity in other countries (§744.23). According to BIS, it reaches cases such as where such a company is the primary user of a data center's compute (more than 50% of the total).<br/>
+The new §744.24 does not ask who the primary user is. Does the compute reaching companies in China and elsewhere exceed 12,000,000 in aggregate TPP? That is all it looks at.
 
-One of the notes states who bears the obligation to verify (Note 3 to §744.24(a)(1)).<br/>
-Suppliers are expected to obtain, and be able to produce, information on the customer due diligence a data center has performed.<br/>
-That due diligence includes whether the data center's customers are directly or indirectly owned or controlled by persons of Macau or a D:5 group country.<br/>
-Where a data center does not or cannot provide the information, this is treated as a "red flag," and unless the supplier resolves it, the supplier is presumed to have had "knowledge."<br/>
-The rule's summary asks each of data centers, foreign foundries, and chip exporters to conduct customer due diligence.
+**What changed is not where the line sits but the yardstick by which it is drawn.** Not who mainly uses the compute, but how much of it is passed to them.
 
-The line drawn by the January rule also remains in the amended text.<br/>
-For end users in China and Macau, products with TPP below 21,000 and DRAM bandwidth below 6,500 GB/s are subject to case-by-case review, conditioned on submitting the information specified in (dd).<br/>
-Other applications for D:5 group countries and Macau, and applications for companies headquartered or with an ultimate parent headquartered there, remain under presumption of denial (amended §742.6(b)(10)(iii)(A)(2)).
+The line also covers what happens after export. If, after the initial export, a data center starts providing this much compute to companies in China and elsewhere, its operator or others must obtain a license at that point (preamble; §744.24(e)). The prohibition reaches even those who had no part in the initial export (Note 1 to §744.24(a)(1)).
 
-Note that in its text this rule uses "Super Intelligence (SI)" in place of "AI," following Executive Order 14434 (see the Final Chapter).
+The same rule names five countries: Indonesia, Malaysia, Singapore, Thailand, and Brazil. Exports of advanced semiconductors to them now require a license. The reason given is a higher-than-usual risk of diversion. If the recipient or its ultimate parent is headquartered in the United States, however, no license is needed, provided the exporter files monthly reports.
 
-This book does not judge any causal link between this rule and the Megaspeed investigation. The full text of the rule does not mention any individual case.<br/>
-What can be confirmed is the content of the provisions.<br/>
-The January rule drew a ceiling on the capability that may be transferred to China.<br/>
-The November rule drew a line on who may be allowed to use capability placed outside China.
+And who checks who the customer really is? One of the notes has the answer (Note 3 to §744.24(a)(1)).<br/>
+Suppliers must obtain, and be able to produce, information on the customer due diligence the data center has done. That includes whether its customers are directly or indirectly owned or controlled by persons of Macau or a D:5 group country. If a data center will not or cannot provide the information, that is a "red flag." Unless the supplier resolves it, the supplier is presumed to have had "knowledge."<br/>
+The rule's summary asks data centers, foreign foundries, and chip exporters each to check their customers.
+
+The line drawn in January also survives in the amended text. For end users in China and Macau, products with TPP below 21,000 and DRAM bandwidth below 6,500 GB/s can still be reviewed case by case, on condition that the information specified in (dd) is submitted. Other applications for D:5 group countries and Macau, and applications for companies headquartered or with an ultimate parent headquartered there, remain under a presumption of denial (amended §742.6(b)(10)(iii)(A)(2)).
+
+One more note: the text of this rule uses "Super Intelligence (SI)" in place of "AI," following Executive Order 14434 (see the Final Chapter).
+
+Is there a causal link between this rule and the Megaspeed investigation? This book does not judge. Nowhere in its full text does the rule mention an individual case.<br/>
+What can be confirmed is only what the provisions say. The January rule put a ceiling on the capability that may be handed to China. The November rule drew a line on who may use capability located outside China.
 
 (Added on December 10, 2026)
 
 ## Naming Moved on November 23
 
-In this chapter's addendum of November 23, this book wrote: "Naming has not moved either."<br/>
-On November 13, 2026, the Treasury Secretary had said that the authority to decide whether to place Megaspeed on the Entity List rests with the Department of Commerce.
+"Naming has not moved either." So this book wrote in the addendum of November 23. The basis was a remark by the Treasury Secretary on November 13, 2026: the authority to decide whether to place Megaspeed on the Entity List rests with the Department of Commerce.
 
-Ten days later, on November 23, BIS issued a final rule adding seven parties to the Entity List.<br/>
-The rule took effect the same day and was published in the Federal Register on November 25 (91 FR 76148-76150; Docket 261123-0006; RIN 0694-AK59).<br/>
-The seven parties added are as follows.
+Ten days after that remark, on November 23, BIS moved. It issued a final rule adding seven parties to the Entity List. The rule took effect the same day and appeared in the Federal Register on November 25 (91 FR 76148-76150; Docket 261123-0006; RIN 0694-AK59).<br/>
+These are the seven.
 
 | Destination under which the rule lists them | Party |
 | --- | --- |
@@ -770,65 +641,53 @@ The seven parties added are as follows.
 | Singapore | Apex Enterprise Solutions (Singapore) Private Limited / Megaspeed International Pte. Ltd. / Swiftdata Pte. Ltd. |
 | Thailand | Megaspeed (Thailand) Co., Ltd. |
 
-In transactions involving these seven parties, a license is required for all items subject to the Export Administration Regulations. Review is under a presumption of denial.<br/>
-As its reason, the rule writes only one sentence: that these parties present a significant risk of being or becoming involved in diverting advanced computing items to unauthorized end uses or end users.<br/>
-Neither China nor NVIDIA appears in the text of the rule. Apart from aliases and addresses, ownership is not described either.<br/>
-Press reports describe Apex as a company linked to China's Alibaba Group. This book cannot confirm that ownership from the text of the rule.
+Any transaction involving them now requires a license for all items subject to the Export Administration Regulations. Review is under a presumption of denial.<br/>
+The reason takes a single sentence: these parties present a significant risk of being or becoming involved in diverting advanced computing items to unauthorized end uses or end users. Neither China nor NVIDIA appears in the text of the rule. Apart from aliases and addresses, ownership is not described either. Press reports describe Apex as a company linked to China's Alibaba Group. The text of the rule does not confirm it.
 
-This chapter wrote that the line around covered parties is drawn in two ways: by the location of headquarters and parent companies, and by naming.<br/>
-Naming has now reached companies headquartered outside the D:5 group countries.<br/>
+There were two ways to draw the line around parties, location and naming. Now naming has reached companies headquartered outside the D:5 group countries.<br/>
 **Companies that stood outside the line of location were brought inside the line by name.**
 
-The next day, November 24, Malaysia's Ministry of Investment, Trade and Industry announced that it would tell every data-center operator in the country not to host these seven parties and not to provide them with space or services.<br/>
-In the same announcement, the ministry stated that, of the three parties the rule lists under Malaysia, PT Megaspeed International is, according to the records of the Malaysian Investment Development Authority, not an entity in Malaysia, nor a data-center operator or tenant in the country.<br/>
+The next day, November 24, Malaysia's Ministry of Investment, Trade and Industry responded. It announced that it would tell every data-center operator in the country not to host these seven parties and not to provide them with space or services.<br/>
+In the same announcement, the ministry raised an objection. Of the three parties the rule lists under Malaysia, PT Megaspeed International is, according to the records of the Malaysian Investment Development Authority, not an entity in Malaysia, nor a data-center operator or tenant in the country.<br/>
 Malaysia has been reported to require, since July 2025, its own permit for exporting or transshipping U.S.-made high-performance AI chips.
 
-This chapter read that Singapore wrote it does not enforce export controls imposed unilaterally by other countries.<br/>
-Malaysia, in response to the U.S. naming, issued guidance to its own data-center operators.<br/>
+Singapore wrote that it does not enforce export controls imposed unilaterally by other countries. Malaysia, on seeing the U.S. list, issued guidance to its own data-center operators.<br/>
 **Faced with the same U.S. terms, two third countries wrote different ways of receiving them.**
 
 ## The Number Licensed and the Number Shipped
 
-In the addendum of November 1, this chapter read from NVIDIA's own disclosure that H200 shipments were only a small fraction of the licensed amount and less than 1% of Data Center revenue in the most recent quarter.
+H200 shipments were only a fraction of the licensed amount, and less than 1% of Data Center revenue in the most recent quarter. So this book reported on November 1, from NVIDIA's own disclosure. Since then, two sets of numbers have shed light on what was licensed and what was shipped.
 
-On November 19, 2026, Chairman Mast of the U.S. House Foreign Affairs Committee used his authority under the Export Control Reform Act to release license application information on NVIDIA's and AMD's AI chips for China.<br/>
-According to the committee, from December 2025 through May 2026, applications covered 3.4 million chips for China, and BIS approved more than 879,000.<br/>
-It has been reported that it is not clear how many of the approvals resulted in actual shipments to China.
+The first came from Congress. On November 19, 2026, Chairman Mast of the U.S. House Foreign Affairs Committee used his authority under the Export Control Reform Act to release license application information on NVIDIA's and AMD's AI chips for China. According to the committee, from December 2025 through May 2026, applications covered 3.4 million chips for China, and BIS approved more than 879,000. How many of those were actually shipped to China is reported to be unclear.
 
-In December 2026, NVIDIA filed its quarterly report (Form 10-Q) for the quarter ended October 25, 2026. The company's own statements are as follows.
+The second came from NVIDIA. In December 2026, the company filed its report for the quarter ended October 25, 2026 (Form 10-Q). It says the following.
 
 * Data Center Hopper products revenue to China during the quarter was $2.4 billion. The H200 is a Hopper-generation product.
 * In November 2026, it announced that it is no longer shipping H200s into the China market.
 * At present, it is not pursuing licenses to ship a successor to the H200 into the China market.
 
-The report does not give a reason for stopping shipments.
+It does not say why shipments stopped.
 
-This chapter wrote that, on top of the amount the United States wrote "may be shipped," China layered a condition of "not letting them buy."<br/>
-In the following quarter, $2.4 billion in revenue was recorded. Then, in November, it was the selling side that announced it would stop shipping.<br/>
-The side that granted the licenses, the side that restricted sales, the side that sells. **The party that announced the halt was not the side that wrote the instruments.**<br/>
-This book does not judge why the selling side made that decision. The report does not say.
+The United States wrote "this much may go," and China layered on "it may not be bought." In the following quarter, $2.4 billion in revenue came in. Then, in November, it was the selling side that announced it would stop shipping.<br/>
+The side that granted the licenses. The side that restricted sales. The side that sells. **The party that announced the halt was not the side that wrote the instruments.**<br/>
+Why the seller decided this, this book does not judge. The report does not say.
 
 ## China Stated Its Opposition on November 17
 
-Regarding the data-center rule (see this chapter's addendum of November 23), a spokesperson for China's Ministry of Commerce answered as follows on November 17.
+How did China respond to the data-center rule (see this chapter's addendum of November 23)? On November 17, a spokesperson for its Ministry of Commerce said this.
 
 > 美方做法背离两国元首达成的重要共识，破坏市场规则和国际经贸秩序，冲击全球半导体产业链供应链稳定。中方对此强烈不满，坚决反对。<br/>
 > (The U.S. approach deviates from the important consensus reached by the two heads of state, undermines market rules and the international economic and trade order, and disrupts the stability of global semiconductor industrial and supply chains. China is strongly dissatisfied with this and firmly opposes it.)
 
-The same answer states that if the United States insists on going its own way, China will take countermeasures.<br/>
-As of December 9, 2026, this book has not confirmed any announcement setting out Chinese countermeasures against this rule.
+The same answer adds that if the United States insists on going its own way, China will take countermeasures. As of December 9, 2026, however, no announcement setting out countermeasures against this rule could be confirmed.
 
 (Added on December 23, 2026)
 
 ## Forty-Seven Parties Were Brought Inside the Line by Name
 
-On December 18, 2026, a BIS final rule adding 47 parties to the Entity List took effect.<br/>
-It was published in the Federal Register on December 22 (91 FR 84485; FR Doc 2026-26009; RIN 0694-AK61).<br/>
-Seven had been added on November 23. In less than a month, nearly seven times that number followed.
+On December 18, 2026, a BIS final rule adding 47 parties to the Entity List took effect. It appeared in the Federal Register on December 22 (91 FR 84485; FR Doc 2026-26009; RIN 0694-AK61). On November 23, seven had been added. In less than a month, nearly seven times that number followed.
 
-Four of the 47 were added for reasons unrelated to AI semiconductors: dealings with Pakistani military programs, and the transshipment of aircraft parts to Russia.<br/>
-The other 43 concern advanced semiconductors and servers.<br/>
-Because some companies are listed under two destinations, these make 46 entries. They break down as follows.
+Four of the 47 were listed for reasons unrelated to AI semiconductors: dealings with Pakistani military programs, and the transshipment of aircraft parts to Russia. The other 43 concern advanced semiconductors and servers. Because some companies are listed under two destinations, they make 46 entries. Here is how they break down.
 
 | Destination under which the rule lists them | Entries (advanced semiconductors and servers) |
 | --- | --- |
@@ -841,50 +700,39 @@ Because some companies are listed under two destinations, these make 46 entries.
 | Brazil / France / South Korea / Thailand | 1 each |
 
 **Only three of the 46 entries are under China.**<br/>
-The list exists to keep chips from reaching China, yet almost every name on it is a company outside China.<br/>
-Three of them are listed under Japan.
+The list exists to keep chips from reaching China, yet almost every name on it is a company outside China. Three of them are listed under Japan.
 
-Of the three parties under Japan and ten of those under Taiwan, the rule writes that they are involved in diverting advanced semiconductors and servers to unauthorized end users.<br/>
-For another 22 entries, it also cites dilatory, evasive, or misleading behavior during end-use checks.<br/>
-For every party, a license is required for all items subject to the Export Administration Regulations, and review is under a presumption of denial.<br/>
-These are determinations by the U.S. government. This book does not judge whether they are correct.
+Of the three under Japan and ten of those under Taiwan, the rule writes that they are involved in diverting advanced semiconductors and servers to unauthorized end users. For another 22 entries, it adds that they were dilatory, evasive, or misleading during end-use checks.<br/>
+For every party, a license is required for all items subject to the Export Administration Regulations, and review is under a presumption of denial. These are determinations by the U.S. government. Whether they are correct, this book does not judge.
 
 ## The List Was Rewritten
 
 The same rule revises three entries made in November. One of them is PT Megaspeed International.
 
-In the addendum of December 10, this chapter read a point made by Malaysia's Ministry of Investment, Trade and Industry: that PT Megaspeed International, which the United States had listed under Malaysia, was not an entity in Malaysia.<br/>
-The rule of December 18 changed that entry to "Megaspeed International Sdn. Bhd." Sdn. Bhd. is a Malaysian company form.<br/>
-And it newly added "Pt Megaspeed International Indonesia" under Indonesia.
+The United States had listed this company under Malaysia. Malaysia's Ministry of Investment, Trade and Industry had pointed out that it was not an entity in Malaysia, as the December 10 addendum recorded.<br/>
+The rule of December 18 changed the entry to "Megaspeed International Sdn. Bhd." Sdn. Bhd. is a Malaysian company form. It also added a new entry under Indonesia: "Pt Megaspeed International Indonesia."
 
-The rule does not state why it made the change.<br/>
-What can be confirmed is this: **an entry that a third country said was wrong was rewritten 25 days after it was made.**<br/>
+The rule does not say why. What can be confirmed is this: **an entry that a third country said was wrong was rewritten 25 days after it was made.**<br/>
 Naming is a powerful tool. Write one name, and dealings with that company stop in principle. That is exactly why its effect depends on whether the name is right.
 
 ## Singapore Began Examining the Company Under Its Own Companies Act
 
 On December 21, 2026, Singapore's Ministry of Finance announced that it had appointed an inspector to investigate Megaspeed and three other companies. The appointment was made on December 20, under Singapore's Companies Act.<br/>
-The police and customs are investigating breaches of domestic law, such as false declarations. To complement that work, the inspector will look more broadly at the companies' business, finances, and management.<br/>
-One of the three other companies, Aurica Pte. Ltd., also appears in the U.S. rule of December 18.
+The police and customs are investigating breaches of domestic law, such as false declarations. To complement that work, the inspector will look more broadly at the companies' business, finances, and management. One of the three other companies, Aurica Pte. Ltd., also appears in the U.S. rule of December 18.
 
-As reasons, the ministry cites further allegations that emerged through the news and U.S. congressional hearings, and financial statements Megaspeed filed on December 1 that showed a substantial increase in revenue and assets.<br/>
-It adds that it does not condone companies using their association with Singapore to circumvent or violate the laws of other countries, including export controls.
+The ministry gives two reasons. Further allegations had emerged through the news and U.S. congressional hearings. And financial statements Megaspeed filed on December 1 showed a substantial increase in revenue and assets. It adds that it does not condone companies using their association with Singapore to circumvent or violate the laws of other countries, including export controls.
 
-In the addendum of November 23, this chapter read Singapore's statement that it does not enforce export controls imposed unilaterally by other countries.<br/>
-Nothing in the new announcement says that Singapore will enforce the U.S. rules. What it is using is its own Companies Act.<br/>
+Singapore does not enforce export controls imposed unilaterally by other countries. Nothing in the new announcement says it will enforce the U.S. rules, either. What it is using is its own Companies Act.<br/>
 **It does not enforce another country's terms. But it examines the same company under its own law.** Singapore is doing both.
 
-In the United States, criminal proceedings had already moved.<br/>
-On December 8, 2026, federal prosecutors in the Southern District of New York reportedly charged three men with conspiring to divert servers containing NVIDIA semiconductors to China on behalf of Megaspeed and others.<br/>
-An indictment is not a finding of guilt. Megaspeed has reportedly denied wrongdoing repeatedly.
+In the United States, criminal proceedings had already moved. On December 8, 2026, federal prosecutors in the Southern District of New York reportedly charged three men with conspiring to divert servers containing NVIDIA semiconductors to China on behalf of Megaspeed and others. An indictment is not a finding of guilt. Megaspeed has reportedly denied wrongdoing repeatedly.
 
 ## The Rule's Numbers Are About to Become Statute
 
-On December 21, 2026, the U.S. House of Representatives passed the Export Controls Modernization Act of 2026 (S. 6088) by a vote of 331 to 0.<br/>
-The Senate had passed it by unanimous consent the day before, December 20.<br/>
-What remains is the President's decision. As of December 22, 2026, the President had neither signed nor vetoed it. **It is not yet law.**
+On December 21, 2026, the U.S. House of Representatives passed the Export Controls Modernization Act of 2026 (S. 6088) by a vote of 331 to 0. The Senate had passed it by unanimous consent the day before, December 20.<br/>
+What remains is the President's decision. As of December 22, 2026, he had neither signed nor vetoed it. **It is not yet law.**
 
-The text of the bill contains the very numbers this chapter has been reading.
+Open the text of the bill, and familiar numbers appear.
 
 | Item | Until now: Commerce Department rules | The bill, S. 6088 |
 | --- | --- | --- |
@@ -896,24 +744,20 @@ The text of the bill contains the very numbers this chapter has been reading.
 
 **The line has barely moved. What changes is who draws it.**
 
-The January rule was written by the Department of Commerce. A line Commerce wrote is a line Commerce can move.<br/>
-If the bill becomes law, the same line will have been written by Congress. Commerce will be unable to move it for the time being, and will have to show Congress each license before approving it.<br/>
-This chapter wrote that the standard is public while the authority to apply it is reserved.<br/>
-The bill is Congress reaching for the authority the executive had reserved for itself.
+The Department of Commerce wrote the January rule. A line Commerce wrote is a line Commerce can move. But if the bill becomes law, the same line will have been written by Congress. For the time being, Commerce will be unable to move it, and it will have to show Congress each license before approving it.<br/>
+Make the standard public, and keep the authority to apply it in hand. Now Congress is reaching for the authority the executive had held on to.
 
 There are differences, too.<br/>
-The January rule wrote the quantity ceiling in aggregate TPP. The bill writes "aggregate shipments." It does not say they are to be added up by performance.<br/>
-The definition of "country of concern" names Hong Kong alongside Macau.<br/>
-The maximum civil penalty rises from the greater of $300,000 or twice the value of the transaction to the greater of $1.2 million or four times the value. The period for pursuing violations becomes ten years.<br/>
-A mechanism to verify that exported chips have not been diverted becomes mandatory within one year of enactment. What NVIDIA announced on November 30 it would begin on its own (see the December 10 addendum to Chapter 7), the law would require of every company.
+The January rule wrote the quantity ceiling in aggregate TPP. The bill writes "aggregate shipments." It does not say they are to be added up by performance. The definition of "country of concern" names Hong Kong alongside Macau.<br/>
+Penalties get heavier. The maximum civil penalty rises from the greater of $300,000 or twice the value of the transaction to the greater of $1.2 million or four times the value. The period for pursuing violations becomes ten years.<br/>
+A mechanism to verify that exported chips have not been diverted becomes mandatory within one year of enactment. On November 30, NVIDIA had announced it would begin this on its own (see the December 10 addendum to Chapter 7). The law would require the same of every company.
 
 ## If Allies Do Not Write It, the United States Will
 
 Section 3 of the bill concerns the equipment used to make semiconductors.<br/>
-In the Prologue, this book wrote that it does not cover national shares of semiconductor manufacturing equipment, because primary sources could not be reached. That policy does not change. What is read here is not shares but an instrument.
+The prologue said that this book does not cover national shares of semiconductor manufacturing equipment, because primary sources could not be reached. That policy does not change. What is read here is not shares but an instrument.
 
-Section 3 calls on allies to impose the same controls on equipment for which there is no substitute.<br/>
-All deep ultraviolet (DUV) immersion lithography machines are included.
+Section 3 calls on allies to impose the same controls on equipment for which there is no substitute. All deep ultraviolet (DUV) immersion lithography machines are included.
 
 ```mermaid
 graph TD
@@ -929,27 +773,22 @@ graph TD
     style E fill:#FFFFFF,stroke:#8A8A90,stroke-width:2px,color:#0A0B0D
 ```
 
-The 150-day deadline can be extended once, by up to 90 days. The section expires after five years.<br/>
-Press reports name ASML of the Netherlands and Tokyo Electron of Japan among the companies affected.
+The 150-day deadline can be extended once, by up to 90 days. The section expires after five years. Press reports name ASML of the Netherlands and Tokyo Electron of Japan among the companies affected.
 
-Singapore and Malaysia each wrote for themselves how they would receive the U.S. terms.<br/>
-For allies that make the equipment, Section 3 narrows the room for that choice.<br/>
+Singapore and Malaysia each wrote for themselves how they would receive the U.S. terms. For allies that make the equipment, Section 3 shrinks the room for that choice.<br/>
 **Write it yourself, or have the United States write it for you.** The competition to write the terms is spreading beyond the two countries.
 
 ## Within Six Days, Two Answers Came From the United States
 
-On December 15, 2026, President Trump and President Xi Jinping met in Miami.<br/>
-The record published by the Chinese side reads as follows.
+On December 15, 2026, President Trump and President Xi Jinping met in Miami. The record published by the Chinese side says this.
 
 > 特朗普表示美国愿向中国出口更多芯片。双方同意在芯片领域开展合作，实现互利共赢。<br/>
 > (Trump said that the United States is willing to export more chips to China. The two sides agreed to cooperate in the field of chips for mutual benefit.)
 
-This is the Chinese side's record. This book has not confirmed a U.S. announcement stating the same.<br/>
+This, however, is the Chinese side's record. No U.S. announcement stating the same could be confirmed.<br/>
 Six days later, the U.S. Congress passed a bill prohibiting exports of the most advanced semiconductors to China.
 
-The next day, December 22, a spokesperson for China's Ministry of Commerce sharply criticized the bill.<br/>
-The spokesperson described its purpose as forcing other countries to align with unilateral U.S. controls, and said that China will take countermeasures if the United States insists on going its own way.<br/>
-As of December 22, 2026, this book has not confirmed any announcement setting out such countermeasures.
+The next day, December 22, a spokesperson for China's Ministry of Commerce sharply criticized the bill. Its purpose, the spokesperson said, is to force other countries to align with unilateral U.S. controls, and China will take countermeasures if the United States insists on going its own way. As of December 22, 2026, no announcement setting out such countermeasures could be confirmed.
 
 **When we say "the United States is writing the terms," that United States is not one actor.** The President, the Department of Commerce, and Congress are each giving a different answer.
 
@@ -965,8 +804,7 @@ Three points in this chapter's addendum of December 23 are revised.
 
 ## The President Wrote That He Would Let the Bill Through Unsigned
 
-S. 6088 was reportedly sent to the President on December 21, 2026.<br/>
-In the week that followed, his answer changed twice.
+S. 6088 was reportedly sent to the President on December 21, 2026. In the week that followed, his answer changed twice.
 
 | Date (U.S. time) | President Trump's answer |
 | --- | --- |
@@ -974,24 +812,20 @@ In the week that followed, his answer changed twice.
 | December 24 | Told NBC News that he would sign |
 | December 27 | Wrote on social media that he would not sign, but would allow the bill to move forward |
 
-The post of December 27 also gives reasons. The bill is not necessary, it says, and does serious damage to the relationship with China.<br/>
-It also says that a very large purchase of farm products China had been preparing is now lost. This is the President's claim. This book has not confirmed any document in which the Chinese side announced the same.
+The post of December 27 also gives reasons. The bill is not necessary, it says, and does serious damage to the relationship with China. It adds that a very large purchase of farm products China had been preparing is now lost. That is the President's claim. No document in which the Chinese side announced the same could be confirmed.
 
-A bill can become law without a signature.<br/>
-If the President neither signs nor vetoes it within ten days of receiving it, not counting Sundays, the bill becomes law as it stands, so long as Congress is in session. The deadline is reported to be January 1, 2027.<br/>
+A bill can become law without a signature. If the President neither signs nor vetoes it within ten days of receiving it, not counting Sundays, it becomes law as it stands, so long as Congress is in session. The deadline is reported to be January 1, 2027.<br/>
 **As of December 27, 2026, it is not yet law.**
 
-This book compared the final text sent to the President with the Senate-passed version read in the addendum of December 23. The provisions were the same.<br/>
-The figures and deadlines in the table of that addendum therefore apply to the final version as they stand.
+This book compared the final text sent to the President with the Senate-passed version read in the addendum of December 23. The provisions were the same. The figures and deadlines in that addendum's table apply to the final version as they stand.
 
 If the bill becomes law, the Department of Commerce must submit a list of semiconductor manufacturing equipment with no substitute to congressional committees within 90 days of enactment.<br/>
 **Terms the President called "not necessary" would be carried out by that same President's Department of Commerce.**<br/>
-This chapter wrote that when we say "the United States is writing the terms," that United States is not one actor. In the post of December 27, the President himself put that in writing.
+The United States is not one actor. In the post of December 27, the President himself put that in writing.
 
 ## The Allies Objected. None Said It Would Write the Controls Itself
 
-Section 3 of the bill presses allies that make the equipment to write their own controls or have the United States write them.<br/>
-Three answers came right after Congress passed it.
+Write your own controls, or have the United States write them. That is what Section 3 of the bill says to allies that make the equipment. Right after Congress passed it, three answers came.
 
 | Country or region | Date | Position made public |
 | --- | --- | --- |
@@ -999,17 +833,15 @@ Three answers came right after Congress passed it.
 | Netherlands | December 21 | Unnecessary and unwise. There is no justification for forcing allies to revise their export controls. Will keep opposing implementation together with its European partners |
 | Japan | December 22 | Concerned that it may undermine the premise that countries cooperate on export controls under their own sovereignty. Declines to comment on the effect on Japanese companies, as the bill is not yet law |
 
-All three rest on the premise that a country decides its own export controls.<br/>
-And none of them said it would write the same controls as the United States.<br/>
+All three start from the premise that a country decides its own export controls. And none of them said it would write the same controls as the United States.<br/>
 **If the bill becomes law, the 150-day clock starts with the objections still standing.**
 
-Japan has one more question awaiting an answer: the three companies on the Entity List.<br/>
+Japan has one more question without an answer: the three companies on the Entity List.<br/>
 At a press conference on December 22, Minister of Economy, Trade and Industry Akazawa said that Japan is asking the U.S. government for the reasons behind the listings, and asking the listed companies whether they did anything that may have been the reason. One of the three had been approved for a subsidy from his ministry.
 
 ## Orders From a Company That Could Not Pass Screening Were Placed Under Other Names
 
-The Department of Justice release of December 8 describes in concrete terms, based on the indictment, how servers are alleged to have moved.<br/>
-The three defendants are accused of conspiring to divert servers containing NVIDIA GPUs to China.
+How are the servers alleged to have moved? The Department of Justice release of December 8 describes the methods in concrete terms, based on the indictment. The three defendants are accused of conspiring to divert servers containing NVIDIA GPUs to China.
 
 ```mermaid
 graph TD
@@ -1024,23 +856,21 @@ graph TD
 ```
 
 The diagram combines the methods the indictment alleges into one flow. The replicas are alleged in the part of the case concerning the two defendants charged earlier.<br/>
-According to the release, one defendant asked a broker to use a Japanese company to order more than 1,000 servers. The release does not name that company. Whether it is one of the three Japanese parties on the Entity List cannot be read from the release.
+According to the release, one defendant asked a broker to use a Japanese company to order more than 1,000 servers. The company is not named. Whether it is one of the three Japanese parties on the Entity List cannot be read from the release, either.
 
-The department does not name the manufacturer either. Press reports identify it as Super Micro Computer.<br/>
-On December 24, The New York Times reported that the company's board had been warned as early as 2024 that sales might violate export controls. The company says it found no evidence that any current member of senior management knew of the diversion.<br/>
+The department does not name the manufacturer. Press reports identify it as Super Micro Computer. On December 24, The New York Times reported that the company's board had been warned as early as 2024 that sales might violate export controls. The company says it found no evidence that any current member of senior management knew of the diversion.<br/>
 Neither that company nor Megaspeed has been charged in this case. An indictment is not a finding of guilt. The three defendants are presumed innocent until proven guilty.
 
-This chapter wrote that writing one name stops dealings with that company in principle.<br/>
-What the indictment describes is the other side of that. **Stop one name, and another name is used.**
+Write one name, and dealings with that company stop in principle. What the indictment describes is the other side of that.<br/>
+**Stop one name, and another name is used.**
 
 ## Singapore Turns to Its Law on the Proceeds of Crime
 
-On December 24, 2026, it was reported from court records that prosecutors in Singapore plan to charge Megaspeed on December 28. It will be the first time the company faces criminal charges there.<br/>
-The law to be used provides for, among other things, confiscating the benefits of crime. There are two charges: moving the benefits of one's own crime, and moving the benefits of another's crime while knowing, or having reason to know, what they are.<br/>
-Which crime the benefits came from, and how much is involved, has not been reported. Megaspeed has denied wrongdoing.
+On December 24, 2026, it was reported from court records that prosecutors in Singapore plan to charge Megaspeed on December 28. It will be the first time the company faces criminal charges there.
 
-The addendum of December 23 read the appointment of an inspector under the Companies Act. This time it is a criminal law.<br/>
-Neither is an export control law.<br/>
+The law to be used provides for, among other things, confiscating the benefits of crime. There are two charges: moving the benefits of one's own crime, and moving the benefits of another's crime while knowing, or having reason to know, what they are. Which crime the benefits came from, and how much is involved, has not been reported. Megaspeed has denied wrongdoing.
+
+Last time, it was the appointment of an inspector under the Companies Act. This time, it is a criminal law. Neither is an export control law.<br/>
 **Without enforcing the U.S. terms, Singapore is closing in on the same company under its own law.** That stance has not changed.
 
 ## China's Answer Is Still Only Advance Notice
@@ -1051,27 +881,23 @@ China has answered the bill with one strong statement after another.
 * On December 25, China's Ministry of Commerce said that China will resolutely take countermeasures. If the bill is implemented and supply chains are thrown into disorder, it said, the United States will bear full responsibility.
 * On December 27, the ministry said it had completed two trade barrier investigations into the United States and reached its conclusions. They examined whether the United States is disrupting global supply chains and whether it is impeding trade in green products. The conclusions will be published at an appropriate time.
 
-The trade barrier investigations were opened in March in response to U.S. investigations of China. China has not said that they are countermeasures against this bill.<br/>
-**As of December 27, 2026, this book has not confirmed any announcement setting out countermeasures against the bill.** What will be stopped, from when, and how far? That has not yet become a document.
+The trade barrier investigations were opened in March in response to U.S. investigations of China. China has not said that they are countermeasures against this bill.
+
+**As of December 27, 2026, no announcement setting out countermeasures against the bill could be confirmed.** What will be stopped, from when, and how far? That has not yet become a document.
 
 ## What Is Happening on the Countable Side
 
-What the instrument delimits is compute performance and memory bandwidth.<br/>
-The scale of the reality to which that instrument applies is worth confirming.
+The instrument draws its lines on processing power and memory bandwidth. How big is the reality it is dealing with?
 
-By Stanford HAI's tally, the power capacity of AI data centers reached **roughly 29.6GW as of Q4 2025.**<br/>
-Given that New York State's peak demand is about 31GW, the compute infrastructure for AI alone consumes power comparable to an entire state.
+By Stanford HAI's tally, the power capacity of AI data centers reached **roughly 29.6GW as of Q4 2025.** New York State's peak demand is about 31GW. The computing infrastructure for AI alone draws power on the scale of an entire state.
 
-In the number of data centers, the asymmetry is starker still.<br/>
-As of 2025: **United States 5,427, Germany 529, United Kingdom 523, China 449.** The United States exceeds second place by more than tenfold.<br/>
-This figure counts facilities, however, and does not reflect differences in facility scale, compute capacity, or utilization.
+In the number of data centers, the imbalance is starker still. As of 2025: **United States 5,427, Germany 529, United Kingdom 523, China 449.** The United States has more than ten times as many as second place. But this counts facilities. It says nothing about their size, their computing capacity, or how heavily they are used.
 
-That what is being counted is once again not fully settled is exactly as seen in Chapter 1.<br/>
-But the instrument read in this chapter is not a question of counting.<br/>
-TPP 21,000, DRAM bandwidth 6,500 GB/s, 50% of domestic shipment — these are figures written in a document, with no room for interpretation.
+Once again, what is being counted is never quite settled, just as in Chapter 1.<br/>
+Instruments are different. TPP 21,000. DRAM bandwidth 6,500 GB/s. 50% of domestic shipments. These are figures written in a document, with no room for interpretation.
 
 And this instrument has more to say.<br/>
-The object of the controls was not the chip alone.
+The chip was not the only thing it controlled.
 
 ### References
 
@@ -1175,52 +1001,44 @@ The object of the controls was not the chip alone.
 42. Ministry of Commerce of the People's Republic of China, "商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问" (December 27, 2026)<br/>
    <https://www.mofcom.gov.cn/syxwfb/art/2026/art_fbaaf51cf0b84caa83dee6e48b2c063b.html>
 
+
 <br/>
 
 ---
 
 # Chapter 4: Regulation Overtook the Chip and Reached the Model
 
-The rule read in the previous chapter contains provisions separate from the performance ceiling.<br/>
-Those two provisions are presented first, without interpretation.
+Apart from the performance ceiling, the rule in the previous chapter contains two provisions that should not be missed.<br/>
+Leave interpretation aside for a moment. First, look at what is written.
 
 ## Provision (vii)(2) ── Model Weights Shall Not Be Transferred
 
-This is the content of (dd)(1)(vii)(2).
+Rule (dd)(1)(vii)(2) concerns IaaS (Infrastructure as a Service) providers, the companies that rent out computing power through the cloud.
 
-An IaaS (Infrastructure as a Service) provider **shall not transfer model weights trained on the AI commodity in question to an end user not disclosed on the license.**<br/>
-It cannot be done without BIS approval.
+Such a provider **may not transfer model weights trained on the AI chips in question to an end user not disclosed on the license**. Without BIS approval, it cannot be done.
 
-The provision leaves no room for interpretation.<br/>
-What is controlled is not the transfer of the chip.<br/>
-It is the transfer of **what was trained on that chip.**
+There is no misreading this provision. But look closely. What it stops is not the transfer of the chip.<br/>
+It stops the transfer of **what was born on that chip**.
 
 ## Provision (vii)(3) ── Access to Trained Algorithms Shall Not Be Provided Either
 
-The following provision, (dd)(1)(vii)(3), goes further.
+The next provision, (dd)(1)(vii)(3), goes further.
 
-**Remote access to algorithms trained** on the AI commodity in question **shall not be provided, directly or indirectly**, to any party falling under (dd)(1)(iv).
+**Remote access to algorithms trained** on those chips **may not be provided, directly or indirectly**, to any party falling under (dd)(1)(iv).
 
-The declaration covers the eight countries seen in the previous chapter.<br/>
-Belarus, China, Cuba, Iran, Macau, North Korea, Russia, Venezuela.<br/>
-Companies headquartered or parented in these are included as well.
+Those parties are the eight countries from the previous chapter: Belarus, China, Cuba, Iran, Macau, North Korea, Russia, and Venezuela. Companies headquartered or parented there are included as well.
 
 ## The Object of Control Moved From the Thing to What the Thing Produced
 
 What did these two provisions change?
 
-Export control is by origin an institution that binds the crossing of borders by things.<br/>
-What may be carried where. To whom it may be sold.<br/>
-Its object was always a thing that physically moves.
+Export control began as a system for restricting things that cross borders. What may be carried where? To whom may it be sold? What it dealt with was always something you could touch and carry.
 
-But what (vii)(2) and (vii)(3) bind is not a thing.<br/>
-It is **weights, which are data**, and **access, which is a state.**<br/>
-The chip stays in a data center inside the United States and does not move an inch.<br/>
-What moves is only the set of numbers that chip produced, and the right to touch them.
+But what (vii)(2) and (vii)(3) restrict is not a thing. It is **weights, which are data**, and **access, which is a state of being connected**. The chip sits in a data center inside the United States and does not move an inch. All that moves is the set of numbers it produced, and the right to touch them.
 
 **Regulation overtook the chip and reached what the chip produced.**
 
-Place these two provisions alongside the instruments of the previous chapter and the structure resolves.
+Line them up with the instruments of the previous chapter, and the turning point is plain to see.
 
 ```mermaid
 graph TD
@@ -1238,51 +1056,36 @@ graph TD
     style F fill:#FFFFFF,stroke:#8A8A90,stroke-width:2px,color:#0A0B0D
 ```
 
-The upper three layers bind things and quantities.<br/>
-In the lower two, the object of binding itself changes.
+The upper three layers restrict things and quantities. In the lower two, what is being restricted has itself changed.
 
 ## The Layer Regulation Reached Is Closing on Its Own
 
-Consider here a movement separate from regulation.
+Now take your eyes off regulation for a moment and look at the market.
 
-By Stanford HAI's tally, of the **102 notable models announced in 2025, the largest group — 47 — were provided by API access only.**<br/>
-API-only release has risen consistently since 2020.
+By Stanford HAI's tally, of the **102 notable models announced in 2025, the largest group, 47, were provided by API access only**. You may use them, but you are not handed what is inside. This form of release has risen steadily since 2020.
 
-On training code, the picture is clearer still.<br/>
-**Of the 102, 81 keep their training code closed.**<br/>
-Only **four** were released as open source.
+With training code, the picture is sharper still. **Of the 102, 81 keep their training code closed.** Only **four** were released as open source.<br/>
+In 2020, open and closed were roughly even. In five years, the ratio flipped.
 
-As of 2020, open and closed stood at roughly equal numbers.<br/>
-In five years, that ratio inverted.
+And it is not only one camp that is closing up. The source names names. Resource-intensive models, including those of OpenAI, Anthropic, and Google, **disclose none of the following: training code, parameter counts, dataset size, or training duration.**
 
-And it is not only one camp that is closing.<br/>
-The source states it by name.<br/>
-Resource-intensive models including those of OpenAI, Anthropic, and Google **disclose none of the following: training code, parameter counts, dataset size, or training duration.**
-
-Regulation prohibited "the transfer of weights" and "access to trained algorithms."<br/>
-In the same period, on the market side, weights, training code, and parameter counts have simply stopped being published at all.
+Regulation prohibited the transfer of weights and access to trained algorithms. In that same period, in the market, weights, training code, and parameter counts had simply stopped being published.
 
 ## The Two Movements Point the Same Way
 
-Causation cannot be asserted here.<br/>
-Whether regulation drove the closing, whether the closing came first and regulation caught up, or whether the two proceed independently — this book does not hold the data required to decide.
+Did regulation make companies close up? Did companies close first, with regulation catching up later? Or are the two moving independently?<br/>
+It is tempting to answer. But this book does not have the data to decide.
 
-What can be confirmed is only the fact that **the directions coincide.**<br/>
-On the side of instruments, the transfer of products and the provision of connection were prohibited.<br/>
-On the side of the market, publication of those products itself declined.<br/>
-Reachability is narrowing from both law and commercial practice.
+All it can say is that **the two point the same way**.<br/>
+In the instruments, transferring what models produce, and connecting to it, were prohibited. In the market, publishing it became rarer. What people can reach is shrinking from both sides, law and commerce.
 
-This structure has been described from another angle as well.<br/>
-*Frontier-Grade Open Weights*, by the same author as this book, treats the problem from a different direction.<br/>
-Open-weight models reached frontier-grade performance.<br/>
-But not everyone can reach them.<br/>
-Holding 2.8 trillion parameters of weights, running them across 64 or more accelerators, verifying them independently — the actors capable of that are few.<br/>
+Another book has looked at this problem from a different angle: *Frontier-Grade Open Weights*, by the same author.
+
+Open-weight models reached frontier-grade performance. But not everyone can reach them. Holding 2.8 trillion parameters of weights, running them across 64 or more accelerators, verifying them independently: few can do it.<br/>
 **It is published, yet unreachable.**<br/>
-**That book names this condition "Privileged Open."**<br/>
-**And it argues that what moved was not ownership of the model but the location of scarcity.**
+That book calls this condition "**Privileged Open**." What moved, it argues, was not ownership of the model but where scarcity lies.
 
-What that book treated were the constraints imposed by physics and by markets.<br/>
-What this chapter has read is **the same unreachability, written by a state as an instrument.**
+It described the walls built by physics and by markets. What this chapter has read is **the same wall, written by a state as an instrument**.
 
 > 📘 **The Frontier Was Opened. But It Was Never Made Open.**<br/>
 > Have frontier-grade open-weight models actually been opened?<br/>
@@ -1292,92 +1095,77 @@ What this chapter has read is **the same unreachability, written by a state as a
 
 ## China, Too, Has Begun Writing Terms on AI Technology Exports
 
-On October 16, 2026, China's Ministry of Commerce and Ministry of Science and Technology published "商务部 科技部公告2026年第48号" (MOFCOM-MOST Announcement No. 48 of 2026).<br/>
-It is a call for comments on a draft revision of the 《中国禁止出口限制出口技术目录》 (Catalogue of Technologies Prohibited and Restricted from Export).<br/>
-It covers **40 technologies in three fields — artificial intelligence, biomedicine, and photovoltaics — of which 23 are artificial intelligence.**<br/>
-Comments are accepted until November 15.<br/>
-Until the catalogue is formally revised and implemented, exporting the covered technologies requires **registration** on the Ministry of Commerce platform, effective from the date of the announcement.
+On October 16, 2026, China's Ministry of Commerce and Ministry of Science and Technology published "商务部 科技部公告2026年第48号" (MOFCOM-MOST Announcement No. 48 of 2026). It invites comments on a draft revision of the 《中国禁止出口限制出口技术目录》 (Catalogue of Technologies Prohibited and Restricted from Export).
 
-The same announcement contains one more sentence.
+It covers **40 technologies in three fields: artificial intelligence, biomedicine, and photovoltaics. Of these, 23 are artificial intelligence.** Comments are accepted until November 15. And until the catalogue is formally revised and implemented, exporting the covered technologies requires **registration** on the Ministry of Commerce platform. That part takes effect from the date of the announcement.
+
+The same announcement contains one more sentence that should not be overlooked.
 
 > 对已通过开源、发表学术论文等方式进入公共领域的技术，不纳入管理范围。<br/>
 > (Technologies that have already entered the public domain through open source, publication of academic papers, or similar means are not included in the scope of control.)
 
-The U.S. clauses read in this chapter prohibited the transfer of trained model weights and the provision of access to trained algorithms.<br/>
-China's draft writes terms on the export of AI technology while **placing what has been made public outside the scope of control.**
+The U.S. clauses prohibited the transfer of trained model weights and the provision of access to trained algorithms. China's draft writes terms on the export of AI technology while **placing what has been made public outside the scope of control**.
 
-This book does not compare the two on a single scale, because their definitions of "technology" differ.<br/>
-The specific criteria for the 23 AI items have been reported, but since this book has not reached the text of the draft revision, it does not record them.<br/>
+The two cannot, however, be measured with the same ruler. The very word "technology" is defined differently. The specific criteria for the 23 AI items have been reported, but the text of the draft revision could not be reached, so they are not recorded here.<br/>
 What can be confirmed goes only this far: **the United States is no longer the only side writing terms on the products of AI.**
 
 (Added on November 23, 2026)
 
 ## The Provision Binding Weights as an Item Disappeared; the Provision Binding Connection Expanded
 
-The BIS rule that took effect on November 19, 2026 (see the addendum to Chapter 3) made two changes bearing on this chapter's subject as well.
+The BIS rule that took effect on November 19, 2026 (see the addendum to Chapter 3) brought two changes to this chapter's subject as well.
 
 The first is a deletion.<br/>
-**ECCN 4E091**, which designated model weights as an item subject to export controls, was removed from the Commerce Control List. An ECCN is a classification number on that list.<br/>
-Along with it, the foreign direct product rule for model weights (§734.9(l)) was also removed. This is a provision that extends U.S. export controls to items made outside the United States, if they were made using U.S. technology or similar inputs.<br/>
-Both were provisions introduced by the AI Diffusion Rule of January 2025. The AI Diffusion Rule required licenses for exports of advanced semiconductors and model weights under tiers set by country, and its intended rescission had been announced in May of that year (see Objection 2 in the Final Chapter). The same rule formally rescinds the AI Diffusion Rule itself.<br/>
+**ECCN 4E091**, which designated model weights as an item subject to export controls, was removed from the Commerce Control List. An ECCN is a classification number on that list. The foreign direct product rule for model weights (§734.9(l)) went with it. That provision extended U.S. export controls to items made outside the United States, if they were made using U.S. technology or similar inputs.
+
+Both had been brought in by the AI Diffusion Rule of January 2025, which required licenses for exports of advanced semiconductors and model weights under tiers set by country. In May of that year, the government had announced its intention to rescind it (see Objection 2 in the Final Chapter). The November rule formally rescinds the AI Diffusion Rule itself.<br/>
 As its reason, BIS writes that it judged license requirements based on destination or end use to be more effective.
 
 The second is an expansion.<br/>
-A provision drawing a line by the quantity of compute a data center provides to companies in China and elsewhere was newly created (§744.24).
+A new provision draws a line by the quantity of compute a data center provides to companies in China and elsewhere (§744.24).
 
-The two clauses this chapter read — the prohibition on transferring weights and the prohibition on providing remote access to trained algorithms — sit in (dd) of the January 15 rule.<br/>
-(dd) is the paragraph specifying the information that applicants for case-by-case review for China and Macau must submit.<br/>
-The list of amendments in the November 19 rule does not include any change to (dd). The amended text also continues to require the submission of information under (dd).
+What, then, became of the two clauses this chapter read, the ban on transferring weights and the ban on providing remote access to trained algorithms? They sit in (dd) of the January 15 rule, the paragraph specifying what information applicants for case-by-case review for China and Macau must submit. The list of amendments in the November 19 rule does not include any change to (dd). The amended text also continues to require the submission of information under (dd).
 
-To summarize:<br/>
+In short:<br/>
 **The provision binding weights as an "item" disappeared. The provision binding "who may touch" compute expanded.**
 
-This chapter wrote that the object of control moved from the thing to what the thing produced.<br/>
-Beyond that point, the November rule places its center of gravity less on counting weights as a product and more on asking who uses the compute.<br/>
-The clause prohibiting the transfer of products remains as a condition of case-by-case review.<br/>
-This book does not judge which will become the main instrument going forward. It records the two provisions side by side.
+The object of control had moved from the thing to what the thing produced. Beyond that point, the November rule puts its weight less on counting weights as a product than on asking who uses the compute. Even so, the clause prohibiting the transfer of products remains, as a condition of case-by-case review.<br/>
+Which will take the leading role from here, this book does not judge. It records the two provisions side by side.
 
 (Added on December 10, 2026)
 
 ## China's Draft Revision Is Still a Draft
 
-In the addendum of November 1, this chapter read that China's Ministry of Commerce and Ministry of Science and Technology published a draft revision adding 23 AI technology items to the catalog of technologies prohibited or restricted from export.<br/>
-The comment period closed on November 15, 2026.<br/>
-As of December 9, 2026, this book has not confirmed any announcement formally revising the catalog.<br/>
-Pre-export registration under the announcement remains required until the formal revision takes effect.
+China's draft would add 23 AI technology items to the catalog of technologies prohibited or restricted from export. What has become of the draft recorded in the addendum of November 1?
 
-On the U.S. side, the provision binding weights as an item disappeared in November (see the previous section).<br/>
-On the Chinese side, the revision adding AI technologies to the catalog remains a draft.<br/>
+The comment period closed on November 15, 2026. But as of December 9, 2026, no announcement formally revising the catalog could be confirmed. Pre-export registration under the announcement remains required until the formal revision takes effect.
+
+On the U.S. side, the provision binding weights as an item disappeared in November (see the previous section). On the Chinese side, the revision adding AI technologies to the catalog is still a draft.<br/>
 **On both sides, the terms written on what models produce have not yet fully settled.**
 
 (Added on December 23, 2026)
 
 ## Capability Can Be Copied Without Taking the Weights
 
-This chapter read that regulation overtook the chip and reached the weights the chip produced.<br/>
-S. 6088, the bill that cleared the U.S. Congress on December 21, 2026 (see the addendum to Chapter 3), tries to draw a line one step further on.
+Regulation overtook the chip and reached the weights the chip produced. S. 6088, the bill that cleared the U.S. Congress on December 21, 2026 (see the addendum to Chapter 3), tries to draw a line one step further on.
 
-An AI model's capability can be copied without stealing its weights.<br/>
-Ask it a great many questions, collect the answers, and use them as teaching material for another model. This method is called distillation.<br/>
-Section 6 of the bill defines doing this without authorization and at industrial scale, against an AI model whose internals are not public, as a "model extraction attack."<br/>
-It covers cases such as circumventing access restrictions or using fraudulent accounts. A breach of the terms of service alone does not qualify. Ordinary research and evaluation are also excluded.
+An AI model's capability can be copied without stealing its weights. Ask it a great many questions, collect the answers, and use them as teaching material for another model. The method is called distillation.
 
-The bill requires the government to do the following.
+Section 6 of the bill defines doing this without authorization and at industrial scale, against an AI model whose internals are not public, as a "model extraction attack." It covers cases such as circumventing access restrictions or using fraudulent accounts. A breach of the terms of service alone does not make it an attack. Ordinary research and evaluation are also excluded.
+
+The bill asks the government to do the following.
 
 * Within 90 days of enactment, assess who in countries such as China has carried out model extraction attacks.
 * Maintain and publish a list naming the attackers and **the AI models derived from those attacks**.
 * Within 210 days, determine whether each attacker should be added to the Entity List.
 * The President may impose sanctions on providers of fraudulent accounts that facilitate the attacks.
 
-As this chapter confirmed, of the 102 notable models of 2025, the largest group, 47, can be used only through an API.<br/>
-Their weights were never outside to begin with. The only thing outside is their answers.<br/>
-**The bill draws a line on how those answers may be collected.** The object regulation pursues has moved from the chip to the weights, to the connection, and now to the exchange of questions and answers.
+Of the 102 notable models of 2025, the largest group, 47, can be used only through an API, as we saw. Their weights were never outside to begin with. The only thing outside is their answers.<br/>
+**The bill draws a line on how those answers may be collected.** The chip, the weights, the connection: what regulation pursues has now reached the exchange of questions and answers.
 
-Meanwhile, a prohibition on transferring weights does not appear among the certifications Section 2 requires before a license is approved.<br/>
-What appears is preventing remote access by unauthorized parties, and providing a list of remote end users.<br/>
-As in the November rule, the emphasis falls less on counting weights than on asking who is using the compute.
+Meanwhile, a ban on transferring weights does not appear among the certifications Section 2 requires before a license is approved. What appears is preventing remote access by unauthorized parties, and providing a list of remote end users. Less counting of weights, more asking who is using the compute. The emphasis is the same as in the November rule.
 
-On the Chinese side, as of December 22, 2026, this book still has not confirmed a formal announcement of the revision adding 23 AI technology items to the export catalog.
+On the Chinese side, as of December 22, 2026, a formal announcement of the revision adding 23 AI technology items to the export catalog still could not be confirmed.
 
 (Added on December 28, 2026)
 
@@ -1394,24 +1182,23 @@ It is Announcement No. 63 of 2026 of the Ministry of Commerce and the General Ad
 | Software | Operating systems, simulation, and **data collection and model training** systems for these robots, among others. No performance line |
 | Technology | Ten types, including perception, **deciding what to do**, and coordinating multiple robots. No performance line |
 
-This chapter read that U.S. regulation moved from the chip to what the chip produced.<br/>
-This announcement puts both the body that AI moves and the mind that moves it on a single control list.
+U.S. regulation moved from the chip to what the chip produced. This Chinese announcement puts both the body that AI moves and the mind that moves it on a single control list.
 
 The United States drew a numerical line on the computing power of semiconductors. China drew a numerical line on the weight and speed of robots.<br/>
-**Both write, in numbers, the line beyond which a license is required.**<br/>
+**Both write, in numbers, the line beyond which a license is required.**
+
 This is, however, a licensing system and not a ban. The Ministry of Commerce cited the items' military uses as its reason, and reportedly said that applications meeting the rules will be approved. Motion control technology used for basic research is excluded.
 
-As of December 27, 2026, this book still has not confirmed a formal announcement of the revision adding 23 AI technology items to the export catalog.
+As of December 27, 2026, a formal announcement of the revision adding 23 AI technology items to the export catalog still could not be confirmed.
 
 ## To Which Layer Have the Terms Been Written?
 
-A ceiling was drawn on physical performance, supply volume was bound as a ratio, the measuring party was designated, the transfer of products was prohibited, and even the provision of connection was prohibited.
+Performance was given a ceiling. Supply was tied to a ratio. Who may measure was specified. And then transferring what the models produce, and even connecting to it, were prohibited.
 
-**From the chip to what the chip produced, the terms are written continuously.**
+**From the chip to what the chip produced, the terms are written without a break.**
 
-What, then, of the stage before that — the material from which models are trained?<br/>
-The next chapter reads the data institutions of both countries.<br/>
-What appears there is not opposition but **a difference in what each institution takes as its object.**
+What about the stage before that, the material from which models are raised? Data, in other words.<br/>
+The next chapter reads the data institutions of both countries. What comes into view there is not opposition. It is **a difference in what each institution takes as its object**.
 
 ### References
 
@@ -1444,84 +1231,68 @@ What appears there is not opposition but **a difference in what each institution
 8. IThome, "商务部、海关总署对部分腿式机器人相关物项实施出口管制，12 月 29 日起实施" (November 30, 2026; explanation by the Ministry of Commerce spokesperson; press report)<br/>
    <https://www.ithome.com/1/034/714.htm>
 
+
 <br/>
 
 ---
 
 # Chapter 5: China Left Ownership Undecided; the United States Has No Institution for Collecting
 
-There is a contrast invoked more often than any other when data is discussed.<br/>
-China's state manages data centrally; the United States leaves it to the private sector.
-
-Read the primary documents of both countries and this contrast does not hold.
+In China, the state holds all the data. In the United States, it is left to the private sector.<br/>
+Whenever data comes up, so does this contrast. It is easy to grasp. But open the primary documents of both countries, and it falls apart.
 
 ## China Chose Not to Fix Ownership at All
 
-There is a document published jointly by China's State Council and the Central Committee of the Communist Party of China.<br/>
-Its formal title is "Opinions of the CPC Central Committee and the State Council on Building Basic Data Systems to Better Leverage the Role of Data Elements."<br/>
-It is commonly called the **"Twenty Data Articles."**<br/>
-It was published through Xinhua on December 19, 2022, having passed review at the 26th meeting of the Central Comprehensively Deepening Reforms Commission on June 22 of the same year.
+Start with the Chinese document.
 
-At the center of this document is the **separation of three rights.**<br/>
-Rights concerning data are divided into three.
+It was published jointly by China's State Council and the Central Committee of the Communist Party of China. Its formal title is "Opinions of the CPC Central Committee and the State Council on Building Basic Data Systems to Better Leverage the Role of Data Elements." It is commonly called the **"Twenty Data Articles."** It was published through Xinhua on December 19, 2022. On June 22 of the same year, it had passed review at the 26th meeting of the Central Comprehensively Deepening Reforms Commission.
+
+At its center is an idea called the **separation of three rights**. Rights over data are divided into three.
 
 * **The right to hold data resources**
 * **The right to process and use data**
 * **The right to operate data products**
 
-What deserves attention is that "ownership" is not among the three.<br/>
-In its official commentary, the National Development and Reform Commission states the aim of this design as follows.
+Did you notice what is missing? There is no "ownership."<br/>
+It was not forgotten. In its official commentary, the National Development and Reform Commission states the aim of the design as follows.
 
 **"Dilute ownership; emphasize the right of use."**
 
-That is to say: without answering the question of who owns the data, the design **stipulates who may do what at each of three junctures — holding, processing and use, and productization.**<br/>
-Disputes over ownership are avoided, and circulation is made to work first.
+Who owns the data? The document gives no answer. Instead, it **stipulates who may do what at each of three points: holding data, processing and using it, and turning it into products**. Sidestep the fight over ownership, and get the data circulating first. That is the design.
 
-The same document positions data as **the "fifth factor of production,"** after land, labor, capital, and technology.<br/>
-To be a factor of production is to be an object traded in markets.
+The same document positions data as **the "fifth factor of production,"** after land, labor, capital, and technology. To be a factor of production is also to be something traded in markets.
 
-Summarize this as "centralized state management" and the substance of the design disappears.<br/>
-What China institutionalized is **not state ownership of data, but the circulation of use without fixing ownership.**
+Sum this up as "centralized state management," and the substance of the design disappears.<br/>
+What China built into its system is **not state ownership of data. It is letting use circulate without settling who owns it.**
 
-It has been reported that, under this system, companies became able to carry data resources on their balance sheets.<br/>
-China's Ministry of Finance is said to have permitted, in 2023, the recognition of qualifying data resources as intangible assets or inventory.<br/>
-However, **the original text from the Ministry of Finance could not be reached**, so this book treats it as a statement resting on reporting and states neither company counts nor amounts.
+Under this system, it has been reported, companies became able to carry data resources on their balance sheets. China's Ministry of Finance is said to have permitted, in 2023, the recognition of qualifying data resources as intangible assets or inventory. However, **the original text from the Ministry of Finance could not be reached**. This is therefore a statement resting on press reports, and neither company counts nor amounts are given.
 
 ## The United States Does Have a National Data Strategy
 
-Look at the other side of the contrast.
+Now for the United States.
 
-There is a claim that "the United States has no national data strategy equivalent to China's Twenty Data Articles."<br/>
-This is contrary to fact.
+"The United States has no national data strategy equivalent to China's Twenty Data Articles." You may have heard this said. It is not true.
 
-The **Federal Data Strategy** exists.<br/>
-Its framework was set out in M-19-18 (June 2019) of the Office of Management and Budget (OMB), which prescribes forty practices.<br/>
-On that basis a **2020 Action Plan** was published, listing **twenty Actions** as concrete implementation items.
+There is one, called the **Federal Data Strategy**. Its framework was set out in M-19-18 (June 2019) of the Office of Management and Budget (OMB), which lists forty practices. On that basis, a **2020 Action Plan** was published, with **twenty Actions** as concrete steps.
 
-The principal ones include the following.
+Here are the main ones.
 
 * **Action 1** — Identify data needs to answer priority questions
 * **Action 2** — Establish diverse Data Governance Bodies
 * **Action 7** — **Launch the Federal Chief Data Officer Council**
 * **Action 8** — **Improve data and model resources for AI research and development**
 
-Data preparation for AI research and development is explicitly included, as Action 8.<br/>
-The statement that it "does not exist" cannot stand.
+Preparing data for AI research and development is written there in plain words, as Action 8. To say it "does not exist" is simply untenable.
 
 ## The Asymmetry Lies Not in Presence but in Object
 
-Are the two countries' institutions the same, then?<br/>
-No. But what differs is not whether they exist.
+Are the two countries' systems the same, then? No. But the difference is not whether they exist.
 
-What the Federal Data Strategy takes as its object is **the governance of data held and used by federal agencies.**<br/>
-Which department holds which data, how it is managed, published, and shared. The object lies inside government.
+What the U.S. Federal Data Strategy deals with is **the governance of data held and used by federal agencies**. Which department holds which data, how it is managed, how it is published, how it is shared. Its gaze is on the inside of government.
 
-What the Twenty Data Articles take as their object is **an institutional foundation for circulating society-wide data as a factor of production.**<br/>
-Data held by companies, public data, the rights attaching to them, and the mechanics of trade. The object extends outside government.
+What China's Twenty Data Articles deal with is **a foundation for circulating the data of society as a whole as a factor of production**. Data held by companies, public data, the rights attached to them, the mechanics of trade. Its gaze extends beyond government.
 
-**The difference is not the presence of an institution, but the range it reaches.**
-
-This difference, set out in one figure.
+**It is not a matter of having a system or not. What differs is how far the system reaches.**
 
 ```mermaid
 graph TD
@@ -1547,38 +1318,31 @@ graph TD
 
 ## The Asymmetry in Where Data Is Born
 
-That the institutions differ in range is a separate question from how much data is actually born.<br/>
-In one layer, a clear asymmetry is observed.
+How far a system reaches is one thing. How much data is actually born is another. And in one of the places where data is born, there is a clear imbalance.
 
-By the tally of the International Federation of Robotics (IFR), new installations of industrial robots in 2024 numbered 542,000 worldwide, with an operational stock of 4,664,000.<br/>
-Of these, **China installed 295,000** — 54% of the world. Its operational stock reaches 2,027,200.
-Japan installed 44,500 and the United States 34,200, each less than one-sixth of China.
+The factory.
 
-Further, the domestic share held by Chinese domestic suppliers has risen **from about 28% to 57%.**<br/>
-China is both the side installing and, increasingly, the side supplying.
+By the tally of the International Federation of Robotics (IFR), 542,000 industrial robots were newly installed worldwide in 2024. The number in operation reached 4,664,000. Of the new ones, **China installed 295,000**, or 54% of the world's total. Its operational stock stands at 2,027,200. Japan installed 44,500 and the United States 34,200, each less than one-sixth of China.
 
-Industrial robots are frequently cited as a data source for AI that operates in the physical world.<br/>
-However, **no independent study comparing the volume or quality of that data across countries could be reached.**<br/>
-The asymmetry in unit counts can be confirmed; the grounds for deriving an asymmetry in capability from it are not in this book's hands.
+What is more, the share of China's market held by its own suppliers has risen **from about 28% to 57%**. China buys robots, and increasingly it makes them.
 
-What cannot be derived is not derived.
+Industrial robots are often described as a source of data for AI that works in the physical world. But **no independent study comparing the volume or quality of that data across countries could be reached**. The gap in the number of robots can be confirmed. The grounds for deriving a gap in capability from it are not at hand.
+
+What cannot be derived will not be derived.
 
 ## The Same Problem of Integration, Solved by Different Actors
 
-Even where the range of institutions differs, the technical problem the two countries face is the same.<br/>
-The problem of integrating dispersed data into a form usable for decisions.
+However far their systems reach, the two countries face the same technical problem. How do you bring scattered data together into a form that can be used for decisions?
 
-There is a case in the United States where this problem was solved as a commercial product.<br/>
-*The Palantir Impact*, by the same author as this book, treats the ontology of Palantir Foundry.<br/>
-Two of the core principles that book extracts bear directly on this point.
+In the United States, a private company has solved it as a product. *The Palantir Impact*, by the same author, is about the ontology of Palantir Foundry. Two of the core principles it draws out matter here.
 
-**Integration of nouns and verbs** — <br/>
-Not only objects (states) such as customers and parts, but also actions (motions) such as placing orders and changing status, are contained within a single model.<br/>
-**Governance of the real world** — <br/>
-Against the power to rewrite real operations, control is exercised through branching and review.
+**Integration of nouns and verbs.** <br/>
+A single model takes in not only objects (states) such as customers and parts, but also actions (motions) such as placing orders and changing status.
 
-The United States realized this as **a commercial product.**<br/>
-China, through the separation of three rights in the Twenty Data Articles, is attempting to design it as **a state institution.**
+**Governance of the real world.** <br/>
+Branching and review put a brake on the power to rewrite real operations.
+
+In the United States, this took shape as **a commercial product**. China, through the separation of three rights in the Twenty Data Articles, is trying to design it as **a state institution**.
 
 **The same problem, solved by different actors.**
 
@@ -1586,10 +1350,8 @@ China, through the separation of three rights in the Twenty Data Articles, is at
 > The "ontology" strategy that connects data and AI<br/>
 > <https://github.com/Leading-AI-IO/palantir-ontology-strategy>
 
-Institutions close within a country.<br/>
-But the competition to write the terms goes beyond borders.<br/>
-The next chapter looks at how each country binds other nations to it.<br/>
-There, **it cannot be counted at all.**
+Institutions stop at a country's borders. The competition to write the terms does not.<br/>
+The next chapter looks at how the two countries bind other nations to themselves. What waits there is the problem that **it cannot be counted at all**.
 
 ### References
 
@@ -1606,33 +1368,30 @@ There, **it cannot be counted at all.**
 6. Satoshi Yamauchi, "The Palantir Impact: Ontology Strategy Connecting Data and AI," Leading.AI (2026)<br/>
    <https://github.com/Leading-AI-IO/palantir-ontology-strategy>
 
+
 <br/>
 
 ---
 
 # Chapter 6: The Side With a Roster, and the Side Without
 
-"Which camp will you join, the United States or China?" — the question has become a fixture in discussions of AI diplomacy in 2026.<br/>
-This chapter shows why the question cannot be answered.
+"Which camp will you join, the United States or China?" In 2026, no discussion of AI diplomacy seems complete without the question.
 
-Not for want of information. **Because the institutional forms differ.**
+But it cannot be answered. Not because information is lacking.<br/>
+**Because the two sides' institutions take different forms.**
 
 ## The U.S. Side Has a Roster
 
-Among the frameworks led by the U.S. Department of State is **Pax Silica.**<br/>
-It was launched in December 2025 under Under Secretary for Economic Affairs Jacob Helberg.<br/>
-The second summit was held in Washington, D.C. on June 25–26, 2026.
+Among the frameworks led by the U.S. Department of State is **Pax Silica**. It was launched in December 2025 under Under Secretary for Economic Affairs Jacob Helberg. Its second summit was held in Washington, D.C. on June 25–26, 2026.
 
-Pax Silica has **24** signatures.<br/>
-The breakdown published by the State Department is as follows.
+Pax Silica has **24** signatures. The State Department has published the full breakdown.
 
 New signatories at the second summit (**10**)<br/>
 Argentina / Chile / Costa Rica / El Salvador / the EU / Germany / Greece / Kazakhstan / the Netherlands / Panama
 
 > This figure of 24 requires care as well. Among the ten new signatories stand four entries: the EU, Germany, Greece, and the Netherlands. The EU is a supranational body with 27 member states, and Germany, the Netherlands, and Greece are among them. Three member states signed individually; the remaining 24 did not. Whether the EU's signature extends to those states cannot be determined from the State Department's published text.
 
-There is a roster. But the units listed on it are not uniform.<br/>
-The problem of "what is being counted," seen in Chapter 1, has entered even the figure that looks most definite of all — a count of signatures.
+There is a roster. But the units listed on it are not uniform. The Chapter 1 problem of "what is being counted" has crept into even the figure that looks most certain of all, a count of signatures.
 
 Existing signatories (**14**)<br/>
 Australia / Finland / India / Israel / Japan / Norway / Qatar / South Korea / Singapore / Sweden / the Philippines / the UAE / the United Kingdom / the United States
@@ -1641,94 +1400,71 @@ Taiwan has expressed support for the principles through a separate joint stateme
 
 (Corrected on November 1, 2026)
 
-The first edition of this book (August 21, 2026) gave the number of signatures as 24.<br/>
-But on July 31, 2026 — before the first edition was published — **Italy had become the 25th signatory.** The State Department's release reads, "Italy is the 25th Pax Silica Declaration signatory."
+The first edition of this book (August 21, 2026) gave the number of signatures as 24. But on July 31, 2026, before the first edition was published, **Italy had become the 25th signatory**. The State Department's release reads, "Italy is the 25th Pax Silica Declaration signatory."
 
 (Added on November 1, 2026)
 
-On October 23, 2026, **Paraguay became the 26th signatory.** Foreign Minister Ramírez signed on behalf of Paraguay at the State Department.<br/>
-As of November 1, 2026, the number of signatures is **26.**
+On October 23, 2026, **Paraguay became the 26th signatory**. Foreign Minister Ramírez signed on behalf of Paraguay at the State Department. As of November 1, 2026, the number of signatures is **26**.
 
-The names are published. The count is fixed.<br/>
-**It can be treated as a set.**
+The units may be uneven, but the names are published and the count is fixed.<br/>
+**It can be treated as a set.** That is what marks the U.S. side.
 
 ## And There Is Another Roster
 
-A fact easily confused here should be settled.
+One fact that is easily confused should be pinned down here.
 
-Separate from Pax Silica, there exists a document called the **Joint Statement on AI Opportunity.**<br/>
-Its signatures number the United States plus 34 countries, **35** in total. The State Department describes this as "close to three dozen."
+Separate from Pax Silica, there is a document called the **Joint Statement on AI Opportunity**. It has been signed by the United States plus 34 countries, **35** in total. The State Department describes this as "close to three dozen."
 
 **Pax Silica's 24 signatures and the AI Opportunity Statement's 35 signatures are different documents and different sets.**<br/>
-Conflate the two and both figures lose their meaning.
+Mix them up, and both figures lose their meaning.
 
-What the framework actually does is also written in the documents.<br/>
-The **Pax Silica Artificial Intelligence Assistance Project** is an initiative directed at Panama.<br/>
-It is to develop a platform tracking credentials and provenance across the AI supply chain, integrated with existing customs, port, and transport tracking systems.<br/>
-It is to begin with a pilot involving Panama's port and customs authorities.
+What does the framework actually do with the countries on its roster? That, too, is in the documents. One example is the **Pax Silica Artificial Intelligence Assistance Project**, aimed at Panama. It will build a platform that tracks credentials and provenance across the AI supply chain and connect it to existing customs, port, and transport tracking systems. It is to begin with a pilot with Panama's port and customs authorities.
 
-**The signatures do not stop at declaration; they connect to a system of logistical control.**
+**The signatures do not stop at a declaration. They connect to a system that manages the movement of goods.**
 
 (Added on November 1, 2026)
 
-It has been reported that 19 more countries endorsed the AI Opportunity Statement during the UN General Assembly High-Level Week in September 2026, bringing the total to 54.<br/>
-The new endorsers include Viet Nam and Georgia.<br/>
-These two countries appear by name in a Chinese Ministry of Foreign Affairs release as having signed, on July 31, the founding agreement of the Chinese-side organization described below.<br/>
-However, this book has not reached a State Department primary source listing the 19 countries. **It records this as reporting only.**
+It has been reported that 19 more countries endorsed the AI Opportunity Statement during the UN General Assembly High-Level Week in September 2026, bringing the total to 54. The newcomers include Viet Nam and Georgia. As it happens, both appear by name in a Chinese Ministry of Foreign Affairs release as having signed, on July 31, the founding agreement of the Chinese-side organization described below.<br/>
+However, no State Department primary source listing the 19 countries could be reached. **This is recorded as reporting only.**
 
 ## The Chinese Side Has No Roster
 
-The framework led by China is the **"Global AI Governance Action Plan."**<br/>
-It is a document published by China's Ministry of Foreign Affairs on July 26, 2025.
+On the other side, the framework led by China is the **"Global AI Governance Action Plan,"** a document China's Ministry of Foreign Affairs published on July 26, 2025.
 
-But this is not an organization holding a roster of member states.<br/>
-**It takes the form of an action plan, and a list of member states does not institutionally exist.**
+But this is not an organization with a roster of member states.<br/>
+**It takes the form of an action plan, and as a matter of institutional design, no list of member states exists.**
 
-Countries expressing support have been reported. But there is no mechanism by which one signs and one's name is published.<br/>
-What constitutes participation. From when. What happens on withdrawal. No mechanism defines these.
+Countries expressing support have been reported. But there is no mechanism for signing and having your name published. What counts as taking part? From when? What happens if you leave? Nothing anywhere defines it.
 
 (Corrected on November 1, 2026)
 
-The first edition of this chapter wrote that the Chinese-side framework has no roster.<br/>
+The Chinese-side framework has no roster. So the first edition wrote.<br/>
 **This was already inconsistent with the facts on August 21, 2026, when the first edition was published.**
 
-On July 16, 2026, a signing ceremony for the Agreement on the Establishment of the World Artificial Intelligence Cooperation Organization (世界人工智能合作组织) was held in Shanghai.<br/>
-According to China's Ministry of Foreign Affairs, **representatives of 29 countries signed the agreement, with these countries becoming founding members of the Organization.**<br/>
-The Ministry describes it as "an independent intergovernmental international organization," headquartered in Shanghai.<br/>
-Then, on July 30 and 31, eight more countries signed in Beijing: Dominica, Brunei, Togo, Iran, Sudan, Viet Nam, Georgia, and Tanzania (Chinese Ministry of Foreign Affairs).
+On July 16, 2026, a signing ceremony was held in Shanghai for the agreement establishing the World Artificial Intelligence Cooperation Organization (世界人工智能合作组织). According to China's Ministry of Foreign Affairs, **representatives of 29 countries signed the agreement, with these countries becoming founding members of the Organization**. The Ministry describes it as "an independent intergovernmental international organization," headquartered in Shanghai. On July 30 and 31, eight more countries signed in Beijing: Dominica, Brunei, Togo, Iran, Sudan, Viet Nam, Georgia, and Tanzania (Chinese Ministry of Foreign Affairs).
 
-A mechanism by which participation is fixed by signature and names are recorded had been created on the Chinese side as well.<br/>
-The Global AI Governance Action Plan on which the first edition relied is still an action plan without a roster.<br/>
-But outside it, **an organization with a roster had been created.** This book overlooked it.
+A signature settles participation, and the name is recorded. The Chinese side, too, had built such a mechanism.<br/>
+The Global AI Governance Action Plan on which the first edition relied is still an action plan without a roster. But outside it, **an organization with a roster had been created**. This book overlooked it.
 
-The way the roster is published, however, is not the same as on the U.S. side.<br/>
-Of the 29 countries, the Ministry's July 16 release names only five: **Kazakhstan, Laos, Pakistan, Russia, and Indonesia.**<br/>
-This book has not reached a Chinese government primary source listing all 29.<br/>
-Foreign Minister Wang Yi was reported to have written in August that 38 countries had become founding members, but this book has not reached that original text either.
+The roster is not shown in the same way as on the U.S. side, however. Of the 29 countries, the Ministry's July 16 release names only five: **Kazakhstan, Laos, Pakistan, Russia, and Indonesia**. No Chinese government primary source listing all 29 could be reached. Foreign Minister Wang Yi was reported to have written in August that 38 countries had become founding members, but that original text has not been found either.
 
 ## Which Is Why the Question Has No Answer
 
-From all of the above, one consequence follows.
+Having come this far, one thing becomes clear.
 
-**The question "how many countries participate in both the U.S. and Chinese camps" has no institutional answer.**
+**"How many countries participate in both the U.S. and Chinese camps?" As a matter of institutions, the question has no answer.**
 
-Set A has a roster. Set B does not.<br/>
-An intersection with a set that has no roster cannot be computed.<br/>
-It is not that the inquiry was insufficient. On one side, no boundary has been drawn in the first place.
+One set has a roster. The other does not. There is no way to compute an overlap with a set that has no roster. It is not that anyone failed to look hard enough. On one side, no boundary was ever drawn.
 
-Only one case can be confirmed in primary sources.<br/>
-**Kazakhstan** appears by name on the State Department's published list as a Pax Silica signatory — a participant from Central Asia.<br/>
-There are reports that it is also engaged with the Chinese framework, but **so long as the Chinese side has no roster, that cannot be established from primary sources.**
+Only one case can be confirmed in primary sources. **Kazakhstan** appears by name on the State Department's published list as a Pax Silica signatory, a participant from Central Asia. There are reports that it is also engaged with the Chinese framework. But **so long as the Chinese side has no roster, that cannot be established from primary sources.**
 
 (Corrected on November 1, 2026)
 
-This conclusion, too, is revised.<br/>
-Since both sides have rosters, the overlap can be counted, at least in part.<br/>
-**Kazakhstan** appears by name on the State Department's published list as a Pax Silica signatory (the second summit, June 2026), and in the Chinese Ministry of Foreign Affairs' release as a signatory of the World Artificial Intelligence Cooperation Organization (July 16, 2026).<br/>
-Its dual participation, which the first edition said "cannot be established from primary sources," **has now been established from primary sources on both sides.**
+This conclusion, too, is revised. Since both sides have rosters, the overlap can be counted, at least in part.
 
-On the other hand, the total size of the overlap still cannot be computed.<br/>
-The names of all 29 countries on the Chinese side have not been published in primary sources.<br/>
+**Kazakhstan** appears by name on the State Department's published list as a Pax Silica signatory (the second summit, June 2026), and in the Chinese Ministry of Foreign Affairs' release as a signatory of the World Artificial Intelligence Cooperation Organization (July 16, 2026). Its dual participation, which the first edition said "cannot be established from primary sources," **has now been established from primary sources on both sides.**
+
+Even so, the full size of the overlap still cannot be counted. The names of all 29 countries on the Chinese side have not been published in primary sources.<br/>
 **From a question with no answer, to a question with only part of its answer published.** What has changed is the shape of the question.
 
 ```mermaid
@@ -1747,103 +1483,83 @@ graph TD
 
 ## What Has Been Reported
 
-On August 14, 2026, Reuters reported on a draft letter from the U.S. State Department.<br/>
-It is said to have included a policy under which the 35 signatories of the AI Opportunity Statement would not be permitted dual membership with the Chinese framework.<br/>
-The State Department declined to comment on what was described as a leaked internal document, the report states.
+On August 14, 2026, Reuters reported on a draft letter from the U.S. State Department. It is said to have included a policy under which the 35 signatories of the AI Opportunity Statement would not be permitted dual membership with the Chinese framework. According to the same report, the State Department declined to comment on what was described as a leaked internal document.
 
-This book **records it as reporting only.**<br/>
-Since the State Department has not confirmed the content, it is not used in this chapter's conclusion.
+This book **records it as reporting only**. Since the State Department has not confirmed the content, it plays no part in this chapter's conclusion.
 
 (Added on September 16, 2026)
 
 ## An Initiative Bearing the Name of a Framework That Has Members
 
 From September 12 to 13, 2026, President Xi Jinping attended the 18th BRICS Summit in New Delhi, India.<br/>
-According to the transcript of the Chinese Ministry of Foreign Affairs' regular press conference on September 14, President Xi proposed initiatives there, including an "open source and inclusive AI initiative."<br/>
-He also announced that China will be a pioneer in establishing a "BRICS AI open source community" and will establish a "BRICS digital ecosystem cloud platform."<br/>
-China will take over the BRICS chairship next year.
+According to the transcript of the Chinese Ministry of Foreign Affairs' regular press conference on September 14, he proposed initiatives there, including an "open source and inclusive AI initiative." He also announced that China will be a pioneer in establishing a "BRICS AI open source community" and will establish a "BRICS digital ecosystem cloud platform." China will take over the BRICS chairship next year.
 
-Here, one difference in form arises.<br/>
-The Global AI Governance Action Plan was an action plan with no roster of members.<br/>
-BRICS is a framework whose members are defined.<br/>
-The new initiative bears its name.
+Notice the difference in form. The Global AI Governance Action Plan was an action plan with no roster of members. BRICS is a framework whose members are defined. The new initiative bears its name.
 
 However, who may join this community, and whether it is limited to BRICS members, cannot be read from the transcript.<br/>
-**This book does not write that a roster has been created here.**<br/>
+**So this book does not write that a roster has been created here.**<br/>
 What can be confirmed goes only as far as this: apart from the action plan without a roster, China presented an AI initiative under the name of a framework whose members are defined.
 
 (Added on December 23, 2026)
 
 ## The Organization With a Roster Has Begun Operating
 
-On December 19, 2026, the Council of the World Artificial Intelligence Cooperation Organization held its first plenary meeting in Shanghai.<br/>
-According to China's Ministry of Foreign Affairs, the meeting adopted the Council's rules of procedure, the secretariat's regulations, and financial regulations, and appointed Chen Jie, nominated by China, as the first Secretary-General.<br/>
-Foreign Minister Wang Yi stated that the organization formally began operating that day.
+On December 19, 2026, the Council of the World Artificial Intelligence Cooperation Organization held its first plenary meeting in Shanghai. According to China's Ministry of Foreign Affairs, the meeting adopted the Council's rules of procedure, the secretariat's regulations, and financial regulations, and appointed Chen Jie, nominated by China, as the first Secretary-General. Foreign Minister Wang Yi stated that the organization formally began operating that day.
 
-What existed in July was signatures and a roster. By December, rules, financial regulations, and personnel were in place.<br/>
-And commitments addressed to members were presented. The six support measures Wang Yi announced include the following.
+In July, there were signatures and a roster. By December, there were rules, financial regulations, and people in post.<br/>
+There were also promises addressed to members alone. The six support measures Wang Yi announced include the following.
 
 * Supporting members in deploying and training their own sovereign AI models.
 * Providing financing and assistance for members' AI development.
 * Giving members priority in places for AI training programs.
 
-This chapter read holding a roster as a form that draws a boundary.<br/>
-**Things to be received have now been placed inside that boundary.** What a country can obtain differs by whether it is on the roster.
+To hold a roster is to draw a boundary.<br/>
+**Things to be received have now been placed inside that boundary.** What a country can obtain depends on whether it is on the roster.
 
-That same week, on December 15, President Xi Jinping, speaking at the G20 summit in Miami, invited G20 members to take part in this organization and in a planned joint research center on the governance of emerging technologies.<br/>
-The boundary is drawn, and the entrance is held open.
+Not that the door has been shut. That same week, on December 15, President Xi Jinping, speaking at the G20 summit in Miami, invited G20 members to take part in this organization and in a planned joint research center on the governance of emerging technologies. The boundary is drawn, and the entrance is held open.
 
-A part that cannot be counted remains.<br/>
-The ministry's announcement of December 19 says that about 300 representatives of the founding members attended, but gives neither the number of countries nor their names.<br/>
-**This book still has not reached a Chinese government primary source listing all 29 countries that signed in July.**
+Some of it still cannot be counted. The ministry's announcement of December 19 says that about 300 representatives of the founding members attended, but gives neither the number of countries nor their names.<br/>
+**A Chinese government primary source listing all 29 countries that signed in July still could not be reached.**
 
-On the U.S. side, Pax Silica still had 26 signatories in December (as tallied by the United States Studies Centre at the University of Sydney).<br/>
-The centre states that Kazakhstan is the only country reported to have joined both. That is the same single country this book confirmed in primary sources in November.<br/>
-Under Secretary of State Helberg, who launched Pax Silica, is reported to be stepping down.
+On the U.S. side, Pax Silica still had 26 signatories in December (as tallied by the United States Studies Centre at the University of Sydney). The centre states that Kazakhstan is the only country reported to have joined both. That is the same single country this book confirmed in primary sources in November. Under Secretary of State Helberg, who launched Pax Silica, is reported to be stepping down.
 
 (Corrected and added on December 28, 2026)
 
 ## Inside the Roster, a Second Roster Had Formed
 
-The addendum of December 23 wrote only that Pax Silica still had 26 signatories.<br/>
-That was not enough. **On November 15, 2026, ten Pax Silica participants had signed a separate declaration.** This book had missed it.
+Pax Silica still has 26 signatories. The addendum of December 23 left it at that.<br/>
+It was not enough. **On November 15, 2026, ten Pax Silica participants had signed a separate declaration.** This book had missed it.
 
 It is the San Francisco Declaration on the Secure Foundations of Enduring Prosperity. The State Department has published the ten signatories.
 
 > United States / Australia / India / Israel / Japan / Republic of Korea / Qatar / Singapore / United Arab Emirates / United Kingdom
 
-The declaration defines two things to be protected in AI supply chains: "sensitive technologies," which would confer a military or economic advantage if they reached hostile actors, and "critical infrastructure" such as ports, communications, and energy. It calls protecting them a shared endeavor and resolves to set up working groups.
+The declaration defines two things to be protected in AI supply chains. One is "sensitive technologies," which would confer a military or economic advantage if they reached hostile actors. The other is "critical infrastructure" such as ports, communications, and energy. It calls protecting them a shared endeavor and resolves to set up working groups.
 
-Out of a roster of 26 came a roster of ten.<br/>
-Neither the EU nor any EU member state is on it. Nor is Kazakhstan, which has also signed the Chinese-side organization's agreement.<br/>
-This chapter read that things to be received were placed inside the Chinese-side roster.<br/>
+Out of a roster of 26 came a roster of ten. Neither the EU nor any EU member state is on it. Nor is Kazakhstan, which has also signed the Chinese-side organization's agreement.<br/>
+Inside the Chinese-side roster, things to be received were placed.<br/>
 **Inside the U.S.-side roster, a finer line had been drawn around the countries that promised to protect things together.**
 
 Pax Silica itself still has 26 signatories on the State Department's list as checked on December 28, 2026.
 
 ## That It Cannot Be Counted Is Itself a Structure
 
-Chapter 1 showed that the ranking changes with the method of counting.<br/>
-What this chapter has shown is that **it cannot be counted at all.**
+In Chapter 1, the ranking changed with how you count. In this chapter, **it could not be counted at all**.
 
-The former was a problem of measurement. The latter is a problem of the institution itself.<br/>
-One side chose the form of a roster; the other chose the form of an action plan.<br/>
-That choice itself expresses each side's diplomatic design.<br/>
-A roster buys a clear boundary at the cost of raising the bar to participation.<br/>
-Having no roster buys breadth of participation at the cost of an ambiguous boundary.
+The first was a problem of measurement. The second is a problem of the institutions themselves.<br/>
+One side chose the form of a roster. The other chose the form of an action plan. Each choice reveals a design for diplomacy. Hold a roster, and the boundary is clear, but the bar to joining goes up. Hold none, and the boundary blurs, but the door is wider.
 
 **The choice of form is itself the strategy.**
 
 (Corrected on November 1, 2026)
 
 "The other chose the form of an action plan," in the paragraph above, was not accurate.<br/>
-China holds **both** an action plan without a roster and an organization with one.<br/>
-If the choice of form is the strategy, what China chose is **the combined use of a form that widens participation and a form that draws a boundary.**
+China holds **both** an action plan without a roster and an organization with one. If the choice of form is the strategy, what China chose is **the combined use of a form that widens participation and a form that draws a boundary**.
 
-The descent so far has run through upstream, compute, products, data, and alliances.<br/>
+Upstream, compute, products, data, alliances. We have come down one step at a time.<br/>
 In every layer, someone was writing the terms.
 
-Finally, look at the layer where they cannot be written.
+Last comes the layer where they cannot be written.
 
 ### References
 
@@ -1899,31 +1615,30 @@ Finally, look at the layer where they cannot be written.
 20. U.S. Department of State, "Pax Silica" (accessed December 28, 2026; list of 26 signatories)<br/>
    <https://www.state.gov/pax-silica>
 
+
 <br/>
 
 ---
 
 # Chapter 7: What Is Moving Is Neither Resources nor Regulation, but People
 
-Six layers have been descended so far.<br/>
-In every one, someone was writing the terms. Quantity, performance, ratio, measuring party, transfer, connection, rights, roster.
+We have come down through six layers. Quantity, performance, ratio, who measures, transfer, connection, rights, roster. In every layer, someone was writing the terms.
 
-In the last layer, that structure breaks down.
+In the last one, that pattern breaks.
 
 ## Inflows to the United States Fell by Ninety Percent
 
-Take one figure from Stanford HAI's tally.
+Stanford HAI's tally contains a startling figure.
 
-**AI researchers and developers moving to the United States are down 89% from 2017.**<br/>
-And **down 80% in the past year alone.**
+**The number of AI researchers and developers moving to the United States is down 89% from 2017.**<br/>
+And it is **down 80% in the past year alone**.
 
-Place the two figures side by side and the shape of the decline appears.<br/>
-There is a long-run decline of 89%, and the greater part of it is concentrated in the past year.<br/>
-This was not a gradual erosion.
+Put the two together, and the shape of the decline appears. Most of that long 89% slide is packed into the past year.<br/>
+This was no gradual erosion.
 
 ## Look at Net Inflow and the Ranking Inverts
 
-Compare countries by net inflow — arrivals minus departures.
+Take the people who arrived and subtract the people who left. This is how countries compare by net inflow.
 
 | Country | Net inflow, 2025 |
 | --- | --- |
@@ -1932,44 +1647,30 @@ Compare countries by net inflow — arrivals minus departures.
 | Canada | -7.1 |
 | **India** | **-16.9** (largest net outflow) |
 
-The United States remains positive.<br/>
-But **from 324.6 in 2022 to 26.0 in 2025**, it has fallen to roughly one-twelfth in three years.
+The United States is still in positive territory. But **from 324.6 in 2022 to 26.0 in 2025**, it has shrunk to roughly one-twelfth in three years.
 
-India, at -16.9, is the largest net exporter of talent.<br/>
-As seen in Chapter 1, India holds third place worldwide in AI paper share (7.55%) and second worldwide in AI authors and inventors (50,460).<br/>
-**It is a country that produces and, at the same time, loses.**
+India, at -16.9, is the largest net exporter of talent. Remember the India of Chapter 1: third in the world in its share of AI papers (7.55%), and second in AI authors and inventors (50,460).<br/>
+**It is a country that produces talent and, at the same time, loses it.**
 
 ## Here Too, Change the Denominator and the Ranking Changes
 
-The structure confirmed in Chapter 1 recurs in the talent layer.
+What we saw in Chapter 1 shows up again with talent.
 
-In absolute numbers, the United States is overwhelming.<br/>
-AI authors and inventors: United States 220,520, India 50,460, Germany 48,520.<br/>
-The United States holds more than four times second place.
+In absolute numbers, the United States wins easily. AI authors and inventors number 220,520 in the United States, 50,460 in India, and 48,520 in Germany. That is more than four times second place.<br/>
+But per 100,000 people, the ranking flips. **Switzerland at 110.45 and Singapore at 109.51** take the lead, with the United States at **64.84** and Germany at 58.10.
 
-But per 100,000 population, the ranking reverses.<br/>
-**Switzerland at 110.45 and Singapore at 109.51** take the lead, with the United States at **64.84** and Germany at 58.10.
-
-It is the same structure seen with patents.<br/>
-Count by volume and large states come out on top. Count by density and small states do.<br/>
-Both are correct, and which one is adopted changes the answer to "who is strong."
+Count by volume, and large countries come out on top. Count by density, and small ones do. It is the patent story over again. Both are right. And which one you choose changes the answer to "who is strong?"
 
 ## The Layers That Can Be Written, and the One That Cannot
 
-Here, the structure of the whole book appears.
+Here, the shape of the whole book comes into view.
 
-In the six layers up to the previous chapter, the party writing the terms could be identified.<br/>
-It is China's administration that sets the rare-earth production quota.<br/>
-It is the U.S. Department of Commerce that sets the TPP ceiling.<br/>
-It is China's State Council that divides data rights into three.<br/>
-It is the U.S. Department of State that publishes the Pax Silica signatories.
+In the six layers so far, we could say who was writing the terms. China's administration sets the rare-earth production quota. The U.S. Department of Commerce sets the TPP ceiling. China's State Council divides data rights into three. The U.S. Department of State publishes the Pax Silica signatories.
 
 But **which country an AI researcher moves to cannot be decided by an instrument.**
 
-The United States sits at the center of the side writing the terms.<br/>
-It writes the performance ceiling for chips, writes the ratio for supply volume, designates the measuring party, prohibits the transfer of model weights, and publishes the roster of its camp.
-
-And in that same United States, inflows have fallen to 89% below 2017, and 80% below the level of a year ago.
+The United States stands at the center of the side that writes the terms. It has written the performance ceiling for chips, written the ratio for supply, specified who may measure, prohibited the transfer of model weights, and published the roster of its camp.<br/>
+And in that same United States, inflows are down 89% from 2017 and down 80% in the past year.
 
 ```mermaid
 graph TD
@@ -1993,138 +1694,111 @@ graph TD
 
 ## The Line Between Company and State Cannot Be Drawn by Technology
 
-There is one more thing that resists being written into instruments.<br/>
-The boundary between company and state.
+One more thing resists being written into instruments: the boundary between company and state.
 
-Export control classifies its objects by party.<br/>
-As seen in Chapter 3, a presumption of denial is maintained for companies headquartered or parented in a D:5 group country or Macau.<br/>
-For that classification to work, **it must be institutionally possible to define which company belongs to which state.**
+Export control treats you differently depending on who you are. In Chapter 3, companies headquartered or parented in a D:5 group country or Macau still faced a presumption of denial. For that to work, **it must be possible, as a matter of institutions, to say which company belongs to which state**.
 
-A master's thesis addressing this problem exists at the University of Oxford.<br/>
-Kot, C.H.B. (2025), *Dual-Use Security Dilemma and the U.S.-China AI Technology Race*.<br/>
-It was awarded the university's Sara Norton Prize.
+A master's thesis at the University of Oxford takes on this hard problem: Kot, C.H.B. (2025), *Dual-Use Security Dilemma and the U.S.-China AI Technology Race*. It was awarded the university's Sara Norton Prize.
 
-Its subject is the distinguishability of dual-use technology.<br/>
-Whether a given technology is for military or civilian use, and whether that can be told apart.<br/>
-The thesis **does not explain this from the properties of the technology itself.**<br/>
-It explains it from the relationship of subordination between state and private enterprise, and the degree of military-civil integration — **from the structure of political economy.**
+Its question is whether technology usable for both military and civilian purposes can be told apart. Is a given technology military or civilian? The thesis **does not explain how easily that can be told from the properties of the technology itself**. It looks to how far private companies are subordinate to the state, and how closely the military and civilian sectors are integrated. It explains it, in other words, **from the structure of political economy**.
 
-For the same technology, distinguishability changes when the relationship between company and state differs.<br/>
+Take the same technology, change the relationship between company and state, and how easily it can be told apart changes too.<br/>
 **No line is drawn on the side of the technology. The line is on the side of institutions.**
 
-This point bears on the premises of the instruments this book has read.<br/>
-The classification "a company headquartered in a D:5 group country" functions because parties can be divided by a legal form — the location of a head office.<br/>
-But that form does not necessarily coincide with actual relationships of control.
+The point reaches the ground beneath the instruments this book has been reading. "A company headquartered in a D:5 group country" works as a category because parties can be sorted by a legal form, the location of a head office. But that form does not necessarily match who is actually in control.
 
 (Added on November 1, 2026)
 
 ## Terms Are Written at the Entrance
 
-On September 18, 2026, the White House published an executive order and a proclamation on the H-1B visa program.<br/>
-The proclamation renews the **$100,000 fee** requirement for certain H-1B visa applications, a fee first introduced in September 2025.<br/>
-According to the fact sheet issued the same day, H-1B registrations for fiscal year 2027 **dropped by almost 40%,** and registrations filed by the largest IT outsourcing firms **were reduced by 92%.**
+On September 18, 2026, the White House published an executive order and a proclamation on the H-1B visa program. The proclamation renews the **$100,000 fee** requirement for certain H-1B visa applications, a fee first introduced in September 2025. According to the fact sheet issued the same day, H-1B registrations for fiscal year 2027 **dropped by almost 40%**, and registrations filed by the largest IT outsourcing firms **were reduced by 92%**.
 
-The United States writes terms in the layer of people, too.<br/>
-But they are **terms imposed on those who come in.**<br/>
-The decline in inflows seen in this chapter (down 89% from 2017, down 80% in the past year) is a tally through 2025, and this book does not judge any causal link with this fee.<br/>
-What instruments can write extends only to the conditions at the entrance. Which country AI researchers choose still lies outside the instruments.
+The United States writes terms in the layer of people, too. But they are **terms imposed on those who come in**.<br/>
+The decline in inflows seen in this chapter (down 89% from 2017, down 80% in the past year) is a tally through 2025. Whether it has any causal link with this fee, this book does not judge.
+
+What instruments can write goes only as far as the conditions at the entrance. Which country an AI researcher chooses still lies outside them.
 
 (Added on November 23, 2026)
 
 ## Instruments Reached for the Line This Chapter Called Hard to Write
 
-This chapter named two things that instruments cannot write: the movement of people, and the substantive relationship between company and state.<br/>
-And it wrote that the legal form of a head office's location does not necessarily match actual relationships of control.
+This chapter named two things that instruments cannot write: the movement of people, and the substantive relationship between company and state. And it wrote that a legal form, the location of a head office, does not necessarily match who is actually in control.
 
-In November 2026, this point surfaced as a real case.
+In November 2026, all this took shape as a real case.
 
 First, the company side.<br/>
-Megaspeed is a Singaporean company. The joint statement of the U.S. Departments of Commerce and Justice also calls it that.<br/>
-Since 2024, the company has been under U.S. investigation for possible export control violations. In Singapore, too, it is under investigation on suspicion of false declarations (see the addendum to Chapter 3).<br/>
-In a letter to the Secretary of Commerce dated October 13, 2025, U.S. Senator Tom Cotton, citing press reports, had asked that the company's ownership and affiliations be investigated.<br/>
-This book does not judge who substantively controls the company. Neither investigation has reached a conclusion.
+Megaspeed is a Singaporean company. The joint statement of the U.S. Departments of Commerce and Justice calls it that, too. Since 2024, it has been under U.S. investigation for possible export control violations. In Singapore, it is also under investigation on suspicion of false declarations (see the addendum to Chapter 3). In a letter to the Secretary of Commerce dated October 13, 2025, U.S. Senator Tom Cotton, citing press reports, had asked that the company's ownership and affiliations be investigated.<br/>
+Who substantively controls the company, this book does not judge. Neither investigation has reached a conclusion.
 
 Next, the people side.<br/>
-On November 8, 2026, NVIDIA's board of directors announced that it would open an independent investigation following reports that founder and CEO Jensen Huang had been a target of foreign intelligence activity.<br/>
-The announcement states that the board has no reason to believe national security or NVIDIA's secrets were compromised, and that it will review all available information.<br/>
-On November 11, the board accepted Jensen Huang's resignation as President, CEO, and director, effective immediately. The current report (Form 8-K) filed with the U.S. Securities and Exchange Commission does not state the reason for the resignation.<br/>
-On November 17, NVIDIA announced that it would establish a standing National Security and Export Control Oversight Committee of the board.<br/>
-On November 19, the California Attorney General announced that he had served NVIDIA with an investigative subpoena. It asks about the possibility that advanced chips or confidential information reached China, and whether the company misled investors and the public.
+On November 8, 2026, NVIDIA's board of directors announced that it would open an independent investigation following reports that founder and CEO Jensen Huang had been a target of foreign intelligence activity. The board said it had no reason to believe national security or NVIDIA's secrets were compromised, and that it would review all available information.
 
-What has not been established is written separately.
+From there, events moved fast.
+
+* **November 11**: The board accepted Huang's resignation as President, CEO, and director, effective immediately. The current report (Form 8-K) filed with the U.S. Securities and Exchange Commission does not state the reason for the resignation.
+* **November 17**: NVIDIA announced that it would establish a standing National Security and Export Control Oversight Committee of the board.
+* **November 19**: The California Attorney General announced that he had served NVIDIA with an investigative subpoena. It asks about the possibility that advanced chips or confidential information reached China, and whether the company misled investors and the public.
+
+What has not been established is kept separate.
 
 * The Associated Press reports that The New York Times reported U.S. intelligence officials had concluded that Megaspeed's former CEO was gathering information for China. This book has not reached primary sources showing that conclusion.
 * The Associated Press reports that China's Ministry of Foreign Affairs Spokesperson Guo Jiakun, at the regular press conference on November 9, 2026, rejected the allegation as groundless.
 * Singapore's Ministry of Home Affairs has announced that the former CEO was not investigated on suspicion of espionage.
 * Whether NVIDIA's secrets or advanced chips actually reached China: none of the public-agency documents this book has confirmed makes such a finding.
 
-**This book does not judge who was a spy.** The materials needed to judge have not been made public.
+**Who was a spy, this book does not judge.** The materials needed to judge have not been made public.
 
-That said, what happened on the side of the instruments can be confirmed.<br/>
-The rule that took effect on November 19 (see the addendum to Chapter 3) asks for verification of whether a data center's customers are directly or indirectly "owned or controlled" by persons of Macau or a D:5 group country.<br/>
-In the preamble, BIS writes that this verification prevents evasion of the new controls through corporate restructurings or spinoffs.<br/>
-Instruments reached for the substantive relationship this chapter called hard to write.
+What happened on the side of the instruments, though, can be confirmed.<br/>
+The rule that took effect on November 19 (see the addendum to Chapter 3) asks for checks on whether a data center's customers are directly or indirectly "owned or controlled" by persons of Macau or a D:5 group country. The check is there, BIS writes in the preamble, to prevent evasion of the new controls through corporate restructurings or spinoffs. Instruments had reached for the very relationship that was supposed to be hard to write.
 
-The instrument did not, however, define that relationship.<br/>
-**It placed the obligation to verify on the seller and the data center.**<br/>
-If verification fails, the seller is presumed to have had "knowledge."<br/>
-This chapter wrote that the line lies not in technology but in institutions. The November rule moved the work of verifying that line into private transactions.
+They did not, however, define that relationship.<br/>
+**They placed the obligation to verify on the seller and the data center.** If verification fails, the seller is presumed to have had "knowledge."<br/>
+The line lies not in technology but in institutions. The November rule moved the work of checking that line into private transactions.
 
-This book's account of the layer of people does not change.<br/>
-What instruments can write extends to the conditions at the entrance and the conditions of transactions.<br/>
-Whose target an executive becomes — no instrument can decide that.
+What this book says about the layer of people does not change. Instruments can write the conditions at the entrance and the conditions of transactions, and no more. No instrument can decide whose target an executive becomes.
 
 (Corrected and added on December 10, 2026)
 
 ## Terms Were Written at the Exit, Too
 
-In the addendum of November 1, this chapter wrote: "What instruments can write goes only as far as the conditions at the entrance."<br/>
+"What instruments can write goes only as far as the conditions at the entrance." So this book wrote in the addendum of November 1.<br/>
 **That statement already conflicted with the facts at the time.** China had written terms on the exit side.
 
-The Provisions of the State Council on Outbound Investment (《国务院关于对外投资的规定》, State Council Decree No. 837) were signed on May 5, 2026, promulgated on June 1, and took effect on July 1. They are the State Council's provisions governing outbound investment.<br/>
-Article 13 prohibits those making outbound investments from doing the following with goods, technologies, services, and related data whose export the state prohibits or restricts.
+The Provisions of the State Council on Outbound Investment (《国务院关于对外投资的规定》, State Council Decree No. 837) were signed on May 5, 2026, promulgated on June 1, and took effect on July 1. They are the State Council's provisions governing outbound investment. Article 13 prohibits those making outbound investments from doing the following with goods, technologies, services, and related data whose export the state prohibits or restricts.
 
 > 不得以跨境派遣技术人员、组织人员赴其他国家（地区）工作、跨境提供技术指导、安排人员跨境培训等方式向其他国家（地区）转移国家禁止出口的货物、技术、服务及相关数据<br/>
 > (They shall not transfer goods, technologies, services, and related data whose export the state prohibits to other countries or regions by means such as dispatching technical personnel across borders, organizing personnel to work in other countries or regions, providing technical guidance across borders, or arranging cross-border training for personnel.)
 
 For items whose export is restricted, it prohibits transferring them by the same means without a license.
 
-In a "China Business Advisory" dated November 30, 2026, the U.S. Department of State, Department of Homeland Security, and Office of the U.S. Trade Representative listed six Chinese State Council decrees, including this one, and warned of the risks they pose to U.S. companies.<br/>
-The advisory describes Decree No. 837 as restricting Chinese entities from transferring technology, data, capital, and talent overseas without prior approval.
+The United States took notice. In a "China Business Advisory" dated November 30, 2026, the Department of State, Department of Homeland Security, and Office of the U.S. Trade Representative listed six Chinese State Council decrees, Decree No. 837 among them, and warned of the risks they pose to U.S. companies. The advisory describes it as restricting Chinese entities from transferring technology, data, capital, and talent overseas without prior approval.
 
 What Article 13 binds is not the movement of people as such.<br/>
 **It writes people into the instrument as a route by which technology travels.**<br/>
-The United States wrote a condition, a fee, on people coming in (see this chapter's addendum of November 1).<br/>
-China wrote conditions of prohibition and license on people going out carrying technology.
+The United States wrote a condition, a fee, on people coming in (see this chapter's addendum of November 1). China wrote conditions of prohibition and license on people going out carrying technology.
 
-This chapter's conclusion does not change.<br/>
-The U.S. and Chinese instruments this book has confirmed do not determine the choice itself of which country an AI researcher goes to.<br/>
-What changes is the statement of how far instruments can write. **Terms are written at both the entrance and the exit.**
+This chapter's conclusion does not change. The U.S. and Chinese instruments this book has confirmed do not determine the choice itself of which country an AI researcher goes to. What changes is how far instruments can write. **Terms are written at both the entrance and the exit.**
 
 (Added on December 10, 2026)
 
 ## The Executive Who Resigned Returned Twelve Days Later
 
-This chapter's addendum of November 23 went as far as NVIDIA's board accepting Jensen Huang's resignation on November 11.
+On November 11, NVIDIA's board accepted Jensen Huang's resignation. The last addendum stopped there.
 
-On November 23, the board unanimously reinstated Jensen Huang as President, CEO, and director.<br/>
-The announcement states that, following a series of discussions and meetings with him, the board was satisfied with respect to his candor and ability to lead.<br/>
-It goes on to state that, in reaching its decision, the board received input from senior levels of the U.S. government and, based on that input, is confident that his reinstatement poses no national security risk.
+The story had more to it. On November 23, the board unanimously reinstated Huang as President, CEO, and director.<br/>
+According to the announcement, after a series of discussions and meetings with him, the board was satisfied with respect to his candor and ability to lead. In reaching its decision, it had received input from senior levels of the U.S. government. Based on that input, it is confident that his reinstatement poses no national security risk.
 
-In the addendum of November 23, this book wrote that the Form 8-K does not state the reason for the resignation.<br/>
-The quarterly report filed in December does state a reason. The board accepted the resignation after considering Mr. Huang's lack of candor with respect to a series of relationships, including one with a former executive of Megaspeed.
+Why had he resigned in the first place? The Form 8-K in November did not say. The quarterly report filed in December does. The board accepted the resignation after considering his lack of candor with respect to a series of relationships, including one with a former executive of Megaspeed.
 
-According to the same report, the SEC, the Department of Justice, the Department of Commerce, and multiple state authorities are investigating matters including Megaspeed, former and current NVIDIA customers, export control compliance, and the company's disclosures.<br/>
-On December 1 and 2, Jensen Huang and the company's general counsel sat for closed-door transcribed interviews before the House Foreign Affairs Committee and the House Select Committee on China.<br/>
-On December 3, Jensen Huang testified at a public hearing of the Senate Banking Committee.
+According to the same report, the SEC, the Department of Justice, the Department of Commerce, and multiple state authorities are investigating matters including Megaspeed, former and current NVIDIA customers, export control compliance, and the company's disclosures. On December 1 and 2, Huang and the company's general counsel sat for closed-door transcribed interviews before the House Foreign Affairs Committee and the House Select Committee on China. On December 3, Huang testified at a public hearing of the Senate Banking Committee.
 
-The written statement Jensen Huang submitted to the committee says the following.
+The written statement he submitted to the committee says this.
 
 * He did not believe Megaspeed was diverting chips to China.
 * NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China.
 * But he has come to recognize that no company alone can stop smuggling.
 
-Three days earlier, on November 30, NVIDIA announced an expansion of its export control and national security compliance programs.
+Three days earlier, on November 30, NVIDIA had announced an expansion of its export control and national security compliance programs.
 
 * It will require non-U.S. neocloud providers (cloud operators that rent out GPUs) to use Fleet Intelligence, a tool that verifies the identity and location of products and can be used for BIS audits.
 * It will apply the Department of Commerce's remote access rules (see the addendum to Chapter 3) worldwide.
@@ -2133,22 +1807,19 @@ Three days earlier, on November 30, NVIDIA announced an expansion of its export 
 
 The same announcement states that NVIDIA supports congressional legislation giving the remote access rules a statutory basis.
 
-The addendum of November 23 wrote that the November rule placed the duty to verify on sellers and data centers.<br/>
-The selling side built that duty into its product. **For non-U.S. neocloud providers, a function that verifies location has become a condition of doing business.**<br/>
-And the selling side itself says that one company cannot stop it alone.
+The November rule placed the duty to verify on sellers and data centers. The seller built that duty into its product. **For non-U.S. neocloud providers, a function that verifies location has become a condition of doing business.**<br/>
+And that same seller says that one company cannot stop it alone.
 
-This book does not judge who was a spy.<br/>
+Who was a spy, this book does not judge.<br/>
 As of December 9, 2026, none of the investigations listed here has announced a conclusion.
 
 (Corrected and added on December 23, 2026)
 
 ## An Instrument That Can Stop People From Leaving Was Already in Force
 
-In the addendum of December 10, this chapter read China's State Council Decree No. 837 and wrote: "What Article 13 binds is not the movement of people as such."<br/>
-That holds for Decree No. 837. But **there was another instrument that stops the movement of people itself.** This book had missed it.
+In the addendum of December 10, this book wrote of China's State Council Decree No. 837: "What Article 13 binds is not the movement of people as such." That holds for Decree No. 837. But **there was another instrument that stops the movement of people itself.** This book had missed it.
 
-The Provisions of the State Council on Exit and Entry Administration (《国务院关于出境入境管理的规定》, State Council Decree No. 841) were signed on July 22, 2026, released on July 31, and **took effect on September 15**. They govern exit from and entry into the country.<br/>
-Article 4 contains the following sentence.
+The Provisions of the State Council on Exit and Entry Administration (《国务院关于出境入境管理的规定》, State Council Decree No. 841) were signed on July 22, 2026, released on July 31, and **took effect on September 15**. They govern exit from and entry into the country. Article 4 contains the following sentence.
 
 > 中国公民违反出口管制、技术进出口管理等规定，可能危害国家产业安全、技术安全的，国务院商务等有关主管部门可以决定不准其出境。<br/>
 > (Where a Chinese citizen violates provisions on export control, the administration of technology import and export, or the like, in a way that may endanger the state's industrial or technological security, the competent departments of the State Council, such as the department of commerce, may decide not to permit that person to leave the country.)
@@ -2160,45 +1831,42 @@ Set the two instruments side by side.
 | Decree No. 837, Article 13 (in force July 1) | Moving **technology** abroad through people |
 | Decree No. 841, Article 4 (in force September 15) | The departure of the **person** who violated the provisions |
 
-Three points stand out.<br/>
-First, who decides. Not only the immigration authorities but the commerce department, which administers export control, can stop a person from leaving. The office that stops goods also stops people.<br/>
-Second, duration. For other violations, the same Article 4 writes a period of six months to three years. The sentence on technological security writes none.<br/>
-Third, notice. Article 6 requires the person to be told the reasons in writing, but allows the person **not to be told** where national security or the like may be affected.
+Three points should not be missed.
+
+First, who decides? Not only the immigration authorities. The commerce department, which administers export control, can stop a person from leaving. The office that stops goods also stops people.
+
+Second, for how long? For other violations, the same Article 4 writes a period of six months to three years. The sentence on technological security writes none.
+
+Third, is the person told? Article 6 requires that the reasons be given in writing. But where national security or the like may be affected, the person **need not be told**.
 
 This instrument does not name AI researchers. Those who can be stopped are people who have violated the provisions.<br/>
 Bloomberg has reported that AI researchers and executives at companies such as Alibaba and DeepSeek are required to obtain approval from the authorities before traveling abroad. Decree No. 841, however, contains no such prior-approval requirement. Reported practice and what the instrument says need to be read separately.
 
-This changes one of this chapter's conclusions.
+One of this chapter's conclusions changes here.<br/>
+"Which country an AI researcher moves to cannot be decided by an instrument." So this book wrote earlier. What can now be said accurately is this.
 
-This chapter wrote that which country an AI researcher moves to cannot be decided by an instrument.<br/>
-What can now be said accurately is this.<br/>
 **A state can stop people from leaving. It can charge a fee on people coming in. But it cannot write an instrument that makes people come.**
 
-Stopping someone is not the same as being chosen.<br/>
-Instruments reach as far as the exit and the entrance. Where a person wants to work remains outside them.
+Stopping someone is not the same as being chosen. Instruments reach as far as the exit and the entrance. Where a person wants to work remains outside them.
 
 ## One of the Investigations Had Already Reached an Indictment
 
-In the addendum of December 10, this chapter wrote: "As of December 9, 2026, none of the investigations listed here has announced a conclusion."<br/>
-That was not enough. The day before, December 8, three men had been indicted in the United States on suspicion of diverting servers to China on behalf of Megaspeed and others (see the addendum to Chapter 3).<br/>
-An indictment is not a finding of guilt. But that the investigation had moved a step forward should have been recorded.
+Something else in the addendum of December 10 needs fixing: the line that read, "As of December 9, 2026, none of the investigations listed here has announced a conclusion."<br/>
+That was not enough. The day before, December 8, three men had been indicted in the United States on suspicion of diverting servers to China on behalf of Megaspeed and others (see the addendum to Chapter 3). An indictment is not a finding of guilt. But that the investigation had moved a step forward should have been recorded.
 
-Since then, the number of those investigating has grown.<br/>
-On December 20, the Singapore government appointed an inspector under its Companies Act (see the addendum to Chapter 3).<br/>
-New York's attorney general is also reported to be investigating NVIDIA.<br/>
+Since then, more parties have begun investigating. On December 20, the Singapore government appointed an inspector under its Companies Act (see the addendum to Chapter 3). New York's attorney general is also reported to be investigating NVIDIA.<br/>
 As of December 22, 2026, none of these has produced a finding of guilt or innocence.
 
-This book does not judge who was a spy. That position does not change.
+Who was a spy, this book does not judge. That position does not change.
 
 ## What the Last Layer Shows
 
-In the competition to write the terms, two things could not be written.
+In the competition to write the terms, there were two things that could not be written.<br/>
+**The movement of people**, and **the substantive relationship between company and state**.
 
-**The movement of people**, and **the substantive relationship between company and state.**<br/>
-The former crosses borders freely, however one tries to write it.<br/>
-For the latter, the premise required for writing lies not in technology but in institutions, and those institutions differ by country.
+People cross borders freely, however you try to write it. As for company and state, what you would need in order to write it lies not in technology but in institutions, and those differ from country to country.
 
-And these two are moving the most.
+And these two are the ones moving most.
 
 The side writing the terms can control a great deal.<br/>
 But **what can be controlled and what decides the outcome are not necessarily the same.**
@@ -2267,6 +1935,7 @@ But **what can be controlled and what decides the outcome are not necessarily th
 23. Yahoo Finance, "NY attorney general probing Nvidia over Jensen Huang, Megaspeed" (December 16, 2026; press report)<br/>
    <https://finance.yahoo.com/markets/stocks/articles/ny-attorney-general-probing-nvidia-181649844.html>
 
+
 <br/>
 
 ---
@@ -2275,8 +1944,7 @@ But **what can be controlled and what decides the outcome are not necessarily th
 
 ## Seven Layers Saying One Thing
 
-This book has read the AI competition by dividing it into seven layers.<br/>
-What was confirmed in each layer, set out on a single sheet.
+We have read the AI competition in seven layers. Here is what we found in each, on a single page.
 
 | Layer | Party writing the terms | Content of the terms | Primary source |
 | --- | --- | --- | --- |
@@ -2325,13 +1993,11 @@ In the "Compute" row, the President stated that he would allow S. 6088 to become
 To the "Products" row, a Chinese announcement is added. From December 29, a license is required to export robots that move on legs, along with their software and technology (see the addendum to Chapter 4).<br/>
 To the "Alliances" row, the San Francisco Declaration, signed by ten of the 26 signatories, is added (see the correction and addendum to Chapter 6).
 
-Six layers have a party writing the terms.<br/>
-The last one does not.
+In six layers, someone is writing the terms.<br/>
+In the last one, no one is.
 
-And comparing the content of the terms, it becomes clear that **both countries are doing the same kind of thing.**<br/>
-China decides how much may be released, and decides to whom and when.<br/>
-The United States decides what capability may be transferred, decides who measures it, and decides how it may be used after transfer.<br/>
-The means differ. The direction is the same.
+And compare what the terms say, and something stands out. **Both countries are doing the same kind of thing.**<br/>
+China decides how much may be released, to whom, and when. The United States decides what capability may be handed over, who measures it, and even how it may be used afterward. The means differ. The direction is the same.
 
 **Both are writing the terms under which the other must work.**
 
@@ -2339,24 +2005,21 @@ The means differ. The direction is the same.
 
 ## The Calls to Slow Down Were Also Written as Terms
 
-In September 2026, Dario Amodei, CEO of the U.S. AI company Anthropic, published an essay titled "We Must Pace the Frontier," calling on the industry and on governments to slow the pace of frontier AI development.<br/>
-The same essay states that how far the pace can be slowed within democracies is constrained by the size of the lead U.S. companies hold over CCP-affiliated projects.<br/>
-It then lists not selling powerful AI chips and semiconductor manufacturing equipment to China, among other measures, as essential to pacing.
+In September 2026, Dario Amodei, CEO of the U.S. AI company Anthropic, published an essay titled "We Must Pace the Frontier." It calls on the industry and on governments to slow the pace of frontier AI development.
 
-At the Chinese Ministry of Foreign Affairs' regular press conference on the 14th of the same month, Spokesperson Guo Jiakun, asked about the calls by Amodei and others to slow down, answered as follows.
+But the essay comes with conditions. How far the pace can be slowed within democracies, it says, is constrained by the size of the lead U.S. companies hold over CCP-affiliated projects. Among the measures it lists as essential to pacing is not selling powerful AI chips and semiconductor manufacturing equipment to China.
+
+On the 14th of the same month, at the Chinese Ministry of Foreign Affairs' regular press conference, someone asked about the calls by Amodei and others to slow down. Spokesperson Guo Jiakun answered as follows.
 
 > AI is a consequential technology for the wellbeing of all humanity. All parties should jointly promote the open and inclusive development of AI for good and for all. Fear-mongering, confrontation and vicious competition will only hamper efforts toward sound global AI governance, which serves no one’s interest.
 
-This answer does not directly mention Amodei by name, nor the content of the essay.<br/>
-In a separate exchange at the same press conference, Spokesperson Guo relayed that President Xi had announced China will be a pioneer in establishing a BRICS AI open source community (see the addition to Chapter 6).
+The answer does not directly mention Amodei's name or the content of the essay. In a separate exchange at the same press conference, Guo relayed that President Xi had announced China will be a pioneer in establishing a BRICS AI open source community (see the addition to Chapter 6).
 
-Placed side by side, the two show the same shape as this book's proposition.<br/>
-The call to slow down that came from a U.S. AI company writes, as a precondition for pacing, what is not to be transferred to China.<br/>
-The Chinese Ministry of Foreign Affairs did not answer the call directly, and in a separate exchange at the same press conference, indicated with whom and what it will open.<br/>
-**One side writes whom it will not transfer to; the other indicates whom it will open to.**
+Put the two side by side, and a familiar shape appears.<br/>
+The call to slow down that came from a U.S. AI company writes, as a precondition, what is not to be handed to China. The Chinese Ministry of Foreign Affairs did not answer the call directly and, in a separate exchange, indicated with whom it will open up, and what.<br/>
+**One side writes whom it will not hand things to; the other indicates whom it will open to.**
 
-The calls to slow down appear to have come from outside the seven layers this book has read.<br/>
-Yet their content, too, was a statement of the terms under which the other side may work.
+The calls to slow down seemed to come from outside the seven layers. Yet they, too, turned out to be a statement of the terms under which the other side may work.
 
 ### References (added on September 16, 2026)
 
@@ -2367,31 +2030,27 @@ Yet their content, too, was a statement of the terms under which the other side 
 
 (Added on November 1, 2026)
 
+
 ## One Dialogue, Two Names
 
-On September 24, 2026, President Xi Jinping held talks with President Trump at the White House.<br/>
-The two governments' releases record the same agreement on AI. But the names differ.
+On September 24, 2026, President Xi Jinping held talks with President Trump at the White House. The two governments' releases record the same agreement on AI. But the names are different.
 
-The White House fact sheet published on September 25 writes the following.
+The White House fact sheet of September 25 says this.
 
 * The two leaders agreed to use the term "**super intelligence**" rather than "artificial intelligence" to describe the applicable emerging technologies.
 * The two countries established the "**U.S.-China Super Intelligence (SI) Dialogue.**" The next exchange will occur by November 2026.
 * The two countries agreed to establish a bilateral communication channel for SI incidents.
 
-The list published by China's Ministry of Foreign Affairs on September 26, "中美达成八点成果共识," writes the following.
+The list China's Ministry of Foreign Affairs published on September 26, "中美达成八点成果共识," says this.
 
 * The two sides agreed to establish the "**中美人工智能对话**" (China-U.S. Artificial Intelligence Dialogue) to exchange views on the risks and benefits of artificial intelligence. The next dialogue will be held in November this year.
 * The two sides agreed to establish a communication channel for artificial intelligence incidents.
 
-On September 29, the United States signed Executive Order 14434, "Inaugurating the Era of Super Intelligence."<br/>
-It directs agencies, to the maximum extent permitted by law, to use "Super Intelligence" and "SI" in place of "Artificial Intelligence" and "AI."<br/>
-China's releases continue to write "人工智能" (artificial intelligence) after the talks.
+On September 29, the United States signed Executive Order 14434, "Inaugurating the Era of Super Intelligence." It directs agencies, to the maximum extent permitted by law, to use "Super Intelligence" and "SI" in place of "Artificial Intelligence" and "AI." China's releases still say "人工智能" (artificial intelligence).
 
-The Introduction and Chapter 1 showed the same indicator reversing its ranking depending on how it is counted.<br/>
-What is happening here comes before that.<br/>
-**The two countries are writing, separately, the very name of what they are competing over.** <br/>
-The U.S. release says the two leaders agreed to use the term; the Chinese release does not use it.<br/>
-This book does not judge which account accurately represents the content of the agreement.
+Take the same indicator, change how you count, and the ranking reverses. That was the story of the prologue and Chapter 1. What is happening here comes before that.<br/>
+**What are they competing over? The two countries are writing the very name of it separately.** <br/>
+The U.S. release says the two leaders agreed to use the term; the Chinese release does not use it. Which one accurately represents the agreement, this book does not judge.
 
 ### References (added on November 1, 2026)
 
@@ -2406,32 +2065,28 @@ This book does not judge which account accurately represents the content of the 
 
 (Added on December 10, 2026)
 
+
 ## Two Names Side by Side in One Meeting Record
 
-On November 19, 2026, President Xi Jinping and President Trump met in Shenzhen.<br/>
-The record of the meeting published by China's Ministry of Foreign Affairs writes the two leaders' remarks as follows.
+On November 19, 2026, President Xi Jinping and President Trump met in Shenzhen. The record published by China's Ministry of Foreign Affairs gives the two leaders' remarks as follows.
 
 * President Xi: 中美应当加强沟通和协调，防范人工智能安全风险，确保人工智能始终处于人类控制之下。<br/>
 (China and the United States should strengthen communication and coordination, guard against the safety risks of artificial intelligence, and ensure that artificial intelligence always remains under human control.)
 * President Trump: 双方应保持美中关系稳定发展势头，在农产品、能源、超级智能等领域加强合作<br/>
 (The two sides should maintain the momentum of stable development in U.S.-China relations and strengthen cooperation in areas such as agricultural products, energy, and super intelligence.)
 
-In September, the two names were split between the two countries' announcements.<br/>
-In November, within a single Chinese record, they were written separately for each speaker.<br/>
+In September, the two names were split between two countries' announcements. In November, within a single Chinese record, they were split between two speakers.<br/>
 **In the same record of the same meeting, "人工智能" (artificial intelligence) and "超级智能" (super intelligence) stand side by side.**
 
-The word "对话" (dialogue) does not appear in the same record.<br/>
-In September, both countries' announcements said the next dialogue would be held in November (by November, on the U.S. side).<br/>
-As of December 9, 2026, this book has not reached any announcement by either government showing that the dialogue was held in November.
+One more thing catches the eye. The word "对话" (dialogue) does not appear in the record. In September, both countries' announcements said the next dialogue would be held in November (by November, on the U.S. side). As of December 9, 2026, no announcement by either government showing that it was held in November could be reached.
 
 ## The Conditions for Stopping, Too, Named the Other Side
 
-On December 6, 2026 (U.S. time), Anthropic CEO Dario Amodei said in a post on X that neither Anthropic nor the U.S. AI industry should stop development unilaterally.<br/>
-According to Reuters and others, in the same post he wrote that he would support a pause if it were a "truly global, verifiable pause that included China."<br/>
-He also said the chance of such a pause being realized is very low.
+On December 6, 2026 (U.S. time), Anthropic CEO Dario Amodei said in a post on X that neither Anthropic nor the U.S. AI industry should stop development unilaterally.
 
-The September essay wrote, as a precondition for slowing the pace, what not to give China (see this chapter's addendum of September 16).<br/>
-The December post wrote, as a precondition for stopping, that China join and that this can be verified.<br/>
+According to Reuters and others, in the same post he wrote that he would support a pause if it were a "truly global, verifiable pause that included China." He also said the chance of such a pause being realized is very low.
+
+The September essay wrote, as a precondition for slowing the pace, what not to give China (see this chapter's addendum of September 16). The December post wrote, as a precondition for stopping, that China join and that this can be verified.<br/>
 **Both slowing down and stopping are written as conditions on what the other side does.**
 
 ### References (added on December 10, 2026)
@@ -2443,18 +2098,14 @@ The December post wrote, as a precondition for stopping, that China join and tha
 
 (Added on December 23, 2026)
 
+
 ## Both Names Disappeared, and "Chips" Remained
 
 On December 15, 2026, President Xi Jinping and President Trump held their fourth meeting of the year, in Miami.
 
-In September, the two countries gave the same dialogue different names.<br/>
-In November, "人工智能" (artificial intelligence) and "超级智能" (super intelligence) stood side by side in a single Chinese record.<br/>
-In December, **neither name appears** in the record of the meeting published by the Chinese side. What appears instead is "芯片," chips.<br/>
-The record states that President Trump said the United States is willing to export more chips to China, and that the two sides agreed to cooperate in the field of chips (see the addendum to Chapter 3).
+In September, the two countries gave the same dialogue different names. In November, "人工智能" (artificial intelligence) and "超级智能" (super intelligence) stood side by side in a single Chinese record. And in December, **neither name appears** in the record published by the Chinese side. What appears instead is "芯片," chips. President Trump said the United States is willing to export more chips to China, the record states, and the two sides agreed to cooperate in the field of chips (see the addendum to Chapter 3).
 
-What became of the dialogue that was to be held in November?<br/>
-On December 13, the Financial Times was reported to have said that the dialogue had stalled over matters including U.S. semiconductor controls.<br/>
-As of December 22, 2026, this book still has not reached any announcement by either government showing that the dialogue was held.<br/>
+What became of the dialogue that was to be held in November? On December 13, the Financial Times was reported to have said that it had stalled over matters including U.S. semiconductor controls. As of December 22, 2026, an announcement by either government showing that the dialogue was held still could not be reached.<br/>
 The subject has not vanished from the conversation, however. Xinhua reported that President Xi spoke about the governance of artificial intelligence at the December 15 meeting.
 
 **The difference over the name has not been settled. The conversation went back a step, to what is to be handed over.**<br/>
@@ -2471,17 +2122,15 @@ And six days later, the U.S. Congress passed terms for not handing it over.
 
 (Added on December 28, 2026)
 
+
 ## Two Names Lived Together in One Declaration
 
-The San Francisco Declaration of November 15, 2026 (see the correction and addendum to Chapter 6) uses the term "super intelligence (SI)" in its text.<br/>
-A short note is attached to the term. For some participants, it says, "super intelligence" refers to "artificial intelligence."
+The San Francisco Declaration of November 15, 2026 (see the correction and addendum to Chapter 6) uses the term "super intelligence (SI)" in its text. Attached to the term is a short note. For some participants, it says, "super intelligence" refers to "artificial intelligence."
 
-In September, the United States and China gave the same dialogue different names.<br/>
-In November, the United States had not fully aligned the name even with countries on its own side.<br/>
+In September, the United States and China gave the same dialogue different names. In November, the United States had not fully aligned the name even with countries on its own side.<br/>
 **The difference in names does not lie only between the United States and China.** Not every ally uses the name the United States chose.
 
-As for the U.S.-China dialogue that was to be held in November, NBC News reported on December 23 that it did not appear to have taken place.<br/>
-As of December 27, 2026, this book still has not reached any announcement by either government showing that it was held.
+As for the U.S.-China dialogue that was to be held in November, NBC News reported on December 23 that it did not appear to have taken place. As of December 27, 2026, an announcement by either government showing that it was held still could not be reached.
 
 ### References (added on December 28, 2026)
 
@@ -2490,110 +2139,88 @@ As of December 27, 2026, this book still has not reached any announcement by eit
 2. NBC News, "U.S. and China extend trade truce by 6 months in surprise announcement" (December 23, 2026; the November dialogue not appearing to have taken place; press report)<br/>
    <https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200>
 
+
 ## Three Anticipated Objections
+
+Some readers will have been shaking their heads by now. Three objections are bound to come up. Take them in turn.
 
 ### Objection 1: This is not competition but interdependence
 
-Advanced AI chips are manufactured almost entirely by TSMC in Taiwan.<br/>
-Principal HBM manufacturing is handled by SK hynix and Samsung (South Korea) and Micron (United States).<br/>
-Packaging is handled by ASE Group (Taiwan) and Amkor (United States).<br/>
-Neither the United States nor China can complete a single chip on its own.
+Advanced AI chips are manufactured almost entirely by TSMC in Taiwan. The main makers of HBM are SK hynix and Samsung (South Korea) and Micron (United States). Packaging is handled by ASE Group (Taiwan) and Amkor (United States). Neither the United States nor China can complete a single chip on its own.
 
 **This objection is correct.**<br/>
-And this book's account does not contradict it.<br/>
-It is precisely because interdependence exists that writing the terms carries meaning.<br/>
-If complete separation were possible, there would be no need to write terms for the other side to work under.<br/>
-It is because the other cannot be cut loose that how much to hand over is written into instruments.
+And it does not contradict what this book has written. It is because the two depend on each other that writing the terms means anything. If they could be cleanly separated, no one would need to write terms for the other side to work under. It is because the other cannot be cut loose that how much to hand over gets written into instruments.
 
-The 50% rule read in Chapter 3 is the clearest case.<br/>
-A design in which the ceiling for China is linked to domestic supply performance in the United States **cannot function unless both are presumed to sit inside the same supply chain.**
+The 50% rule in Chapter 3 is a good example. The ceiling for China was tied to how much had been supplied inside the United States. **The design cannot work unless both sit inside the same supply chain.**
 
 ### Objection 2: Instruments may be written, but they are not enforced
 
-In January 2025, the United States introduced the AI Diffusion Rule.<br/>
-But on May 12 of the same year, the Department of Commerce announced its intent to rescind it and made clear it would not be enforced.<br/>
-It is a case of a written rule disappearing without ever being applied.
+In January 2025, the United States introduced the AI Diffusion Rule. But on May 12 of the same year, the Department of Commerce announced its intent to rescind it and made clear it would not be enforced. Here is a real case of a written rule that disappeared without ever being applied.
 
-**This objection is also correct.** <br/>
-That an instrument is written and that it takes effect are different matters.<br/>
-The January 15, 2026 rule this book has read may likewise be rescinded in future.
+**This objection is also correct.**<br/>
+Writing an instrument is one thing; its taking effect is another. The January 15, 2026 rule this book has read may be rescinded someday, too.
 
-Yet this fact itself lends support to the book's proposition in one respect.<br/>
-Writing a rule and rescinding it are both done by the same party.<br/>
+But there is another way to read this fact. Writing a rule and rescinding it are both done by the same party.<br/>
 **The authority to write and the authority to nullify what was written are held by the same side.** <br/>
-That a rule goes unenforced indicates the breadth of discretion held by the side writing the terms.
+That a rule went unenforced shows just how much discretion the side writing the terms has.
 
 (Added on November 23, 2026)
 
-The AI Diffusion Rule, described above as having "disappeared without ever being applied," was formally rescinded by the rule that took effect on November 19, 2026.<br/>
-For roughly a year and a half after the intent to rescind was announced, the text remained. It was then erased inside another rule.
+The AI Diffusion Rule, described above as having "disappeared without ever being applied," was formally rescinded by the rule that took effect on November 19, 2026. For roughly a year and a half after the intent to rescind was announced, the text had lingered on. Then it was erased inside another rule.
 
-In November 2026, three examples of a different shape were added to the point that "that an instrument is written and that it takes effect are different matters" (see the addendum to Chapter 3).
+In November 2026, three examples of a different shape joined the argument that writing an instrument is one thing and its taking effect is another (see the addendum to Chapter 3).
 
 * The side that wrote a rule is suspending it: the suspension, and its extension, of the rule extending the line to affiliates.
 * Another country does not enforce a written rule as its own law: Singapore's Ministry of Home Affairs has announced as much.
 * Transactions suspected of passing outside a written rule are being investigated after the fact: Megaspeed. The investigations have not reached a conclusion.
 
-This book read non-enforcement as a sign of the breadth of discretion held by the side writing the terms.<br/>
-The first example fits this reading. It was the writing side that suspended the rule and extended the suspension.<br/>
-The second and third examples do not fit. **There are places outside the instruments that the writing side's discretion does not reach.**
+Rules go unenforced because the side writing the terms has broad discretion. That was this book's reading. The first example fits it. It was the writing side that suspended the rule and extended the suspension. The second and third do not.<br/>
+**There are places outside the instruments that the writing side's discretion does not reach.**
 
-This book's proposition rests on identifying the party writing the terms.<br/>
-How far the written terms actually take effect, this book has not measured.<br/>
-The limit this objection pointed to has become more concrete than it was at the first edition.
+What this book sets out to identify is who writes the terms. How far the written terms actually take effect, it has not measured. The limit this objection pointed to is now more sharply defined than it was at the first edition.
 
 (Added on December 10, 2026)
 
-In the addendum of November 23, this book gave as its second example that another country does not enforce written rules as its own law.<br/>
-Since then, it has become clear that third countries do not receive them in only one way. Malaysia's Ministry of Investment, Trade and Industry announced that it would tell domestic data-center operators not to host the seven parties the United States named (see the addendum to Chapter 3).<br/>
+Another country does not enforce written rules as its own law. The addendum of November 23 gave this as its second example. Since then, it has become clear that third countries do not receive them in only one way. Malaysia's Ministry of Investment, Trade and Industry announced that it would tell domestic data-center operators not to host the seven parties the United States named (see the addendum to Chapter 3).<br/>
 Naming moved as well. The Entity List placement that the Treasury Secretary said on November 13 was the Department of Commerce's to decide was made ten days later.<br/>
 The investigations around Megaspeed, the third example, have not yet announced a conclusion. NVIDIA's quarterly report states that the SEC, the Department of Justice, the Department of Commerce, and multiple state authorities are investigating.
 
-Places that the writing side's discretion does not reach remain.<br/>
-But what happens in those places differs from one third country to another.
+There are still places that the writing side's discretion does not reach. But what happens there differs from one third country to another.
 
 (Added on December 23, 2026)
 
-In answer to this objection, this book wrote that the same side holds both the authority to write and the authority to nullify what it has written.<br/>
-S. 6088, the bill that cleared the U.S. Congress on December 21, calls for a qualification.
+"The authority to write and the authority to nullify what was written are held by the same side." That was this book's answer to the objection. S. 6088, the bill that cleared the U.S. Congress on December 21, calls for a qualification.
 
-If the bill becomes law, the Department of Commerce will be unable to move the performance line for 18 months. Before approving a license for China, it will have to notify Congress at least 15 days in advance.<br/>
-Within the same United States, the authority to write and the authority to nullify would be divided between Congress and the executive.<br/>
+If the bill becomes law, the Department of Commerce will be unable to move the performance line for 18 months. Before approving a license for China, it will have to notify Congress at least 15 days in advance. Within the same United States, the authority to write and the authority to nullify would be divided between Congress and the executive.<br/>
 **Making the terms hard to erase has itself been written as a term.**
 
-The bill, however, is not yet law. As of December 22, 2026, the President had neither signed nor vetoed it.<br/>
-The AI Diffusion Rule was written and then disappeared without being enforced. What becomes of this bill will be recorded in the next edition.
+The bill, however, is not yet law. As of December 22, 2026, the President had neither signed nor vetoed it. The AI Diffusion Rule was written and then disappeared without being enforced. What becomes of this bill will be recorded in the next edition.
 
 (Added on December 28, 2026)
 
-The President has since stated that he will not sign the bill but will allow it to move forward (see the addendum to Chapter 3).<br/>
-If it becomes law, the executive will carry it out under a President who opposed it. How far written terms take effect is decided, as this objection points out, by what is done after they are written.
+The President has since stated that he will not sign the bill but will allow it to move forward (see the addendum to Chapter 3). If it becomes law, the executive will carry it out under a President who opposed it. How far do written terms take effect? As this objection says, that is decided by what is done after they are written.
 
 An example of enforcement has been added on the Chinese side as well. China's Ministry of Commerce fined two Japanese-invested companies for exporting gallium without a license (see the addendum to Chapter 2).<br/>
 **Some instruments are never enforced. Under others, penalties have actually been imposed.**
 
 ### Objection 3: The frame of "a competition to write the terms" is itself unverified
 
-This book is written on the premise that the design of terms shapes the outcome of competition.<br/>
-But that premise has not been verified.
+The design of terms shapes the outcome of the competition. This book is written on that premise. But the premise has not been verified.
 
-**No study quantitatively verifying, at the industry level, a causal path from the volume of data to AI capability could be confirmed in this book's research.** <br/>
-The same holds for studies measuring the effect of centralized state management of data on the speed of AI development.<br/>
-Three research engines independently reported this gap, and this book's own additional inquiry did not fill it.
+**Does the volume of data turn into AI capability? No study quantitatively verifying that causal path at the industry level could be confirmed in this book's research.** <br/>
+Nor could any study measuring how centralized state management of data affects the speed of AI development. Three research engines independently reported this gap, and this book's own additional inquiry did not fill it.
 
-It therefore cannot be asserted that "the side that writes the terms wins."<br/>
-What this book has shown is **the fact that both countries are committing institutional resources to writing the terms** — not a proof that this determines the outcome.
+So it cannot be asserted that "the side that writes the terms wins."<br/>
+What this book has shown is **the fact that both countries are putting institutional effort into writing the terms**. It has not proved that this decides the outcome.
 
-As Chapter 7 showed, the layer that is moving most has no terms written for it.<br/>
+And as Chapter 7 showed, the layer that is moving most has no terms written for it.<br/>
 **This objection points precisely at the place this book does not reach.**
 
 ## What the Numbers Did Not Say
 
-In the prologue, three numbers were set out.<br/>
-74.24%, 51.91%, 14.31. Carried in the same chapter of the same report, measuring the same "patents," and reversing the ranking three times.
+The prologue set out three numbers. 74.24%, 51.91%, 14.31. The same chapter of the same report, the same "patents," and a ranking that reversed three times.
 
-This book has not answered that question.<br/>
-It has read instruments instead.
+Who is winning? To the very end, this book has not answered that question. It has read instruments instead.
 
 * That it is a quota, not output.
 * That the ceiling is drawn as a ratio, not a unit count.
@@ -2602,16 +2229,14 @@ It has read instruments instead.
 * A design that circulates the right of use without fixing ownership.
 * The form that holds a roster, and the form that does not.
 
-None of these change with the method of counting. They are written in documents.
+None of these change with how you count. They are written in documents.
 
 **The numbers say who is winning. The documents say who decides.** <br/>
-And so far as this book has read, **what both countries are committing institutional resources to is the latter.**
+And as far as this book has read, **it is the latter that both countries are putting their effort into.**
 
 ## What Remains After Reading
 
-This book was written in August 2026.<br/>
-Much of what it states will be updated.<br/>
-Rules will be amended, controls suspended, signatories added, statistics rewritten in next year's edition.
+This book was written in August 2026. Much of it will go out of date. Rules will be amended, controls suspended, signatories added, statistics rewritten in next year's edition.
 
 (Added on September 16, 2026)
 
@@ -2619,39 +2244,35 @@ On September 16, 2026, additions reflecting that month's developments were made 
 
 (Added on November 1, 2026)
 
-On November 1, 2026, additions reflecting developments since August of that year were made to Chapters 2, 3, 4, 6, and 7 and to the Final Chapter.<br/>
-At the same time, statements in Chapter 6 and the Final Chapter were corrected.<br/>
+On November 1, 2026, additions reflecting developments since August of that year were made to Chapters 2, 3, 4, 6, and 7 and to the Final Chapter. Statements in Chapter 6 and the Final Chapter were also corrected.<br/>
 The first edition wrote that the Chinese-side framework had no roster. But before the first edition was published, an organization with a roster had already been created.<br/>
 **Part of what this book said could not be counted, could be counted.** This book records that miss as an edition.
 
 (Added on November 23, 2026)
 
-On November 23, 2026, additions reflecting that month's developments were made to Chapters 2, 3, 4, and 7 and to the Final Chapter.<br/>
-For the judgment withheld in Chapter 2, an announcement has been issued.<br/>
-The events surrounding NVIDIA and Megaspeed are ongoing. This book has written in the main text only what could be confirmed in documents of public agencies, and has stated explicitly where an account rests on press reports.<br/>
-When the investigations produce results, the next edition will record whether the statements in this edition were right or wrong.
+On November 23, 2026, additions reflecting that month's developments were made to Chapters 2, 3, 4, and 7 and to the Final Chapter. For the judgment held off in Chapter 2, an announcement has been issued.<br/>
+The events surrounding NVIDIA and Megaspeed are ongoing. Only what could be confirmed in documents of public agencies has been written in the main text, and accounts that rest on press reports are marked as such. When the investigations produce results, the next edition will record whether the statements in this edition were right or wrong.
 
 (Added on December 10, 2026)
 
-On December 10, 2026, additions reflecting developments from late November through December 9, 2026 were made to Chapters 3, 4, and 7 and to the Final Chapter.<br/>
-At the same time, a statement in Chapter 7 and the last sentence of the Final Chapter were corrected. The addendum of November 1 wrote that what instruments can write goes only as far as the conditions at the entrance. But China had, by then, already written terms on the exit side.<br/>
+On December 10, 2026, additions reflecting developments from late November through December 9, 2026 were made to Chapters 3, 4, and 7 and to the Final Chapter. A statement in Chapter 7 and the last sentence of the Final Chapter were also corrected.<br/>
+The addendum of November 1 wrote that what instruments can write goes only as far as the conditions at the entrance. But China had, by then, already written terms on the exit side.<br/>
 **Part of what this book said had not been written, had been written.** This book records that miss as an edition.<br/>
 As of December 9, 2026, none of the investigations surrounding NVIDIA and Megaspeed has announced a conclusion.
 
 (Added on December 23, 2026)
 
-On December 23, 2026, additions reflecting developments through December 22 were made to Chapters 2, 3, 4, 6, and 7 and to the Final Chapter.<br/>
-The statements on the "People" layer in Chapter 7 and the Final Chapter were also corrected.<br/>
-This book wrote that no instrument governed the movement of people itself. But since September, China had had in force an instrument that stops violators from leaving. This is the second time that something this book called "unwritten" in the people layer has turned out to be wrong.<br/>
-**Those who write the terms had come closer to people than this book had thought.** This book records that miss as an edition.<br/>
-Three things will be checked in the next edition: whether S. 6088 becomes law; whether the two suspensions that expire on January 10 are extended; and whether China takes countermeasures.
+On December 23, 2026, additions reflecting developments through December 22 were made to Chapters 2, 3, 4, 6, and 7 and to the Final Chapter. The statements on the "People" layer in Chapter 7 and the Final Chapter were also corrected.<br/>
+No instrument governs the movement of people itself. So this book wrote. But since September, China had had in force an instrument that stops violators from leaving. This is the second time that something this book called "unwritten" in the people layer has turned out to be wrong.<br/>
+**Those who write the terms had come closer to people than this book had thought.** This book records that miss as an edition.
+
+Three things will be checked in the next edition. Will S. 6088 become law? Will the two suspensions that expire on January 10 be extended? Will China take countermeasures?
 
 (Added on December 28, 2026)
 
-On December 28, 2026, additions reflecting developments through December 27 were made to Chapters 1, 2, 3, 4, and 6 and to the Final Chapter. Unless otherwise noted, dates are local to the country concerned.<br/>
-Statements in Chapters 3 and 6 were also corrected, and a Chinese announcement this book had missed was added (Chapter 4).
+On December 28, 2026, additions reflecting developments through December 27 were made to Chapters 1, 2, 3, 4, and 6 and to the Final Chapter. Unless otherwise noted, dates are local to the country concerned. Statements in Chapters 3 and 6 were also corrected, and a Chinese announcement this book had missed was added (Chapter 4).
 
-The previous edition named three things to check next. The answers as of December 27 are as follows.
+The previous edition named three things to check next. As of December 27, the answers are these.
 
 | What to check | Statements and agreements | Documents |
 | --- | --- | --- |
@@ -2662,25 +2283,20 @@ The previous edition named three things to check next. The answers as of Decembe
 **On all three, the words have moved. The documents have not yet.**<br/>
 The next edition will check the same three again, once January 1 and January 10 have passed.
 
-But something will not be updated.<br/>
-**The disposition to confirm, in documents, who is writing the terms.**
+So the contents keep being rewritten. But something does not.<br/>
+**The habit of confirming, in documents, who is writing the terms.**
 
-In this domain, numbers travel alone.<br/>
-"China holds seventy percent." "The United States relaxed its controls." "Open weights caught the frontier." —<br/>
-Each is correct in one aspect, and each changes shape once the footnote is read.<br/>
-The conclusion is settled the moment the method of counting is chosen, and that choice never surfaces.
+In this field, numbers take on a life of their own. "China holds seventy percent." "The United States relaxed its controls." "Open weights caught the frontier." Each is right in one respect. And each changes shape once you read the footnote. The conclusion is settled the moment a way of counting is chosen, and the choice itself never surfaces.
 
-I have no commercial relationship with any government agency, semiconductor company, or AI lab.<br/>
-I receive no funding from either side. **That is why I can write this.**
+I have no commercial relationship with any government agency, semiconductor company, or AI lab. I receive no funding from either side. **That is why I can write this.**
 
-**Follow the numbers, and you can speak of victory and defeat.** <br/>
-But without following the documents, you cannot know what changes next.<br/>
+**Follow the numbers, and you can talk about who is winning.** <br/>
+But unless you follow the documents, you cannot know what changes next.<br/>
 And for the layer that is moving most, no one has yet written anything at all.
 
 (Corrected on December 10, 2026)
 
-"No one has yet written anything at all" in the sentence above was too strong.<br/>
-Terms are written in the layer of people, too. The United States imposed a fee on people coming in, and China prohibited dispatching people who carry technology (see the correction and addendum to Chapter 7).<br/>
+"No one has yet written anything at all" in the sentence above was too strong. Terms are written in the layer of people, too. The United States imposed a fee on people coming in, and China prohibited dispatching people who carry technology (see the correction and addendum to Chapter 7).<br/>
 What has not been written is the choice itself of which country an AI researcher goes to.<br/>
 **In the layer that is moving most, no one has yet written where people go.**
 
